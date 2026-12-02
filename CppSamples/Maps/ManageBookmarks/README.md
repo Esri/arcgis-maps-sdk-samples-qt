@@ -22,10 +22,10 @@ The map in the sample comes pre-populated with a set of bookmarks. Select a book
 
 ## Relevant API
 
-* Bookmark
-* BookmarkListModel
+* [Bookmark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-bookmark.html)
+* [BookmarkListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-bookmarklistmodel.html)
 * BookmarksView
-* Viewpoint
+* [Viewpoint](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-viewpoint.html)
 
 ## Additional information
 

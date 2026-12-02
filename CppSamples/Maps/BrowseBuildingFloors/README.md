@@ -23,7 +23,7 @@ Use the FloorFilter control to select a site, facility, and floor. The map updat
 ## Relevant API
 
 * FloorFilter
-* FloorManager
+* [FloorManager](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-floormanager.html)
 
 ## About the data
 

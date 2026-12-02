@@ -23,11 +23,11 @@ The sample displays a map with a set of symbols that represent the categories of
 8. Add each `UniqueValue` to the `UniqueValueRenderer`.
 
 ## Relevant API
-* FeatureLayer
-* Symbol
-* SymbolStyle
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [Symbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbol.html)
+* [SymbolStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstyle.html)
+* [UniqueValue](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-uniquevalue.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-uniquevaluerenderer.html)
 
 ## About the data
 

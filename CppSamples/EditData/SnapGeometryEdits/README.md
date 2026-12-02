@@ -36,15 +36,15 @@ To save your edits, press the save button.
 
 ## Relevant API
 
-* FeatureLayer
-* Geometry
-* GeometryEditor
-* GeometryEditorStyle
-* GraphicsOverlay
-* MapView
-* SnapSettings
-* SnapSource
-* SnapSourceSettings
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEditor](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditor.html)
+* [GeometryEditorStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditorstyle.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [SnapSettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-snapsettings.html)
+* [SnapSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-snapsource.html)
+* [SnapSourceSettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-snapsourcesettings.html)
 
 ## About the data
 

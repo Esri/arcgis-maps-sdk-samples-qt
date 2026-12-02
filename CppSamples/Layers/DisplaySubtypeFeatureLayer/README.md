@@ -23,12 +23,12 @@ The sample loads with the sublayer visible on the map. Toggle its visibility wit
 
 ## Relevant API
 
-* LabelDefinition
-* ServiceFeatureTable
-* SimpleLabelExpression
-* SubtypeFeatureLayer
-* SubtypeSublayer
-* TextSymbol
+* [LabelDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-labeldefinition.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [SimpleLabelExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelabelexpression.html)
+* [SubtypeFeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-subtypefeaturelayer.html)
+* [SubtypeSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-subtypesublayer.html)
+* [TextSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-textsymbol.html)
 
 ## About the data
 

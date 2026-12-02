@@ -30,8 +30,8 @@ Pan the map and observe how new features are loaded from the OGC API feature ser
     v. Call `OgcFeatureCollectionTable::PopulateFromServiceAsync()` using the query parameters from the previous steps.
 
 ## Relevant API
-* OgcFeatureCollectionTable
-* QueryParameters
+* [OgcFeatureCollectionTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-ogcfeaturecollectiontable.html)
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
 
 ## Additional information
 

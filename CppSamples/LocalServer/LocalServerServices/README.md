@@ -38,12 +38,12 @@ To stop a `LocalServer` and stop any `LocalServices` that are added to it:
 
 ## Relevant API
 
-* LocalFeatureService
-* LocalGeoprocessingService
-* LocalMapService
-* LocalServer
-* LocalServerStatus
-* LocalService
+* [LocalFeatureService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localfeatureservice.html)
+* [LocalGeoprocessingService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localgeoprocessingservice.html)
+* [LocalMapService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localmapservice.html)
+* [LocalServer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localserver.html)
+* [LocalServerStatus](https://developers.arcgis.com/qt/cpp/api-reference/localservertypes-h.html#LocalServerStatus-enum)
+* [LocalService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localservice.html)
 
 ## Offline Data
 

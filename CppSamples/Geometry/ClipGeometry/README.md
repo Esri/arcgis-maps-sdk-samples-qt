@@ -19,11 +19,11 @@ Click "Clip" to clip the blue graphic with the red dashed envelopes.
 
 ## Relevant API
 
-* Envelope
-* Geometry
-* GeometryEngine::clip
-* Graphic
-* GraphicsOverlay
+* [Envelope](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-envelope.html)
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEngine::clip](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#clip)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
 
 ## Additional information
 

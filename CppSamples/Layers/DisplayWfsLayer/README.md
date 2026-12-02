@@ -21,10 +21,10 @@ Pan and zoom to see features within the current map extent.
 
 ## Relevant API
 
-* FeatureLayer
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
 * MapView::navigatingChanged
-* WfsFeatureTable
-* WfsFeatureTable::populateFromServiceAsync
+* [WfsFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wfsfeaturetable.html)
+* [WfsFeatureTable::populateFromServiceAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wfsfeaturetable.html#populateFromServiceAsync)
 
 ## About the data
 

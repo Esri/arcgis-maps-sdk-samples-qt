@@ -21,9 +21,9 @@ Interact with the MapView or SceneView by zooming or panning. The other MapView 
 ## Relevant API
 
 * currentViewpoint
-* GeoView
-* MapView
-* SceneView
+* [GeoView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 * setViewpoint
 * viewpointChanged
 

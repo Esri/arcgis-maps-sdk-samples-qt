@@ -30,9 +30,9 @@ Portals allow you to share and publish data with others. For example, you may cr
 * Authenticator
 * Authentication::OAuthUserConfiguration
 * OAuthUserConfigurationManager
-* Portal
-* PortalItem
-* PortalUser::addPortalItemWithUrlAsync
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
+* [PortalUser::addPortalItemWithUrlAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portaluser.html#addPortalItemWithUrlAsync)
 * PortalUser::deleteItemAsync
 
 ## Additional information

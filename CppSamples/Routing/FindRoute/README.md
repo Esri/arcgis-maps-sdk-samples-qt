@@ -23,12 +23,12 @@ For simplicity, the sample comes loaded with a start and end stop. You can click
 
 ## Relevant API
 
-*   DirectionManeuver
-*   Route
-*   RouteParameters
-*   RouteResult
-*   RouteTask
-*   Stop
+*   [DirectionManeuver](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-directionmaneuver.html)
+*   [Route](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-route.html)
+*   [RouteParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeparameters.html)
+*   [RouteResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeresult.html)
+*   [RouteTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetask.html)
+*   [Stop](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stop.html)
 
 ## Tags
 

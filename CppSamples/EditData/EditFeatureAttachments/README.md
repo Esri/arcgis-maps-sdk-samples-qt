@@ -29,12 +29,12 @@ Attachments can only be added to and accessed on service feature tables when the
 ## Relevant API
 
 * ApplyEditsAsync
-* AttachmentListModel
+* [AttachmentListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html)
 * DeleteAttachmentAsync
-* FeatureLayer
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
 * FetchAttachmentsAsync
 * FetchDataAsync
-* ServiceFeatureTable
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 * UpdateFeatureAsync
 
 ## Tags

@@ -23,12 +23,12 @@ Adjust the heading and pitch sliders to rotate the cone.
 
 ## Relevant API
 
-* Graphic::attributes
-* GraphicsOverlay
+* [Graphic::attributes](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html#attributes)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
 * SceneProperties
 * SceneProperties::headingExpression
 * SceneProperties::pitchExpression
-* SimpleRenderer
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 * SimpleRenderer::sceneProperties
 
 ## Tags

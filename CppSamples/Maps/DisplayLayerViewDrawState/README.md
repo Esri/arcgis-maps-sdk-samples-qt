@@ -21,11 +21,11 @@ Tap the *Load layer* button to add a feature layer to the map. The current view 
 
 ## Relevant API
 
-* LayerViewState
-* LayerViewStatus
-* Map
-* MapQuickView::layerViewStateChanged
-* MapView
+* [LayerViewState](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layerviewstate.html)
+* [LayerViewStatus](https://developers.arcgis.com/qt/cpp/api-reference/mapviewtypes-h.html#LayerViewStatus-enum)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapQuickView::layerViewStateChanged](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapquickview.html#layerViewStateChanged)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## About the data
 

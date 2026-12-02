@@ -20,9 +20,9 @@ Zoom in and out of the map. The zoom extents of the map are limited between the 
 
 ## Relevant API
 
-- Map
-- Basemap
-- MapView
+- [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+- [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+- [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 - ViewPoint
 
 ## Tags

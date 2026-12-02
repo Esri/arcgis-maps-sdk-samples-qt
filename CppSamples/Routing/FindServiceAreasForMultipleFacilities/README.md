@@ -24,10 +24,10 @@ Click 'Find service areas' to calculate and display the service area of each fac
 
 ## Relevant API
 
- * ServiceAreaParameters
- * ServiceAreaPolygon
- * ServiceAreaResult
- * ServiceAreaTask
+ * [ServiceAreaParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareaparameters.html)
+ * [ServiceAreaPolygon](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareapolygon.html)
+ * [ServiceAreaResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicearearesult.html)
+ * [ServiceAreaTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareatask.html)
 
 ## About the data
 

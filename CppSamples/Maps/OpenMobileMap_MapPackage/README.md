@@ -20,8 +20,8 @@ When the sample opens, it will automatically display the map in the mobile map p
 
 ## Relevant API
 
-* MapView
-* MobileMapPackage
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [MobileMapPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mobilemappackage.html)
 
 ## Offline Data
 

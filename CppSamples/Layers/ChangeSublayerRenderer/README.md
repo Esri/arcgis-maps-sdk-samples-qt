@@ -22,9 +22,9 @@ Wait for the map image layer to load. Click the 'Change Sublayer Renderer' butto
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
 * ArcGISMapImageSubLayer
-* ClassBreaksRenderer
+* [ClassBreaksRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-classbreaksrenderer.html)
 * ClassBreaksRenderer::classBreak
 
 ## About the data

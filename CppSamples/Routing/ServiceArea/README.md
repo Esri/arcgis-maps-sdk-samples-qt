@@ -32,12 +32,12 @@ You might calculate the region around a hospital in which ambulances can service
 
 ## Relevant API
 
-* PolylineBarrier
-* ServiceAreaFacility
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [PolylineBarrier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-polylinebarrier.html)
+* [ServiceAreaFacility](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareafacility.html)
+* [ServiceAreaParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareaparameters.html)
+* [ServiceAreaPolygon](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareapolygon.html)
+* [ServiceAreaResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicearearesult.html)
+* [ServiceAreaTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceareatask.html)
 
 ## Tags
 

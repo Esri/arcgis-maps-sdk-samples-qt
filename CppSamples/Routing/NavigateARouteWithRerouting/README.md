@@ -29,17 +29,17 @@ Click 'Navigate' to simulate traveling and to receive directions from a preset s
 
 ## Relevant API
 
-* DestinationStatus
-* DirectionManeuver
-* Location
+* [DestinationStatus](https://developers.arcgis.com/qt/cpp/api-reference/navigationtypes-h.html#DestinationStatus-enum)
+* [DirectionManeuver](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-directionmaneuver.html)
+* [Location](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-location.html)
 * LocationDataSource
-* ReroutingStrategy
-* Route
-* RouteParameters
-* RouteTask
-* RouteTracker
-* Stop
-* VoiceGuidance
+* [ReroutingStrategy](https://developers.arcgis.com/qt/cpp/api-reference/navigationtypes-h.html#ReroutingStrategy-enum)
+* [Route](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-route.html)
+* [RouteParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeparameters.html)
+* [RouteTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetask.html)
+* [RouteTracker](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetracker.html)
+* [Stop](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stop.html)
+* [VoiceGuidance](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-voiceguidance.html)
 
 ## Offline data
 

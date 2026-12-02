@@ -22,11 +22,11 @@ Tap on "Edit renderer" to change the settings for the rgb renderer. The sample a
 
 ## Relevant API
 
-* Basemap
-* Raster
-* RasterLayer
-* RGBRenderer
-* StretchParameters
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
+* [RGBRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rgbrenderer.html)
+* [StretchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stretchparameters.html)
 
 ## Offline Data
 

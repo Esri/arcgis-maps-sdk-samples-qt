@@ -23,19 +23,19 @@ Pan and zoom on the map to view graphics for points, lines, and polygons (includ
 
 ## Relevant API
 
-* CubicBezierSegment
-* EllipticArcSegment
-* GeodesicEllipseParameters
-* Geometry
-* GeometryEngine
-* Graphic
-* GraphicsOverlay
-* PolygonBuilder
-* PolylineBuilder
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
+* [CubicBezierSegment](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-cubicbeziersegment.html)
+* [EllipticArcSegment](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-ellipticarcsegment.html)
+* [GeodesicEllipseParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodesicellipseparameters.html)
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [PolygonBuilder](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-polygonbuilder.html)
+* [PolylineBuilder](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-polylinebuilder.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplefillsymbol.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelinesymbol.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplemarkersymbol.html)
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## Additional information
 

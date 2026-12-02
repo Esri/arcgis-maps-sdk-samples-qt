@@ -30,18 +30,18 @@ free high ground in brown and areas covered by ice in teal). After processing co
 
 ## Relevant API
 
-* BooleanFieldFunction
-* Colormap
-* ColormapRenderer
-* ColorRamp
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* DiscreteField
-* DiscreteFieldFunction
-* Raster
-* RasterLayer
-* StretchRenderer
+* [BooleanFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-booleanfieldfunction.html)
+* [Colormap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormap.html)
+* [ColormapRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormaprenderer.html)
+* [ColorRamp](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colorramp.html)
+* [ContinuousField](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfield.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldfunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldsupplier.html)
+* [DiscreteField](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-discretefield.html)
+* [DiscreteFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-discretefieldfunction.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
+* [StretchRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stretchrenderer.html)
 
 ## About the data
 

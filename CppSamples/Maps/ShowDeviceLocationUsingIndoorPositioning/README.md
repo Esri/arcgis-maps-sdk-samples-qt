@@ -25,13 +25,13 @@ When there are no IPS beacons nearby, or other errors occur while initializing t
 
 ## Relevant API
 
-* ArcGISFeatureTable
-* FeatureTable
-* IndoorsLocationDataSource
-* LocationDisplay
-* LocationDisplayAutoPanMode
-* Map
-* MapView
+* [ArcGISFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisfeaturetable.html)
+* [FeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featuretable.html)
+* [IndoorsLocationDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-indoorslocationdatasource.html)
+* [LocationDisplay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html)
+* [LocationDisplayAutoPanMode](https://developers.arcgis.com/qt/cpp/api-reference/mapviewtypes-h.html#LocationDisplayAutoPanMode-enum)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## About the data
 

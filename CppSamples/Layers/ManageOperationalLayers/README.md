@@ -23,12 +23,12 @@ The second list shows layers that have been removed from the map. Select the men
 
 ## Relevant API
 
-* Map
-* ArcGISMapImageLayer
-* LayerListModel
-* LayerListModel::append
-* LayerListModel::move
-* LayerListModel::removeAt
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
+* [LayerListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layerlistmodel.html)
+* [LayerListModel::append](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layerlistmodel.html#append)
+* [LayerListModel::move](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layerlistmodel.html#move)
+* [LayerListModel::removeAt](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layerlistmodel.html#removeAt)
 
 ## Tags
 

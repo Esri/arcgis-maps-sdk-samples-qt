@@ -27,14 +27,14 @@ The sample provides an option to select a spatial operation. When an operation i
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
-* GeometryEngine::difference
-* GeometryEngine::intersection
-* GeometryEngine::symmetricDifference
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
+* [GeometryEngine::difference](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#difference)
+* [GeometryEngine::intersection](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#intersection)
+* [GeometryEngine::symmetricDifference](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#symmetricDifference)
 * GeometryEngine::union
-* Graphic
-* GraphicsOverlay
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
 
 ## Tags
 

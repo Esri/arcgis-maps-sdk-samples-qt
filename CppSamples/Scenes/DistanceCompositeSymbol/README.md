@@ -22,7 +22,7 @@ The sample starts looking at a plane. Zoom out from the plane to see it turn int
 
 ## Relevant API
 
-* DistanceCompositeSceneSymbol
+* [DistanceCompositeSceneSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-distancecompositescenesymbol.html)
 * Range
 * RangeCollection
 

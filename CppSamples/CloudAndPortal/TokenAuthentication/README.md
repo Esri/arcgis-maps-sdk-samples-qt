@@ -27,7 +27,7 @@ Once you launch the app, you will be challenged for an ArcGIS Online login to vi
 * Authenticator
 * Authentication::ArcGISCredential
 * Authentication::AuthenticationManager
-* PortalItem
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
 
 ## About the data
 

@@ -27,11 +27,11 @@ Select a map area from the Preplanned Map Areas list. Click the Download button 
 
 ## Relevant API
 
-* DownloadPreplannedOfflineMapJob
-* DownloadPreplannedOfflineMapParameters
-* DownloadPreplannedOfflineMapResult
-* OfflineMapTask
-* PreplannedMapArea
+* [DownloadPreplannedOfflineMapJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-downloadpreplannedofflinemapjob.html)
+* [DownloadPreplannedOfflineMapParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-downloadpreplannedofflinemapparameters.html)
+* [DownloadPreplannedOfflineMapResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-downloadpreplannedofflinemapresult.html)
+* [OfflineMapTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-offlinemaptask.html)
+* [PreplannedMapArea](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-preplannedmaparea.html)
 
 ## About the data
 

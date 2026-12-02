@@ -22,13 +22,13 @@ Use the sliders to control the parameters of the densify and generalize methods.
 
 ## Relevant API
 
-* GeometryEngine
-* Multipoint
-* Point
-* PointCollection
-* Polyline
-* SimpleLineSymbol
-* SpatialReference
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
+* [Multipoint](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multipoint.html)
+* [Point](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-point.html)
+* [PointCollection](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcollection.html)
+* [Polyline](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-polyline.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelinesymbol.html)
+* [SpatialReference](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-spatialreference.html)
 
 ## Tags
 

@@ -20,7 +20,7 @@ Pan around the scene and zoom in. Notice how many thousands of additional featur
 
 ## Relevant API
 
-* ArcGISSceneLayer
+* [ArcGISSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisscenelayer.html)
 
 ## About the data
 

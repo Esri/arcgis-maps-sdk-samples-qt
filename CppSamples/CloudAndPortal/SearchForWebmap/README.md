@@ -21,9 +21,9 @@ Enter search terms into the search bar. Once the search is complete, a list is p
 
 ## Relevant API
 
-* Portal
-* PortalItem
-* PortalQueryParameters
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
+* [PortalQueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalqueryparameters.html)
 * PortalQueryResultSet
 
 ## Tags

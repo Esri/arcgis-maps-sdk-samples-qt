@@ -27,10 +27,10 @@ Note: There are several types of KML features. This sample only identifies featu
 
 ## Relevant API
 
-* GeoView::identifyLayerAsync(...)
-* IdentifyLayerResult
-* KmlLayer
-* KmlPlacemark
+* [GeoView::identifyLayerAsync(...)](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#identifyLayerAsync)
+* [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
+* [KmlLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmllayer.html)
+* [KmlPlacemark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlplacemark.html)
 * KmlPlacemark::balloonContent()
 
 ## About the data

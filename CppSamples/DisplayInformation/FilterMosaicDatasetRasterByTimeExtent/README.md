@@ -23,11 +23,11 @@ When the sample starts, the mosaic dataset raster is displayed in a map view and
 
 ## Relevant API
 
-* Map
-* MapView
-* MosaicDatasetRaster
-* RasterLayer
-* TimeAware
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [MosaicDatasetRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mosaicdatasetraster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
+* [TimeAware](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-timeaware.html)
 
 ## Offline data
 

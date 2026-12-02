@@ -38,8 +38,8 @@ When prompted, enter your ArcGIS Online credentials.
 * Authentication::AuthenticationManager
 * Authentication::OAuthUserConfiguration
 * OAuthUserConfigurationManager
-* PortalInfo
-* PortalUser
+* [PortalInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalinfo.html)
+* [PortalUser](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portaluser.html)
 
 ## About the data
 

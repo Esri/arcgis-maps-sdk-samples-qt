@@ -29,24 +29,24 @@ Choose phases to be included in the report. Click "Run Report" to initiate a dow
 
 ## Relevant API
 
-* UtilityAssetType
-* UtilityCategoryComparison
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkAttribute
-* UtilityNetworkAttributeComparison
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceFunction
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [UtilityAssetType](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityassettype.html)
+* [UtilityCategoryComparison](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitycategorycomparison.html)
+* [UtilityDomainNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitydomainnetwork.html)
+* [UtilityElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelement.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelementtraceresult.html)
+* [UtilityNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetwork.html)
+* [UtilityNetworkAttribute](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkattribute.html)
+* [UtilityNetworkAttributeComparison](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkattributecomparison.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkdefinition.html)
+* [UtilityNetworkSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworksource.html)
+* [UtilityTerminal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityterminal.html)
+* [UtilityTier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytier.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceconfiguration.html)
+* [UtilityTraceFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytracefunction.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceparameters.html)
+* [UtilityTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceresult.html)
+* [UtilityTraceType](https://developers.arcgis.com/qt/cpp/api-reference/utilitynetworktypes-h.html#UtilityTraceType-enum)
+* [UtilityTraversability](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraversability.html)
 
 ## About the data
 

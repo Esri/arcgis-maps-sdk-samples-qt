@@ -49,12 +49,12 @@ Use the buttons in the settings view to undo or redo changes made to the geometr
 
 ## Relevant API
 
-* Geometry
-* GeometryEditor
-* Graphic
-* GraphicsOverlay
-* MapView
-* ProgrammaticReticleTool
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEditor](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditor.html)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [ProgrammaticReticleTool](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-programmaticreticletool.html)
 
 ## Additional information
 

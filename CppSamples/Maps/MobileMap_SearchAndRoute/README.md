@@ -23,14 +23,14 @@ A list of maps from a mobile map package will be displayed. If the map contains 
 
 ## Relevant API
 
-* GeocodeResult
-* MobileMapPackage
-* ReverseGeocodeParameters
-* Route
-* RouteParameters
-* RouteResult
-* RouteTask
-* TransportationNetworkDataset
+* [GeocodeResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocoderesult.html)
+* [MobileMapPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mobilemappackage.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-reversegeocodeparameters.html)
+* [Route](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-route.html)
+* [RouteParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeparameters.html)
+* [RouteResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeresult.html)
+* [RouteTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetask.html)
+* [TransportationNetworkDataset](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-transportationnetworkdataset.html)
 
 ## Offline data
 

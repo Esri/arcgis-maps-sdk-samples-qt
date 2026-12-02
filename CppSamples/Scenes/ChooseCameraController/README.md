@@ -19,12 +19,12 @@ The application loads with the default globe camera controller. To rotate and fi
 
 ## Relevant API
 
-* Scene
-* Camera
-* GlobeCameraController
-* OrbitGeoElementCameraController
-* OrbitLocationCameraController
-* SceneView
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [Camera](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-camera.html)
+* [GlobeCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-globecameracontroller.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitgeoelementcameracontroller.html)
+* [OrbitLocationCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitlocationcameracontroller.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## Tags
 

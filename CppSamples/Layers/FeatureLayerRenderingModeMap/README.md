@@ -24,11 +24,11 @@ Click 'Start Animation' to begin the same zoom animation on both static and dyna
 
 ## Relevant API
 
-* Map
-* FeatureLayer
-* FeatureLayer::renderingMode
-* LoadSettings
-* MapView
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureLayer::renderingMode](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html#renderingMode)
+* [LoadSettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-loadsettings.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Tags
 

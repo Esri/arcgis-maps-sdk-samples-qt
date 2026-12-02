@@ -21,9 +21,9 @@ Load the sample to see a raster function applied to a raster.
 
 ## Relevant API
 
-* Raster
-* RasterFunction
-* RasterLayer
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterfunction.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline Data
 

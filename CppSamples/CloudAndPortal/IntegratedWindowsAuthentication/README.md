@@ -24,7 +24,7 @@ Enter the URL to your IWA-secured portal in the text field at the top of the scr
 * Authenticator
 * Authentication::AuthenticationManager
 * Authentication::PasswordCredential
-* Portal
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
 
 ## About the data
 

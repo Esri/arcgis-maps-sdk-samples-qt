@@ -25,9 +25,9 @@ Choose a request mode from the combo box. Pan and zoom to see how the features u
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureRequestMode
-* ServiceFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureRequestMode](https://developers.arcgis.com/qt/cpp/api-reference/geodatabasetypes-h.html#FeatureRequestMode-enum)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 
 ## About the data
 

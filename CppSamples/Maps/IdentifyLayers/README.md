@@ -20,9 +20,9 @@ Tap to identify features. An alert will show all layers with features under the 
 
 ## Relevant API
 
-* IdentifyLayerResult
+* [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
 * IdentifyLayerResult::layerContent::name
-* IdentifyLayerResult::sublayerResults
+* [IdentifyLayerResult::sublayerResults](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html#sublayerResults)
 * MapView::identifyLayers
 
 ## Additional information

@@ -27,11 +27,11 @@ Pan and zoom around the map. Observe graphics that show utility associations bet
 
 ## Relevant API
 
-* GraphicsOverlay
-* ServiceGeodatabase
-* UtilityAssociation
-* UtilityAssociationType
-* UtilityNetwork
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html)
+* [UtilityAssociation](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityassociation.html)
+* [UtilityAssociationType](https://developers.arcgis.com/qt/cpp/api-reference/utilitynetworktypes-h.html#UtilityAssociationType-enum)
+* [UtilityNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetwork.html)
 
 ## About the data
 

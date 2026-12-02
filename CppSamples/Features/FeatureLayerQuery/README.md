@@ -25,10 +25,10 @@ This sample uses U.S. State polygon features from the [USA 2016 Daytime Populati
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureQueryResult
-* QueryParameters
-* ServiceFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurequeryresult.html)
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 
 ## Tags
 

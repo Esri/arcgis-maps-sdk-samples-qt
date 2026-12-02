@@ -23,11 +23,11 @@ Tap on the raster or press on the raster, hold, and move around the raster to id
 
 ## Relevant API
 
-* GeoView::identifyLayerAsync(...)
-* IdentifyLayerResult
-* RasterCell
-* RasterCell::attributes
-* RasterLayer
+* [GeoView::identifyLayerAsync(...)](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#identifyLayerAsync)
+* [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
+* [RasterCell](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rastercell.html)
+* [RasterCell::attributes](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rastercell.html#attributes)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline data
 

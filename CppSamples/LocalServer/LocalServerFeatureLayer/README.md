@@ -34,11 +34,11 @@ A Local Server and Local Feature Service will automatically be started. Once sta
 
 ## Relevant API
 
-* FeatureLayer
-* LocalFeatureService
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [LocalFeatureService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localfeatureservice.html)
 * LocalFeatureService::statusChanged
-* LocalServer
-* LocalServerStatus
+* [LocalServer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localserver.html)
+* [LocalServerStatus](https://developers.arcgis.com/qt/cpp/api-reference/localservertypes-h.html#LocalServerStatus-enum)
 
 ## Offline Data
 

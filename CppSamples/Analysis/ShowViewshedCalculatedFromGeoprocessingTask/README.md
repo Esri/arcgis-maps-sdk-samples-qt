@@ -26,12 +26,12 @@ Click the map to see all areas visible from that point within a 15km radius. Cli
 
 ## Relevant API
 
-* FeatureCollectionTable
-* GeoprocessingFeatures
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [FeatureCollectionTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectiontable.html)
+* [GeoprocessingFeatures](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingfeatures.html)
+* [GeoprocessingJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingjob.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingparameters.html)
+* [GeoprocessingResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingresult.html)
+* [GeoprocessingTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingtask.html)
 
 ## Tags
 

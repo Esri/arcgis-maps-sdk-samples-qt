@@ -25,12 +25,12 @@ Pan and zoom to explore the scene. Notice the labels showing installation dates 
 
 ## Relevant API
 
-* ArcadeLabelExpression
-* FeatureLayer
-* LabelDefinition
-* Scene
-* SceneView
-* TextSymbol
+* [ArcadeLabelExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcadelabelexpression.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [LabelDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-labeldefinition.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
+* [TextSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-textsymbol.html)
 
 ## About the data
 

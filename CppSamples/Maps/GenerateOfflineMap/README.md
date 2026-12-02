@@ -22,11 +22,11 @@ When the map loads, zoom to the extent you want to take offline. The red border 
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
-* Portal
+* [GenerateOfflineMapJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapjob.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapparameters.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapresult.html)
+* [OfflineMapTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-offlinemaptask.html)
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
 
 ## About the data
 

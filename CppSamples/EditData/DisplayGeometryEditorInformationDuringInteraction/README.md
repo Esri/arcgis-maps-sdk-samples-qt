@@ -25,12 +25,12 @@ Use the buttons in the settings view to undo or redo changes made to the geometr
 
 ## Relevant API
 
-* Geometry
-* GeometryEditor
-* GeometryEditorInteractionPreview
-* GeometryEditorInteractionType
-* Graphic
-* GraphicsOverlay
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEditor](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditor.html)
+* [GeometryEditorInteractionPreview](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditorinteractionpreview.html)
+* [GeometryEditorInteractionType](https://developers.arcgis.com/qt/cpp/api-reference/geometryeditortypes-h.html#GeometryEditorInteractionType-enum)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
 
 ## Additional information
 

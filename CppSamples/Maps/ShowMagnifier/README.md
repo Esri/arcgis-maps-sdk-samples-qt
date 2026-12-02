@@ -20,10 +20,10 @@ Tap and hold on the map to show a magnifier, then drag across the map to move th
 
 ## Relevant API
 
-* Map
-* MapView
-* MapView::setMagnifierMapPanningEnabled()
-* MapView::setMagnifierEnabled()
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [MapView::setMagnifierMapPanningEnabled()](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html#setMagnifierMapPanningEnabled)
+* [MapView::setMagnifierEnabled()](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html#setMagnifierEnabled)
 
 ## Additional information
 
