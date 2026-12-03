@@ -20,6 +20,7 @@ The sample loads displaying a maximum of 1000 features within the OGC API featur
 6. Use `mapView.setViewpointGeometryAsync()` with the OGC feature collection table extent to view the newly-queried features.
 
 ## Relevant API
+
 * [OgcFeatureCollectionTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-ogcfeaturecollectiontable.html)
 * [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
 * [TimeExtent](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-timeextent.html)

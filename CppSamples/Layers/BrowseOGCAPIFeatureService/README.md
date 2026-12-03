@@ -21,6 +21,7 @@ Select a layer to display from the drop-down list of layers available from the O
 7. Add the feature layer to the map.
 
 ## Relevant API
+
 * [OgcFeatureCollectionInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-ogcfeaturecollectioninfo.html)
 * [OgcFeatureCollectionTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-ogcfeaturecollectiontable.html)
 * [OgcFeatureService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-ogcfeatureservice.html)

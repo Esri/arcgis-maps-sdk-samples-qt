@@ -54,7 +54,7 @@ Use the "Cockpit view" button to offset and fix the camera into the cockpit of t
 
 ## Relevant API
 
-*   [OrbitGeoElementCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitgeoelementcameracontroller.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitgeoelementcameracontroller.html)
 
 ## Offline data
 

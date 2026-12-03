@@ -20,8 +20,8 @@ Each sublayer has a check box which can be used to toggle the visibility of the 
 
 ## Relevant API
 
-*   [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
-*   [ArcGISSublayerListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgissublayerlistmodel.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
+* [ArcGISSublayerListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgissublayerlistmodel.html)
 
 ## Tags
 

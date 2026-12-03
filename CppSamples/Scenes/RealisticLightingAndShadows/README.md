@@ -16,6 +16,7 @@ Select one of the three available lighting options to display that lighting effe
 4. Set the `lightingMode` of the scene view to `NoLight`, `Light`, or `LightAndShadows` with `m_sceneView->setSunLighting(LightingMode)`.
 
 ## Relevant API
+
 * [ArcGISSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisscenelayer.html)
 * [LightingMode](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#LightingMode-enum)
 * [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
