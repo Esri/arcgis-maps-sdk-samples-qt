@@ -24,7 +24,7 @@ Select a symbol and a color from each of the category lists to create an emoji. 
 ## Relevant API
 
 * [MultilayerPointSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multilayerpointsymbol.html)
-* Symbol::createSwatch
+* [Symbol::createSwatchAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbol.html#createSwatchAsync)
 * [SymbolLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbollayer.html)
 * [SymbolStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstyle.html)
 * [SymbolStyle::fetchSymbolAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstyle.html#fetchSymbolAsync)

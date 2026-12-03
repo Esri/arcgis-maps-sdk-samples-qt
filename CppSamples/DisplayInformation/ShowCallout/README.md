@@ -22,11 +22,8 @@ Tap anywhere on the map. A callout showing the WGS84 coordinates for the tapped 
 
 ## Relevant API
 
-* CalloutDefinition
+* [CalloutData](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-calloutdata.html)
 * [GeometryEngine::project](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#project)
-* GeoViewTappedEventArgs
-* MapView::geoViewTapped
-* MapView::showCalloutAt
 
 ## Tags
 

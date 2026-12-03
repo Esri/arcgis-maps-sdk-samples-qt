@@ -21,9 +21,9 @@ Tap to identify features. An alert will show all layers with features under the 
 ## Relevant API
 
 * [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
-* IdentifyLayerResult::layerContent::name
+* [LayerContent::name](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layercontent.html#name)
 * [IdentifyLayerResult::sublayerResults](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html#sublayerResults)
-* MapView::identifyLayers
+* [GeoView::identifyLayersAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#identifyLayersAsync)
 
 ## Additional information
 

@@ -25,8 +25,8 @@ Tap on the features to prompt a popup that displays information about the featur
 
 * [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
 * [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
-* PopupManager
-* PopupStackView
+* [Popup](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-popup.html)
+* [PopupView](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/PopupView.md)
 
 ## About the data
 

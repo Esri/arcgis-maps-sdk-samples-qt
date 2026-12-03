@@ -24,7 +24,7 @@ The map in the sample comes pre-populated with a set of bookmarks. Select a book
 
 * [Bookmark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-bookmark.html)
 * [BookmarkListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-bookmarklistmodel.html)
-* BookmarksView
+* [BookmarksView](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/BookmarksView.md)
 * [Viewpoint](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-viewpoint.html)
 
 ## Additional information

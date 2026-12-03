@@ -48,7 +48,7 @@ Camera Controls (Top Right Corner):
 * [OrbitGeoElementCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitgeoelementcameracontroller.html)
 * [Renderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderer.html)
 * [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
-* SceneProperties
+* [RendererSceneProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderersceneproperties.html)
 * [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 * [SurfacePlacement](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#SurfacePlacement-enum)
 

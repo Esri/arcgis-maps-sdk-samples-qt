@@ -34,10 +34,9 @@ When prompted, enter your ArcGIS Online credentials.
 
 ## Relevant API
 
-* Authenticator
-* Authentication::AuthenticationManager
-* Authentication::OAuthUserConfiguration
-* OAuthUserConfigurationManager
+* [Authentication Namespace](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication.html)
+* [OAuthUserConfigurationManager](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/common/src/OAuthUserConfigurationManager.h)
+* [Authentication::OAuthUserConfiguration](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication-oauthuserconfiguration.html)
 * [PortalInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalinfo.html)
 * [PortalUser](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portaluser.html)
 

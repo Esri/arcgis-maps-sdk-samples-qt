@@ -23,8 +23,8 @@ The sample starts looking at a plane. Zoom out from the plane to see it turn int
 ## Relevant API
 
 * [DistanceCompositeSceneSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-distancecompositescenesymbol.html)
-* Range
-* RangeCollection
+* [DistanceSymbolRange](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-distancesymbolrange.html)
+* [DistanceSymbolRangeListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-distancesymbolrangelistmodel.html)
 
 ## Offline Data
 

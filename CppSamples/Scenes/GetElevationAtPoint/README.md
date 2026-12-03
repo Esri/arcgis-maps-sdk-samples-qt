@@ -22,7 +22,7 @@ Click anywhere on the surface to get the elevation at that point.
 ## Relevant API
 
 * [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
-* BaseSurface
+* [Scene::baseSurface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html#baseSurface)
 * [ElevationSourceListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-elevationsourcelistmodel.html)
 * [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 

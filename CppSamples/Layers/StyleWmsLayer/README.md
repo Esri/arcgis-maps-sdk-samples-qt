@@ -23,7 +23,7 @@ Select one of the styles and the map will update the display with the selected s
 * [WmsLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmslayer.html)
 * [WmsSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmssublayer.html)
 * [WmsSublayer::currentStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmssublayer.html#currentStyle)
-* WmsSublayerInfo
+* [WmsSublayer::sublayerInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmssublayer.html#sublayerInfo)
 
 ## About the data
 

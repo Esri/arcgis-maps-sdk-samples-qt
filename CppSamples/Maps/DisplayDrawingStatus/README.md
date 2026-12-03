@@ -16,7 +16,7 @@ You may want to display a loading indicator while layers are loading.
 ## Relevant API
 
 * [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
-* drawStatus
+* [GeoView::drawStatus](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#drawStatus)
 * [MapQuickView::drawStatusChanged](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapquickview.html#drawStatusChanged)
 * [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 

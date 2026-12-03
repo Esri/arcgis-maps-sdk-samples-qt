@@ -31,7 +31,7 @@ Note: There are several types of KML features. This sample only identifies featu
 * [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
 * [KmlLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmllayer.html)
 * [KmlPlacemark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlplacemark.html)
-* KmlPlacemark::balloonContent()
+* [KmlNode::balloonContent](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlnode.html#balloonContent)
 
 ## About the data
 

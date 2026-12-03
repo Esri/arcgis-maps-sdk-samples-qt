@@ -23,7 +23,7 @@ The sample will start with an exploratory viewshed created from the initial came
 ## Relevant API
 
 * [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
-* ArcGISScene
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 * [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
 * [Camera](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-camera.html)
 * [ExploratoryLocationViewshed](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorylocationviewshed.html)

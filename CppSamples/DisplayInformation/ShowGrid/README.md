@@ -24,7 +24,7 @@ Tap on the `Change Grid` button in the toolbar to open a settings view. You can 
 
 ## Relevant API
 
-* ArcGISGrid
+* [Grid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-grid.html)
 * [LatitudeLongitudeGrid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-latitudelongitudegrid.html)
 * [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 * [MGRSGrid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mgrsgrid.html)

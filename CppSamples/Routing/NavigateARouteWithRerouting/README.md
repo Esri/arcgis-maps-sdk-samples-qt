@@ -32,7 +32,7 @@ Click 'Navigate' to simulate traveling and to receive directions from a preset s
 * [DestinationStatus](https://developers.arcgis.com/qt/cpp/api-reference/navigationtypes-h.html#DestinationStatus-enum)
 * [DirectionManeuver](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-directionmaneuver.html)
 * [Location](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-location.html)
-* LocationDataSource
+* [RouteTrackerLocationDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetrackerlocationdatasource.html)
 * [ReroutingStrategy](https://developers.arcgis.com/qt/cpp/api-reference/navigationtypes-h.html#ReroutingStrategy-enum)
 * [Route](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-route.html)
 * [RouteParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeparameters.html)

@@ -24,7 +24,7 @@ Maps can be created programatically in code and then serialized and saved as an 
 
 ## Relevant API
 - [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
-- Map::saveAs
+- [Map::saveAsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html#saveAsAsync)
 - [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
 
 ## Tags

@@ -27,7 +27,7 @@ Click 'Reset' to remove the definition expression on the feature layer, which re
 
 ## Relevant API
 
-* DefinitionExpression
+* [FeatureLayer::definitionExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html#definitionExpression)
 * [DisplayFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-displayfilter.html)
 * [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
 * [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)

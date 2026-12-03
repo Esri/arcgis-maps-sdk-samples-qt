@@ -23,7 +23,7 @@ Choose a unit system for the measurement. Click any location in the scene to sta
 
 * [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
 * [ExploratoryLocationDistanceMeasurement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorylocationdistancemeasurement.html)
-* MeasurementChanged
+* [ExploratoryLocationDistanceMeasurement::measurementChanged](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorylocationdistancemeasurement.html#measurementChanged)
 
 ## Additional information
 
