@@ -21,8 +21,8 @@ Enter the URL to your IWA-secured portal in the text field at the top of the scr
 
 ## Relevant API
 
-* [Authentication Namespace](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication.html)
-* [OAuthUserConfigurationManager](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/common/src/OAuthUserConfigurationManager.h)
+* [Authenticator](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/Authenticator.md)
+* [Authentication::AuthenticationManager](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication-authenticationmanager.html)
 * [Authentication::PasswordCredential](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication-passwordcredential.html)
 * [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
 
