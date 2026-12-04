@@ -22,11 +22,11 @@ When loaded, the sample displays a scene with a Building Scene Layer. By default
 
 ## Relevant API
 
-* ArcGISTiledElevationSource
-* BuildingSceneLayer
-* BuildingSublayer
-* LocalSceneView
-* Scene
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
+* [BuildingSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-buildingscenelayer.html)
+* [BuildingSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-buildingsublayer.html)
+* [LocalSceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localsceneview.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 
 ## Tags
 

@@ -23,9 +23,10 @@ Maps can be created programatically in code and then serialized and saved as an 
 3. Once the user is authenticated, `Map::saveAs` is called and a new `Map` is saved with the specified title, tags, and folder.
 
 ## Relevant API
-- Map
-- Map::saveAs
-- Portal
+
+* [Map::saveAsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html#saveAsAsync)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
 
 ## Tags
 

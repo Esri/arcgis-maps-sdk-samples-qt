@@ -24,11 +24,11 @@ The sample loads with a predefined simple renderer, which displays a red cross s
 
 ## Relevant API
 
-*   Graphic
-*   GraphicsOverlay
-*   Point
-*   SimpleMarkerSymbol
-*   SimpleRenderer
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [Point](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-point.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplemarkersymbol.html)
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## Additional information
 

@@ -29,11 +29,11 @@ Pick an operation, then tap on the map to perform the operation at that location
 
 ## Relevant API
 
-* Feature
-* FeatureEditResult
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [Feature](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-feature.html)
+* [FeatureEditResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featureeditresult.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html)
 
 ## Additional information
 

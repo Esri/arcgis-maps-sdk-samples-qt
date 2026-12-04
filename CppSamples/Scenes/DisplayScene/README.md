@@ -21,9 +21,9 @@ When loaded, the sample will display a scene. Pan and zoom to explore the scene.
 
 ## Relevant API
 
-* ArcGISTiledElevationSource
-* Scene
-* SceneView
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## Tags
 

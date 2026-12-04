@@ -29,14 +29,14 @@ The sample loads with a map centered on the Isle of Arran, Scotland, and runs a 
 
 ## Relevant API
 
-* ContinuousField
-* GeometryEngine
-* GraphicsOverlay
-* LineOfSight
-* LineOfSightFunction
-* LineOfSightParameters
-* LineOfSightPosition
-* ObserverTargetPairs
+* [ContinuousField](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfield.html)
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [LineOfSight](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-lineofsight.html)
+* [LineOfSightFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-lineofsightfunction.html)
+* [LineOfSightParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-lineofsightparameters.html)
+* [LineOfSightPosition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-lineofsightposition.html)
+* [ObserverTargetPairs](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-observertargetpairs.html)
 
 ## Offline data
 

@@ -22,8 +22,8 @@ Click anywhere on the map. A yellow cross will show at that location. A blue cir
 
 ## Relevant API
 
-* GeometryEngine
-* ProximityResult
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
+* [ProximityResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-proximityresult.html)
 
 ## Additional information
 

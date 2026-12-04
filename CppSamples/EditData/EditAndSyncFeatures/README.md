@@ -25,14 +25,14 @@ Pan and zoom to position the red rectangle around the area you want to take offl
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureTable
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* GeodatabaseSyncTask
-* SyncGeodatabaseJob
-* SyncGeodatabaseParameters
-* SyncLayerOption
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featuretable.html)
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generategeodatabasejob.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generategeodatabaseparameters.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabasesynctask.html)
+* [SyncGeodatabaseJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-syncgeodatabasejob.html)
+* [SyncGeodatabaseParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-syncgeodatabaseparameters.html)
+* [SyncLayerOption](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-synclayeroption.html)
 
 ## Offline Data
 To set up the sample's offline data, see the [Use offline data in the samples](https://github.com/Esri/arcgis-runtime-samples-qt#use-offline-data-in-the-samples) section of the Qt Samples repository overview.

@@ -21,9 +21,9 @@ Pan and zoom to explore the effect of the colormap applied to the raster.
 
 ## Relevant API
 
-* ColormapRenderer
-* Raster
-* RasterLayer
+* [ColormapRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormaprenderer.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline Data
 

@@ -24,18 +24,18 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 
 ## Relevant API
 
-* ArcadeExpression
-* FeatureFenceParameters
-* FenceGeotrigger
-* FenceGeotriggerNotificationInfo
-* FenceRuleType
-* GeoElement
-* Geotrigger
-* GeotriggerFeed
-* GeotriggerMonitor
-* GeotriggerNotificationInfo
-* ServiceFeatureTable
-* SimulatedLocationDataSource
+* [ArcadeExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcadeexpression.html)
+* [FeatureFenceParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurefenceparameters.html)
+* [FenceGeotrigger](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fencegeotrigger.html)
+* [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fencegeotriggernotificationinfo.html)
+* [FenceRuleType](https://developers.arcgis.com/qt/cpp/api-reference/geotriggerstypes-h.html#FenceRuleType-enum)
+* [GeoElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoelement.html)
+* [Geotrigger](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geotrigger.html)
+* [GeotriggerFeed](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geotriggerfeed.html)
+* [GeotriggerMonitor](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geotriggermonitor.html)
+* [GeotriggerNotificationInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geotriggernotificationinfo.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simulatedlocationdatasource.html)
 
 ## About the data
 

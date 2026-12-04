@@ -23,11 +23,11 @@ When launched, this sample displays a scene service with an `ArcGISSceneLayer`. 
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
-* Scene
-* SceneView
-* Surface
+* [ArcGISSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisscenelayer.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
+* [Surface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html)
 
 ## About the data
 

@@ -25,9 +25,9 @@ Click to turn on the mouse move event listener, then move the mouse to update th
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryLocationLineOfSight
-* SceneView
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [ExploratoryLocationLineOfSight](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorylocationlineofsight.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## Tags
 

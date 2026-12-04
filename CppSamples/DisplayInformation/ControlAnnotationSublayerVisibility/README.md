@@ -25,9 +25,9 @@ Use the checkboxes to manually set "Open" and "Closed" annotation sublayers visi
 
 ## Relevant API
 
-* AnnotationLayer
-* AnnotationSublayer
-* LayerContent
+* [AnnotationLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-annotationlayer.html)
+* [AnnotationSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-annotationsublayer.html)
+* [LayerContent](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layercontent.html)
 
 ## Offline Data
 

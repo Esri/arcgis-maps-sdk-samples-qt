@@ -35,10 +35,10 @@ The author of a web map can support the use of basemaps which are already on a d
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
+* [GenerateOfflineMapJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapjob.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapparameters.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapresult.html)
+* [OfflineMapTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-offlinemaptask.html)
 
 ## Offline data
 

@@ -23,11 +23,11 @@ Pan and zoom into the desired area, making sure the area is within the red bound
 
 ## Relevant API
 
-* ArcGISTiledLayer
-* ExportTileCacheJob
-* ExportTileCacheParameters
-* ExportTileCacheTask
-* TileCache
+* [ArcGISTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledlayer.html)
+* [ExportTileCacheJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exporttilecachejob.html)
+* [ExportTileCacheParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exporttilecacheparameters.html)
+* [ExportTileCacheTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exporttilecachetask.html)
+* [TileCache](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-tilecache.html)
 
 ## About the data
 

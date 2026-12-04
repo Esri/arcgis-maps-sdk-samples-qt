@@ -8,6 +8,9 @@ Get the draw status of your map view or scene view to know when all layers in th
 
 You may want to display a loading indicator while layers are loading.
 
+## How to use the sample
+The loading indicator appears while the map draws.
+
 ## How it works
 
 1. Create a `MapView` and connect to the `MapQuickView::drawStatusChanged` signal.
@@ -15,10 +18,10 @@ You may want to display a loading indicator while layers are loading.
 
 ## Relevant API
 
-* Map
-* drawStatus
-* MapQuickView::drawStatusChanged
-* MapView
+* [GeoView::drawStatus](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#drawStatus)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapQuickView::drawStatusChanged](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapquickview.html#drawStatusChanged)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Tags
 

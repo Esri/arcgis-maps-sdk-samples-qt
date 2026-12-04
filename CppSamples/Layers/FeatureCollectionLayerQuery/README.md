@@ -22,14 +22,14 @@ When launched, this sample displays a map with point features as a feature colle
 
 ## Relevant API
 
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* FeatureLayer
-* FeatureQueryResult
-* FeatureTable
-* QueryParameters
-* ServiceFeatureTable
+* [FeatureCollection](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollection.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectionlayer.html)
+* [FeatureCollectionTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectiontable.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurequeryresult.html)
+* [FeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featuretable.html)
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 
 ## About the data
 

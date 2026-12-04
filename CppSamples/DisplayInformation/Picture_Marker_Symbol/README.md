@@ -19,7 +19,7 @@ When launched, this sample displays a map with three picture marker symbols. Pan
 
 ## Relevant API
 
-* PictureMarkerSymbol
+* [PictureMarkerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-picturemarkersymbol.html)
 
 ## Offline Data
 To set up the sample's offline data, see the [Use offline data in the samples](https://github.com/Esri/arcgis-runtime-samples-qt#use-offline-data-in-the-samples) section of the Qt Samples repository overview.

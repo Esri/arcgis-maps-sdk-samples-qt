@@ -22,10 +22,10 @@ The message button will show the last message received from the KML network reso
 
 ## Relevant API
 
-* KmlDataset(Url)
-* KmlLayer(KmlDataset)
-* KmlNetworkLink
-* kmlNetworkLinkMessageReceived
+* [KmlDataset(Url)](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldataset.html)
+* [KmlDataset::kmlNetworkLinkMessageReceived](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldataset.html#kmlNetworkLinkMessageReceived)
+* [KmlLayer(KmlDataset)](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmllayer.html)
+* [KmlNetworkLink](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlnetworklink.html)
 
 ## About the data
 

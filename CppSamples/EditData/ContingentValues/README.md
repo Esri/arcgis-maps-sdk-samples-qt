@@ -30,13 +30,13 @@ Tap on the map to add a feature symbolizing a bird's nest. Then choose values de
 
 ## Relevant API
 
-* ContingencyConstraintViolation
-* ContingentCodedValue
-* ContingentRangeValue
-* ContingentValuesDefinition
-* ContingentValuesResult
-* Geodatabase
-* GeodatabaseFeatureTable
+* [ContingencyConstraintViolation](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-contingencyconstraintviolation.html)
+* [ContingentCodedValue](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-contingentcodedvalue.html)
+* [ContingentRangeValue](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-contingentrangevalue.html)
+* [ContingentValuesDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-contingentvaluesdefinition.html)
+* [ContingentValuesResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-contingentvaluesresult.html)
+* [Geodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html)
+* [GeodatabaseFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabasefeaturetable.html)
 
 ## Offline Data
 

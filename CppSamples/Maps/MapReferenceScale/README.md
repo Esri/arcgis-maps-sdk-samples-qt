@@ -23,8 +23,8 @@ Map annotations are typically only relevant at certain scales. For instance, ann
 
 ## Relevant API
 
-* Map
-* FeatureLayer
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
 
 ## Additional information
 

@@ -23,11 +23,11 @@ The raster function is applied automatically when the sample starts and the resu
 
 ## Relevant API
 
-* ImageServiceRaster
-* Raster
-* RasterFunction
-* RasterFunctionArguments
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-imageserviceraster.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterfunction.html)
+* [RasterFunctionArguments](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterfunctionarguments.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## About the data
 

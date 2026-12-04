@@ -21,9 +21,9 @@ When the sample starts, a raster will be loaded from a GeoPackage and displayed 
 
 ## Relevant API
 
-* GeoPackage
-* GeoPackageRaster
-* RasterLayer
+* [GeoPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html)
+* [GeoPackageRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackageraster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline Data
 

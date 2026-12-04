@@ -28,10 +28,10 @@ This sample displays a local scene clipped to an extent. Pan and zoom to explore
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
-* LocalSceneView
-* Scene
+* [ArcGISSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisscenelayer.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
+* [LocalSceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localsceneview.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 
 ## About the data
 

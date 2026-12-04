@@ -24,12 +24,12 @@ Tap on the map to add multiple types of features. To apply edits directly, unche
 
 ## Relevant API
 
-* Geodatabase
-* Geodatabase::beginTransaction
-* Geodatabase::commitTransaction
-* Geodatabase::isInTransaction
-* Geodatabase::rollbackTransaction
-* GeometryEditor
+* [Geodatabase::beginTransaction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html#beginTransaction)
+* [Geodatabase::commitTransaction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html#commitTransaction)
+* [Geodatabase::isInTransaction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html#isInTransaction)
+* [Geodatabase::rollbackTransaction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html#rollbackTransaction)
+* [Geodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html)
+* [GeometryEditor](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditor.html)
 
 ## Offline data
 

@@ -21,11 +21,11 @@ Click the button to apply a new symbology renderer to the feature layer created 
 
 ## Relevant API
 
-* FeatureLayer
-* ShapefileFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [ShapefileFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-shapefilefeaturetable.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplefillsymbol.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelinesymbol.html)
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## Offline Data
 To set up the sample's offline data, see the [Use offline data in the samples](https://github.com/Esri/arcgis-runtime-samples-qt#use-offline-data-in-the-samples) section of the Qt Samples repository overview.

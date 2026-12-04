@@ -22,10 +22,10 @@ Zoom to any extent. Then click 'Generate Geodatabse' to generate a geodatabase o
 
 ## Relevant API
 
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* Geodatabase
-* GeodatabaseSyncTask
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generategeodatabasejob.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generategeodatabaseparameters.html)
+* [Geodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabasesynctask.html)
 
 ## Offline Data
 

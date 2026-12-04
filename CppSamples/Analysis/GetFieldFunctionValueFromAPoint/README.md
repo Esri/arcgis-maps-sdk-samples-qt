@@ -29,20 +29,20 @@ Red areas indicate terrain that would have no ground clearance given the set alt
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
-* BooleanFieldSampleFunction
-* CalloutData
-* Colormap
-* ColormapRenderer
-* ContinuousFieldFunction
-* ContinuousFieldSampleFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
-* FloatSupplier
-* MinMaxStretchParameters
-* PictureMarkerSymbol
-* StretchRenderer
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [BooleanFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-booleanfieldfunction.html)
+* [BooleanFieldSampleFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-booleanfieldsamplefunction.html)
+* [CalloutData](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-calloutdata.html)
+* [Colormap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormap.html)
+* [ColormapRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormaprenderer.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldfunction.html)
+* [ContinuousFieldSampleFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldsamplefunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldsupplier.html)
+* [FieldAnalysis](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fieldanalysis.html)
+* [FloatSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-floatsupplier.html)
+* [MinMaxStretchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-minmaxstretchparameters.html)
+* [PictureMarkerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-picturemarkersymbol.html)
+* [StretchRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stretchrenderer.html)
 
 ## About the data
 

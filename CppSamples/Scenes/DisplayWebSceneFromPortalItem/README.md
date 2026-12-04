@@ -22,9 +22,9 @@ To open a web scene from a portal item:
 
 ## Relevant API
 
-* PortalItem
-* Scene
-* SceneView
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## About the data
 

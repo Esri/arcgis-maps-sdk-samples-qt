@@ -23,10 +23,10 @@ Tap on the features to prompt a popup that displays information about the featur
 
 ## Relevant API
 
-* IdentifyLayerResult
-* Map
-* PopupManager
-* PopupStackView
+* [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [Popup](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-popup.html)
+* [PopupView](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/PopupView.md)
 
 ## About the data
 

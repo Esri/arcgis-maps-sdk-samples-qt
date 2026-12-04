@@ -20,8 +20,8 @@ Simply launch the sample to see a raster from an image service being used on a m
 
 ## Relevant API
 
-*  ImageServiceRaster
-*  RasterLayer
+*  [ImageServiceRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-imageserviceraster.html)
+*  [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## About the data
 

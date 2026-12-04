@@ -35,12 +35,12 @@ Once the scene is loaded, click the "Building Filter Settings" button to view th
 
 ## Relevant API
 
-* BuildingComponentSublayer
-* BuildingFilter
-* BuildingFilterBlock
-* BuildingSceneLayer
-* LocalSceneView
-* Scene
+* [BuildingComponentSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-buildingcomponentsublayer.html)
+* [BuildingFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-buildingfilter.html)
+* [BuildingFilterBlock](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-buildingfilterblock.html)
+* [BuildingSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-buildingscenelayer.html)
+* [LocalSceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localsceneview.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 
 ## About the data
 

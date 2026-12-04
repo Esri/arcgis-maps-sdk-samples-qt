@@ -19,16 +19,16 @@ Input the name of a U.S. state into the text field. When you click "search", a q
 3. Perform the query using `queryFeaturesAsync(query)` on the service feature table.
 4. When complete, the query will return a `FeatureQueryResult` which can be iterated over to get the matching features.
 
+## Relevant API
+
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurequeryresult.html)
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+
 ## About the data
 
 This sample uses U.S. State polygon features from the [USA 2016 Daytime Population](https://www.arcgis.com/home/item.html?id=f01f0eda766344e29f42031e7bfb7d04) feature service.
-
-## Relevant API
-
-* FeatureLayer
-* FeatureQueryResult
-* QueryParameters
-* ServiceFeatureTable
 
 ## Tags
 

@@ -19,8 +19,8 @@ Tap on the map to add points. Click "Convex hull" button to generate the convex 
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
 
 ## Tags
 
