@@ -4,7 +4,7 @@ Control the behavior of the camera in a scene.
 
 ![](screenshot.png)
 
-## Use Case
+## Use case
 
 The globe camera controller (the default camera controller in all new scenes) allows a user to explore the scene freely by zooming in/out and panning around the globe. The orbit camera controllers fix the camera to look at a target location or geoelement. A primary use case is for following moving objects like cars and planes.
 
@@ -28,4 +28,4 @@ The application loads with the default globe camera controller. To rotate and fi
 
 ## Tags
 
-camera controller, Camera, SceneView, 3D
+3D, Camera, camera controller, SceneView

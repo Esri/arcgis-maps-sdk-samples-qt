@@ -28,4 +28,4 @@ Click on the button to reload the Map. The load status of the Map will be displa
 
 ## Tags
 
-LoadStatus, Map, Loadable pattern
+Loadable pattern, LoadStatus, Map 

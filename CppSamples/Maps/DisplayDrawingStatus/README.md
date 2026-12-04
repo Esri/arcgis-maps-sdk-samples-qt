@@ -8,6 +8,9 @@ Get the draw status of your map view or scene view to know when all layers in th
 
 You may want to display a loading indicator while layers are loading.
 
+## How to use the sample
+The loading indicator appears while the map draws.
+
 ## How it works
 
 1. Create a `MapView` and connect to the `MapQuickView::drawStatusChanged` signal.

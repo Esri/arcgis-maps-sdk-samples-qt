@@ -22,9 +22,6 @@ Tap a feature on the map to open a callout displaying the number of attachments.
 6. To delete an attachment from the selected ArcGISFeature, use the `ArcGISFeature.deleteAttachmentAsync()`.
 7. By default, edits are automatically applied to the service and `applyEditsAsync` does not need to be called.
 
-## Additional information
-
-Attachments can only be added to and accessed on service feature tables when their hasAttachments property is true.
 
 ## Relevant API
 
@@ -34,9 +31,12 @@ Attachments can only be added to and accessed on service feature tables when the
 * [AttachmentListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html)
 * [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
 * [ServiceFeatureTable::applyEditsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html#applyEditsAsync)
-* [ServiceFeatureTable::applyEditsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html#applyEditsAsync)
 * [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+
+## Additional information
+
+Attachments can only be added to and accessed on service feature tables when their hasAttachments property is true.
 
 ## Tags
 
-Edit and Manage Data, image, JPEG, picture, PDF, PNG, TXT
+Edit and Manage Data, image, JPEG, PDF, picture, PNG, TXT

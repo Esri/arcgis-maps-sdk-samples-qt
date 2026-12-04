@@ -4,6 +4,10 @@ Changes the appearance of the atmosphere in a scene.
 
 ![](screenshot.png)
 
+## Use case
+
+Atmosphere effects can be used to adjust the appearance of the sky and horizon in a scene.
+
 ## How to use the sample
 
 Select one of the three available atmosphere effects. The sky will change to display the selected atmosphere effect.
@@ -19,7 +23,7 @@ Select one of the three available atmosphere effects. The sky will change to dis
 * [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 * [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
-## Additional Information
+## Additional information
 
 There are three atmosphere effect options:
 

@@ -10,7 +10,7 @@ A service area shows locations that can be reached from a facility based off a c
 
 You might calculate the region around a hospital in which ambulances can service in 30 min or less.
 
-## How to use sample
+## How to use the sample
 
 - In order to find any services areas at least one `ServiceAreaFaciltiy` needs to be added.
 

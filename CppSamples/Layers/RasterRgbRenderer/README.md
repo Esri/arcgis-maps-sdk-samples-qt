@@ -12,7 +12,7 @@ An RGB renderer is used to adjust the color bands of a multispectral image. Remo
 
 Tap on "Edit renderer" to change the settings for the rgb renderer. The sample allows you to change the stretch type and the parameters for each type. You can tap on the "Render" button to update the raster.
 
-# How it works
+## How it works
 
 1. Create a `Raster` from a from a multispectral raster file.
 2. Create a `RasterLayer` from the raster.

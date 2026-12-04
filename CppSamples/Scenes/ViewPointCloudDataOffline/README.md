@@ -23,10 +23,6 @@ The sample starts with a point cloud layer loaded and draped on top of a scene. 
 
 * [PointCloudLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudlayer.html)
 
-## About the data
-
-This point cloud data comes from Balboa Park in San Diego, California. Created and provided by USGS.
-
 ## Offline data
 
 Read more about how to set up the sample's offline data [here](http://links.esri.com/ArcGISRuntimeQtSamples#use-offline-data-in-the-samples).
@@ -35,6 +31,10 @@ Link | Local Location
 ---------|-------|
 |[San Diego Point Cloud SLPK](https://www.arcgis.com/home/item.html?id=34da965ca51d4c68aa9b3a38edb29e00)| `<userhome>`/ArcGIS/Runtime/Data/slpk/sandiego-north-balboa-pointcloud.slpk |
 
+## About the data
+
+This point cloud data comes from Balboa Park in San Diego, California. Created and provided by USGS.
+
 ## Tags
 
-3D, point cloud, lidar
+3D, lidar, point cloud
