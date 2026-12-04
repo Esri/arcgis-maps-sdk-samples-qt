@@ -20,10 +20,10 @@ A web map can be selected from the list. On selection the web map displays in th
 
 ## Relevant API
 
-* Map
-* MapView
-* Portal
-* PortalItem
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
 
 ## About the data
 

@@ -30,9 +30,9 @@ The layers in the map will be displayed in a table of contents. Toggle the check
 
 ## Relevant API
 
-* GroupLayer
-* GroupLayer::visibilityMode
-* LayerContent
+* [GroupLayer::visibilityMode](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-grouplayer.html#visibilityMode)
+* [GroupLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-grouplayer.html)
+* [LayerContent](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layercontent.html)
 
 ## Additional information
 

@@ -35,11 +35,11 @@ Zoom in and out of the map to see alternate symbols at each scale. The symbology
 
 ## Relevant API
 
-* MultilayerSymbol
-* SimpleMarkerSymbol
-* SymbolReferenceProperties
-* UniqueValue
-* UniqueValueRenderer
+* [MultilayerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multilayersymbol.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplemarkersymbol.html)
+* [SymbolReferenceProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolreferenceproperties.html)
+* [UniqueValue](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-uniquevalue.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-uniquevaluerenderer.html)
 
 ## About the data
 

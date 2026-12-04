@@ -24,10 +24,10 @@ To search for certain symbols, enter text into one or more search boxes and clic
 
 ## Relevant API
 
-* DictionarySymbolStyle
-* Symbol
-* SymbolStyleSearchParameters
-* SymbolStyleSearchResultListModel
+* [DictionarySymbolStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dictionarysymbolstyle.html)
+* [Symbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbol.html)
+* [SymbolStyleSearchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstylesearchparameters.html)
+* [SymbolStyleSearchResultListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstylesearchresultlistmodel.html)
 
 ## Offline Data
 

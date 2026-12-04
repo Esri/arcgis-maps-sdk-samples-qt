@@ -21,10 +21,10 @@ Launch the app to view the "San Francisco offline tile package" as the basemap.
 
 ## Relevant API
 
-* ArcGISTiledLayer
-* Basemap
-* Map
-* TileCache
+* [ArcGISTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledlayer.html)
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [TileCache](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-tilecache.html)
 
 ## Offline Data
 

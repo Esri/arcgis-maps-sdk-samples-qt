@@ -21,7 +21,7 @@ Run the sample and view the map image layer. As you navigate the map, the layer 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
 
 ## Tags
 

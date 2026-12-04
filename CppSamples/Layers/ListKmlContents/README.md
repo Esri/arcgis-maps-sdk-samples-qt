@@ -21,18 +21,18 @@ The contents of the KML file are shown in a list of buttons. Select a node to zo
 
 ## Relevant API
 
-* KmlContainer
-* KmlDataset
-* KmlDocument
-* KmlFolder
-* KmlGroundOverlay
-* KmlLayer
-* KmlNetworkLink
-* KmlNode
-* KmlPhotoOverlay
-* KmlPlacemark
-* KmlScreenOverlay
-* KmlViewpoint
+* [KmlContainer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlcontainer.html)
+* [KmlDataset](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldataset.html)
+* [KmlDocument](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldocument.html)
+* [KmlFolder](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlfolder.html)
+* [KmlGroundOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlgroundoverlay.html)
+* [KmlLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmllayer.html)
+* [KmlNetworkLink](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlnetworklink.html)
+* [KmlNode](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlnode.html)
+* [KmlPhotoOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlphotooverlay.html)
+* [KmlPlacemark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlplacemark.html)
+* [KmlScreenOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlscreenoverlay.html)
+* [KmlViewpoint](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlviewpoint.html)
 
 ## Offline data
 

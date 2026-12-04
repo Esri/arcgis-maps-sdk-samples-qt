@@ -25,10 +25,10 @@ Use the play button to step through the data one day at a time. Use the previous
 
 ## Relevant API
 
-* FeatureLayer
-* Map
-* MapView
-* ServiceFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 
 ## Additional information
 

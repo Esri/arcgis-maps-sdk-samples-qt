@@ -20,8 +20,8 @@ Use the slider to rotate the map.
 
 ## Relevant API
 
-* Map
-* MapView
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Tags
 

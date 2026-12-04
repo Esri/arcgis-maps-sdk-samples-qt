@@ -21,8 +21,8 @@ Pan or zoom across the map view to browse through the tourist attractions featur
 
 ## Relevant API
 
-* MapView
-* OverviewMap
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [OverviewMap](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/OverviewMap.md)
 
 ## About the data
 

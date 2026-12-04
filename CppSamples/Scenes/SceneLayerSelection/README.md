@@ -22,9 +22,9 @@ Click on a building in the scene layer to select it. Deselect buildings by click
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* Scene
-* SceneView
+* [ArcGISSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisscenelayer.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## About the data
 

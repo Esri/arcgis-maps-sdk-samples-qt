@@ -23,15 +23,15 @@ The sample loads multilayer symbols for points, polylines, and polygons.
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* MultiLayerPointSymbol
-* MultiLayerPolygonSymbol
-* MultiLayerPolylineSymbol
-* PictureMarkerSymbolLayer
-* SolidFillSymbolLayer
-* SolidStrokeSymbolLayer
-* VectorMarkerSymbolLayer
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [MultilayerPointSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multilayerpointsymbol.html)
+* [MultiLayerPolygonSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multilayerpolygonsymbol.html)
+* [MultiLayerPolylineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multilayerpolylinesymbol.html)
+* [PictureMarkerSymbolLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-picturemarkersymbollayer.html)
+* [SolidFillSymbolLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-solidfillsymbollayer.html)
+* [SolidStrokeSymbolLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-solidstrokesymbollayer.html)
+* [VectorMarkerSymbolLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-vectormarkersymbollayer.html)
 
 ## About the data
 

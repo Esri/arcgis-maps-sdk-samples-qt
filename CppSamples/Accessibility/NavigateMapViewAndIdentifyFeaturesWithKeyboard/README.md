@@ -26,12 +26,12 @@ Use the arrow keys to pan and <kbd>+</kbd> / <kbd>-</kbd> to zoom. Use <kbd>A</k
 
 ## Relevant API
 
-* Envelope
-* FeatureLayer
-* Graphic
-* GraphicsOverlay
-* Map
-* MapView
+* [Envelope](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-envelope.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## About the data
 

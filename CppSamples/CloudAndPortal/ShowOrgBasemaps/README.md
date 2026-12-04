@@ -26,11 +26,10 @@ You'll be prompted to load a portal anonymously or with a log-in. After you sign
 
 ## Relevant API
 
-* Authentication::OAuthUserConfiguration
-* Authenticator
-* OAuthUserConfigurationManager
-* Portal
-* Portal::fetchBasemapsAsync
+* [Authentication::AuthenticationManager](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication-authenticationmanager.html)
+* [Authenticator](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/Authenticator.md)
+* [Portal::fetchBasemapsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html#fetchBasemapsAsync)
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
 
 ## Additional information
 

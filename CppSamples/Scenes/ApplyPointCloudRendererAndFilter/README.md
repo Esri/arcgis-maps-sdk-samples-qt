@@ -34,18 +34,18 @@ Use the filter controls to show points that match selected classification codes,
 
 ## Relevant API
 
-* PointCloudBitfieldFilter
-* PointCloudClassBreaksRenderer
-* PointCloudColorClassBreak
-* PointCloudColorStop
-* PointCloudColorUniqueValue
-* PointCloudLayer
-* PointCloudReturnFilter
-* PointCloudRgbRenderer
-* PointCloudSplatAlgorithm
-* PointCloudStretchRenderer
-* PointCloudUniqueValueRenderer
-* PointCloudValueFilter
+* [PointCloudBitfieldFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudbitfieldfilter.html)
+* [PointCloudClassBreaksRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudclassbreaksrenderer.html)
+* [PointCloudColorClassBreak](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudcolorclassbreak.html)
+* [PointCloudColorStop](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudcolorstop.html)
+* [PointCloudColorUniqueValue](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudcoloruniquevalue.html)
+* [PointCloudLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudlayer.html)
+* [PointCloudReturnFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudreturnfilter.html)
+* [PointCloudRgbRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudrgbrenderer.html)
+* [PointCloudSplatAlgorithm](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudsplatalgorithm.html)
+* [PointCloudStretchRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudstretchrenderer.html)
+* [PointCloudUniqueValueRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointclouduniquevaluerenderer.html)
+* [PointCloudValueFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-pointcloudvaluefilter.html)
 
 ## About the data
 

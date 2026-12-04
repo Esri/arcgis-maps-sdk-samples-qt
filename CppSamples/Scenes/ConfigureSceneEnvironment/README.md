@@ -52,12 +52,12 @@ If sun lighting is active, the slider under the buttons will set the hour of the
 
 ## Relevant API
 
-* LocalSceneView
-* Scene
-* SceneEnvironment
-* SceneLighting
-* SunLighting
-* VirtualLighting
+* [LocalSceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localsceneview.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneEnvironment](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneenvironment.html)
+* [SceneLighting](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scenelighting.html)
+* [SunLighting](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sunlighting.html)
+* [VirtualLighting](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-virtuallighting.html)
 
 ## About the data
 

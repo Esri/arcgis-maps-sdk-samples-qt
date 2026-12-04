@@ -32,16 +32,16 @@ When opened, the sample displays an electronic navigational chart. Tap on the ma
 
 ## Relevant API
 
-* EncCell
-* EncDataset
-* EncDisplaySettings
-* EncEnvironmentSettings
-* EncExchangeSet
-* EncLayer
-* EncMarinerSettings
-* EncTextGroupVisibilitySettings
-* EncViewingGroupSettings
-* IdentifyLayerResult
+* [EncCell](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-enccell.html)
+* [EncDataset](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-encdataset.html)
+* [EncDisplaySettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-encdisplaysettings.html)
+* [EncEnvironmentSettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-encenvironmentsettings.html)
+* [EncExchangeSet](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-encexchangeset.html)
+* [EncLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-enclayer.html)
+* [EncMarinerSettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-encmarinersettings.html)
+* [EncTextGroupVisibilitySettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-enctextgroupvisibilitysettings.html)
+* [EncViewingGroupSettings](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-encviewinggroupsettings.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
 
 ## Offline data
 

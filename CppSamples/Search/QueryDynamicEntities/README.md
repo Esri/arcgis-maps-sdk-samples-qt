@@ -26,14 +26,14 @@ Tap the "Query Flights" button and select a query to perform from the menu. Once
 
 ## Relevant API
 
-* DynamicEntity
-* DynamicEntityChangedInfo
-* DynamicEntityDataSource
-* DynamicEntityDataSourceInfo
-* DynamicEntityLayer
-* DynamicEntityObservation
-* DynamicEntityQueryParameters
-* DynamicEntityQueryResult
+* [DynamicEntity](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentity.html)
+* [DynamicEntityChangedInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitychangedinfo.html)
+* [DynamicEntityDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitydatasource.html)
+* [DynamicEntityDataSourceInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitydatasourceinfo.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitylayer.html)
+* [DynamicEntityObservation](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentityobservation.html)
+* [DynamicEntityQueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentityqueryparameters.html)
+* [DynamicEntityQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentityqueryresult.html)
 
 ## About the data
 

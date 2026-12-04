@@ -23,15 +23,15 @@ Select a symbol and a color from each of the category lists to create an emoji. 
 
 ## Relevant API
 
-* MultilayerPointSymbol
-* Symbol::createSwatch
-* SymbolLayer
-* SymbolStyle
-* SymbolStyle::fetchSymbolAsync
-* SymbolStyle::searchSymbolsAsync
-* SymbolStyleSearchParameters
-* SymbolStyleSearchResult
-* SymbolStyleSearchResultListModel
+* [MultilayerPointSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-multilayerpointsymbol.html)
+* [Symbol::createSwatchAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbol.html#createSwatchAsync)
+* [SymbolLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbollayer.html)
+* [SymbolStyle::fetchSymbolAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstyle.html#fetchSymbolAsync)
+* [SymbolStyle::searchSymbolsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstyle.html#searchSymbolsAsync)
+* [SymbolStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstyle.html)
+* [SymbolStyleSearchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstylesearchparameters.html)
+* [SymbolStyleSearchResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstylesearchresult.html)
+* [SymbolStyleSearchResultListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-symbolstylesearchresultlistmodel.html)
 
 ## Offline Data
 

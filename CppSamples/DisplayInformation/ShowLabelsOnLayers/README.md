@@ -27,10 +27,10 @@ To show custom labels on a feature layer:
 
 ## Relevant API
 
-* ArcadeLabelExpression
-* FeatureLayer
-* LabelDefinition
-* TextSymbol
+* [ArcadeLabelExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcadelabelexpression.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [LabelDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-labeldefinition.html)
+* [TextSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-textsymbol.html)
 
 ## About the data
 

@@ -20,8 +20,8 @@ The sample will load with a map showing a basemap and a loaded raster layer. Tap
 
 ## Relevant API
 
-* Raster
-* RasterLayer
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline Data
 

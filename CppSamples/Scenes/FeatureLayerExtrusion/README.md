@@ -23,13 +23,13 @@ Press the button to switch between using population density and total population
 
 ## Relevant API
 
-* ExtrusionExpression
-* ExtrusionMode
-* FeatureLayer
-* FeatureRenderingMode
-* SceneProperties
-* ServiceFeatureTable
-* SimpleRenderer
+* [ExtrusionMode](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#ExtrusionMode-enum)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureRenderingMode](https://developers.arcgis.com/qt/cpp/api-reference/maptypes-h.html#FeatureRenderingMode-enum)
+* [Renderer::setSceneProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderer.html#setSceneProperties)
+* [RendererSceneProperties::extrusionExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderersceneproperties.html#extrusionExpression)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## Tags
 

@@ -22,8 +22,8 @@ Use the FloorFilter control to select a site, facility, and floor. The map updat
 
 ## Relevant API
 
-* FloorFilter
-* FloorManager
+* [FloorFilter](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/FloorFilter.md)
+* [FloorManager](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-floormanager.html)
 
 ## About the data
 

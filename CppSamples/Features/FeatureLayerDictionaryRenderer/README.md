@@ -30,8 +30,8 @@ Pan and zoom around the map. Observe the displayed military symbology on the map
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
+* [DictionaryRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dictionaryrenderer.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dictionarysymbolstyle.html)
 
 ## Offline Data
 

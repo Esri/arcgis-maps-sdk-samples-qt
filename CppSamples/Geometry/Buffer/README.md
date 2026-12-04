@@ -24,9 +24,9 @@ Creating buffers is a core concept in GIS proximity analysis that allows you to 
 
 ## Relevant API
 
-* GeometryEngine::buffer
-* GeometryEngine::bufferGeodetic
-* GraphicsOverlay
+* [GeometryEngine::buffer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#buffer)
+* [GeometryEngine::bufferGeodetic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#bufferGeodetic)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
 
 ## Additional information
 

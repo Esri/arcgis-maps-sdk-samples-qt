@@ -23,11 +23,11 @@ Pan and zoom the map to view how clustering is dynamically updated. Toggle clust
 
 ## Relevant API
 
-* AggregateGeoElement
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
+* [AggregateGeoElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-aggregategeoelement.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureReduction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurereduction.html)
+* [GeoElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoelement.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-identifylayerresult.html)
 
 ## About the data
 

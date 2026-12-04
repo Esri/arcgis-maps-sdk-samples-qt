@@ -40,17 +40,17 @@ Camera Controls (Top Right Corner):
 
 ## Relevant API
 
-* Camera
-* GlobeCameraController
-* Graphic
-* GraphicsOverlay
-* ModelSceneSymbol
-* OrbitGeoElementCameraController
-* Renderer
-* Scene
-* SceneProperties
-* SceneView
-* SurfacePlacement
+* [Camera](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-camera.html)
+* [GlobeCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-globecameracontroller.html)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [ModelSceneSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-modelscenesymbol.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitgeoelementcameracontroller.html)
+* [Renderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderer.html)
+* [RendererSceneProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderersceneproperties.html)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
+* [SurfacePlacement](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#SurfacePlacement-enum)
 
 ## Offline Data
 

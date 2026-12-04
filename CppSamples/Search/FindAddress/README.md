@@ -22,9 +22,9 @@ For simplicity, the sample comes loaded with a set of suggested addresses. Choos
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
+* [GeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocodeparameters.html)
+* [GeocodeResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocoderesult.html)
+* [LocatorTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locatortask.html)
 
 ## About the data
 

@@ -26,10 +26,10 @@ Tap the button in the lower right (which starts in Stop mode). A menu will appea
 
 ## Relevant API
 
-* LocationDisplay
-* LocationDisplay::setAutoPanMode
-* Map
-* MapView
+* [LocationDisplay::setAutoPanMode](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html#setAutoPanMode)
+* [LocationDisplay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Additional information
 

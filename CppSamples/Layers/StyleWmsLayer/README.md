@@ -20,10 +20,10 @@ Select one of the styles and the map will update the display with the selected s
 
 ## Relevant API
 
-* WmsLayer
-* WmsSublayer
-* WmsSublayer::currentStyle
-* WmsSublayerInfo
+* [WmsLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmslayer.html)
+* [WmsSublayer::currentStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmssublayer.html#currentStyle)
+* [WmsSublayer::sublayerInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmssublayer.html#sublayerInfo)
+* [WmsSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmssublayer.html)
 
 ## About the data
 

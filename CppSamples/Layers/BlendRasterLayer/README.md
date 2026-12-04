@@ -24,10 +24,10 @@ Tap on "Edit Renderer" in the toolbar to change the settings for the blend rende
 
 ## Relevant API
 
-* BlendRenderer
-* ColorRamp
-* Raster
-* RasterLayer
+* [BlendRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-blendrenderer.html)
+* [ColorRamp](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colorramp.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline Data
 

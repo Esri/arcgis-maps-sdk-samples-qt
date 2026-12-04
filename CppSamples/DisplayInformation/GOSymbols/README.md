@@ -21,12 +21,12 @@ Pan and zoom around the map. Observe the graphics on the map.
 
 ## Relevant API
 
-* Geometry
-* Graphic
-* GraphicsOverlay
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplefillsymbol.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelinesymbol.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplemarkersymbol.html)
 
 ## Additional information
 

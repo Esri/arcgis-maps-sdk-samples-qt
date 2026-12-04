@@ -24,15 +24,15 @@ Application opens to a view of the Southwestern United States. Click on the "Sav
 
 ## Relevant API
 
-* KmlDocument
-* KmlGeometry
-* KmlIcon
-* KmlIconStyle
-* KmlLineStyle
-* KmlNode::saveAsAsync
-* KmlPlacemark
-* KmlPolygonStyle
-* KmlStyle
+* [KmlDocument](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldocument.html)
+* [KmlGeometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlgeometry.html)
+* [KmlIcon](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlicon.html)
+* [KmlIconStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmliconstyle.html)
+* [KmlLineStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmllinestyle.html)
+* [KmlNode::saveAsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlnode.html#saveAsAsync)
+* [KmlPlacemark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlplacemark.html)
+* [KmlPolygonStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlpolygonstyle.html)
+* [KmlStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlstyle.html)
 
 ## Tags
 

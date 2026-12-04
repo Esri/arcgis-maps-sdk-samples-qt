@@ -20,10 +20,10 @@ When the sample opens, it will automatically display the map with the OpenStreet
 
 ## Relevant API
 
-* Basemap
-* Map
-* MapView
-* OpenStreetMapLayer
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [OpenStreetMapLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-openstreetmaplayer.html)
 
 ## Additional information
 

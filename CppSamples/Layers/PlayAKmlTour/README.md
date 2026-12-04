@@ -21,8 +21,8 @@ The sample will load the KMZ file automatically. When a tour is found, the _Play
 
 ## Relevant API
 
-* KmlTour
-* KmlTourController
+* [KmlTour](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmltour.html)
+* [KmlTourController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmltourcontroller.html)
 
 ## Offline data
 

@@ -33,11 +33,11 @@ Choose a place of interest to enter in the first field and an area to search wit
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
-* SuggestParameters
-* SuggestResult
+* [GeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocodeparameters.html)
+* [GeocodeResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocoderesult.html)
+* [LocatorTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locatortask.html)
+* [SuggestParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-suggestparameters.html)
+* [SuggestResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-suggestresult.html)
 
 ## About the data
 

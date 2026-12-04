@@ -39,12 +39,12 @@ Use the drop down to display different feature layers on the map. Pan and zoom t
 
 ## Relevant API
 
-* FeatureLayer
-* Geodatabase
-* GeoPackage
-* PortalItem
-* ServiceFeatureTable
-* ShapefileFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [Geodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html)
+* [GeoPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [ShapefileFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-shapefilefeaturetable.html)
 
 ## Offline data
 

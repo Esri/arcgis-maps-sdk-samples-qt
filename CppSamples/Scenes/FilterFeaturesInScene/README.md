@@ -23,9 +23,9 @@ The sample initializes showing the "Navigation" 3D Basemap. Click the "Filter 3D
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* SceneLayerPolygonFilter
-* SceneLayerPolygonFilterSpatialRelationship
+* [ArcGISSceneLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisscenelayer.html)
+* [SceneLayerPolygonFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scenelayerpolygonfilter.html)
+* [SceneLayerPolygonFilterSpatialRelationship](https://developers.arcgis.com/qt/cpp/api-reference/maptypes-h.html#SceneLayerPolygonFilterSpatialRelationship-enum)
 
 ## About the data
 

@@ -25,8 +25,8 @@ When the sample loads, it will automatically display the map containing dimensio
 
 ## Relevant API
 
-* DimensionLayer
-* MobileMapPackage
+* [DimensionLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dimensionlayer.html)
+* [MobileMapPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mobilemappackage.html)
 
 ## About the data
 

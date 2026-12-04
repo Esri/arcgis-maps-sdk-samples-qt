@@ -25,14 +25,14 @@ Click 'Solve Routes' to solve and display the route from each incident (fire) to
 
 ## Relevant API
 
-* ClosestFacilityParameters
-* ClosestFacilityResult
-* ClosestFacilityRoute
-* ClosestFacilityTask
-* Facility
-* Graphic
-* GraphicsOverlay
-* Incident
+* [ClosestFacilityParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-closestfacilityparameters.html)
+* [ClosestFacilityResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-closestfacilityresult.html)
+* [ClosestFacilityRoute](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-closestfacilityroute.html)
+* [ClosestFacilityTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-closestfacilitytask.html)
+* [Facility](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-facility.html)
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [Incident](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-incident.html)
 
 ## Tags
 
