@@ -29,15 +29,15 @@ The sample will start with some default options selected. You can immediately cl
 
 ## Relevant API
 
-* Field
-* OrderBy
-* QueryParameters
-* ServiceFeatureTable
-* StatisticDefinition
-* StatisticRecord
-* StatisticsQueryParameters
-* StatisticsQueryResult
-* StatisticType
+* [Field](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-field.html)
+* [OrderBy](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orderby.html)
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [StatisticDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticdefinition.html)
+* [StatisticRecord](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticrecord.html)
+* [StatisticsQueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticsqueryparameters.html)
+* [StatisticsQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticsqueryresult.html)
+* [StatisticType](https://developers.arcgis.com/qt/cpp/api-reference/coretypes-h.html#StatisticType-enum)
 
 ## About the data
 

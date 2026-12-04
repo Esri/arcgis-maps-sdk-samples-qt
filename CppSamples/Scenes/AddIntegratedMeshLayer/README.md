@@ -20,7 +20,7 @@ After launching the sample, watch the integrated mesh layer load in place. Navig
 
 ## Relevant API
 
-* IntegratedMeshLayer
+* [IntegratedMeshLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-integratedmeshlayer.html)
 
 ## About the data
 

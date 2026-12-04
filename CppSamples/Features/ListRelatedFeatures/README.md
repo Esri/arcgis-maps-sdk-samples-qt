@@ -19,11 +19,11 @@ Click on a feature to select it. The related features will be displayed in a lis
 
 ## Relevant API
 
-* ArcGISFeature
-* ArcGISFeatureTable
-* FeatureQueryResult
-* ArcGISFeatureTable::queryRelatedFeaturesAsync
-* RelatedFeatureQueryResult
+* [ArcGISFeature](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisfeature.html)
+* [ArcGISFeatureTable::queryRelatedFeaturesAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisfeaturetable.html#queryRelatedFeaturesAsync)
+* [ArcGISFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisfeaturetable.html)
+* [FeatureQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurequeryresult.html)
+* [RelatedFeatureQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-relatedfeaturequeryresult.html)
 
 ## Tags
 

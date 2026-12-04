@@ -25,7 +25,7 @@ Pan and zoom to find an interesting location. Press `Take screenshot`, and a scr
 
 ## Relevant API
 
-* GeoView::exportImage
+* [GeoView::exportImageAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#exportImageAsync)
 
 ## Tags
 

@@ -24,11 +24,11 @@ The ArcGIS map image layer will reproject into the spatial reference set to the 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* Basemap
-* Map
-* MapView
-* SpatialReference
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [SpatialReference](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-spatialreference.html)
 
 ## About the data
 

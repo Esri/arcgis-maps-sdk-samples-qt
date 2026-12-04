@@ -32,15 +32,15 @@ Click the button in the top left corner to switch back and forth between the ver
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
-* ServiceGeodatabase::applyEditsAsync
-* ServiceGeodatabase::createVersionAsync
-* ServiceGeodatabase::switchVersionAsync
-* ServiceVersionInfo
-* ServiceVersionParameters
-* VersionAccess
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [ServiceGeodatabase::applyEditsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html#applyEditsAsync)
+* [ServiceGeodatabase::createVersionAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html#createVersionAsync)
+* [ServiceGeodatabase::switchVersionAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html#switchVersionAsync)
+* [ServiceGeodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html)
+* [ServiceVersionInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceversioninfo.html)
+* [ServiceVersionParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-serviceversionparameters.html)
+* [VersionAccess](https://developers.arcgis.com/qt/cpp/api-reference/servicetypes-h.html#VersionAccess-enum)
 
 ## About the data
 

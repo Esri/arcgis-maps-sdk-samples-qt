@@ -26,15 +26,15 @@ The sample loads with a viewshed analysis initialized from an elevation raster c
 
 ## Relevant API
 
-* AnalysisOverlay
-* Colormap
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
-* ViewshedFunction
-* ViewshedParameters
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [Colormap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormap.html)
+* [ColormapRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormaprenderer.html)
+* [ContinuousField](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfield.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldfunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldsupplier.html)
+* [FieldAnalysis](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fieldanalysis.html)
+* [ViewshedFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-viewshedfunction.html)
+* [ViewshedParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-viewshedparameters.html)
 
 ## Offline data
 

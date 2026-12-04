@@ -25,13 +25,13 @@ Start the KML multi track sample application to begin moving along a simulated t
 
 ## Relevant API
 
-* KmlDataset
-* KmlDocument
-* KmlMultiTrack
-* KmlPlacemark
-* KmlTrack
-* LocationDisplay
-* SimulatedLocationDataSource
+* [KmlDataset](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldataset.html)
+* [KmlDocument](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldocument.html)
+* [KmlMultiTrack](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlmultitrack.html)
+* [KmlPlacemark](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmlplacemark.html)
+* [KmlTrack](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmltrack.html)
+* [LocationDisplay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simulatedlocationdatasource.html)
 
 ## Tags
 

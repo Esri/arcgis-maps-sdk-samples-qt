@@ -19,14 +19,15 @@ Specify a minimum population in the input field (values under 1810000 will produ
 3. Load the sublayer, and then get its `ServiceFeatureTable` with `sublayer::table()`.
 4. Create `QueryParameters`. You can use `queryParameters::setWhereClause(sqlQueryString)` to query against a table attribute and/or set `queryParameters::setGeometry(extent)` to limit the results to an area of the map.
 5. Call `sublayerTable::queryFeaturesAsync(queryParameters)` to get a `FeatureQueryResult` with features matching the query. The result is an iterable of features.
+
 ## Relevant API
 
-* ArcGISMapImageLayer
-* ArcGISMapImageLayer::loadTablesAndLayersAsync
-* ArcGISMapImageSublayer
-* ArcGISMapImageSublayer::table
-* QueryParameters
-* ServiceFeatureTable
+* [ArcGISMapImageLayer::loadTablesAndLayersAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html#loadTablesAndLayersAsync)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
+* [ArcGISMapImageSublayer::table](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagesublayer.html#table)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagesublayer.html)
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 
 ## About the data
 

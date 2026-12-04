@@ -28,7 +28,7 @@ Select a restaurant to show its name and WGS 84 coordinates in a callout. Select
 
 ## Relevant API
 
-- GeoView.useSystemTextScale
+* [GeoView::setUseSystemTextScale](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoview.html#setUseSystemTextScale)
 
 ## About the data
 

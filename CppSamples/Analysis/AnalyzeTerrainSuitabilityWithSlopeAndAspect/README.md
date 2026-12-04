@@ -25,18 +25,18 @@ When the sample opens, the map shows a preconfigured terrain suitability analysi
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
-* Colormap
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* DiscreteFieldFunction
-* FieldAnalysis
-* Map
-* MapQuickView
-* SpatialReference
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [BooleanFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-booleanfieldfunction.html)
+* [Colormap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormap.html)
+* [ColormapRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colormaprenderer.html)
+* [ContinuousField](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfield.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldfunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldsupplier.html)
+* [DiscreteFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-discretefieldfunction.html)
+* [FieldAnalysis](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fieldanalysis.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapQuickView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapquickview.html)
+* [SpatialReference](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-spatialreference.html)
 
 ## About the data
 

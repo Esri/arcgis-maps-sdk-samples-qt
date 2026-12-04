@@ -23,10 +23,10 @@ Select a date range (between 1998-01-01 and 1998-05-31) from the dialog and tap 
 
 ## Relevant API
 
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [GeoprocessingJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingjob.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingparameters.html)
+* [GeoprocessingResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingresult.html)
+* [GeoprocessingTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingtask.html)
 
 ## Tags
 

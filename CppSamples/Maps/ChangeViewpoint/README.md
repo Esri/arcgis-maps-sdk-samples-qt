@@ -24,12 +24,12 @@ The map view has several methods for setting its current viewpoint. Select a vie
 
 ## Relevant API
 
-* AnimationCurve
-* Geometry
-* Map
-* MapView
-* Point
-* Viewpoint
+* [AnimationCurve](https://developers.arcgis.com/qt/cpp/api-reference/mapviewtypes-h.html#AnimationCurve-enum)
+* [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [Point](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-point.html)
+* [Viewpoint](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-viewpoint.html)
 
 ## Additional information
 

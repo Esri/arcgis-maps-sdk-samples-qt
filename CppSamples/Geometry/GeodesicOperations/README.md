@@ -22,8 +22,8 @@ Click anywhere on the map. A line graphic will display the geodesic line between
 
 ## Relevant API
 
-* GeometryEngine::densifyGeodetic
-* GeometryEngine::distanceGeodetic
+* [GeometryEngine::densifyGeodetic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#densifyGeodetic)
+* [GeometryEngine::distanceGeodetic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#distanceGeodetic)
 
 ## About the data
 

@@ -23,9 +23,9 @@ A basemap can be changed by setting the basemap property of a map object to a ne
 
 ## Relevant API
 
-* BasemapStyle
-* Map
-* MapView
+* [BasemapStyle](https://developers.arcgis.com/qt/cpp/api-reference/maptypes-h.html#BasemapStyle-enum)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Additional information
 

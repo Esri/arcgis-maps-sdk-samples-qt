@@ -23,12 +23,12 @@ Click 'Start tracking' to start tracking your location, which will appear as poi
 
 ## Relevant API
 
-* Location::position
-* LocationDisplay::autoPanMode
-* LocationDisplay::dataSource
-* LocationDisplay::locationChanged
-* MapView::locationDisplay
-* SimulatedLocationDataSource
+* [Location::position](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-location.html#position)
+* [LocationDisplay::autoPanMode](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html#autoPanMode)
+* [LocationDisplay::dataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html#dataSource)
+* [LocationDisplay::locationChanged](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html#locationChanged)
+* [MapView::locationDisplay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html#locationDisplay)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simulatedlocationdatasource.html)
 
 ## About the data
 

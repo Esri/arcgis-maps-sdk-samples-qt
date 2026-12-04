@@ -22,9 +22,9 @@ When the scene loads, note the different types of 3D symbols that you can create
 
 ## Relevant API
 
-* SceneSymbol::anchorPosition
-* SimpleMarkerSceneSymbol
-* SimpleMarkerSceneSymbol::style
+* [MarkerSceneSymbol::anchorPosition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-markerscenesymbol.html#anchorPosition)
+* [SimpleMarkerSceneSymbol::style](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplemarkerscenesymbol.html#style)
+* [SimpleMarkerSceneSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplemarkerscenesymbol.html)
 
 ## About the data
 

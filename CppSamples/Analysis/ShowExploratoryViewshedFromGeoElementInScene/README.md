@@ -25,12 +25,12 @@ Tap to set a destination for the vehicle (a GeoElement). The vehicle will 'drive
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryGeoElementViewshed
-* GeodeticDistanceResult
-* GeometryEngine::distanceGeodetic (used to animate the vehicle)
-* ModelSceneSymbol
-* OrbitGeoElementCameraController
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [ExploratoryGeoElementViewshed](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorygeoelementviewshed.html)
+* [GeodeticDistanceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodeticdistanceresult.html)
+* [GeometryEngine::distanceGeodetic (used to animate the vehicle)](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#distanceGeodetic)
+* [ModelSceneSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-modelscenesymbol.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-orbitgeoelementcameracontroller.html)
 
 ## Offline data
 

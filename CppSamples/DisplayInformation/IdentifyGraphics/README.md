@@ -21,9 +21,9 @@ Select a graphic to identify it. You will see an alert message displayed.
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* MapView
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Tags
 

@@ -22,10 +22,10 @@ Use the slider to update terrain exaggeration.
 
 ## Relevant API
 
-* Scene
-* Scene::baseSurface
-* Surface
-* Surface::elevationExaggeration
+* [Scene::baseSurface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html#baseSurface)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
+* [Surface::elevationExaggeration](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html#elevationExaggeration)
+* [Surface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html)
 
 ## Tags
 

@@ -20,8 +20,8 @@ When loaded, the sample will show a scene with a terrain surface applied. Pan an
 
 ## Relevant API
 
-* ArcGISTiledElevationSource
-* Surface
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledelevationsource.html)
+* [Surface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html)
 
 ## Offline data
 

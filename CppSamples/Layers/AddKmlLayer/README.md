@@ -21,8 +21,8 @@ Use the drop-down menu to select a source. A KML file from that source will be l
 
 ## Relevant API
 
-* KmlDataset
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmldataset.html)
+* [KmlLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-kmllayer.html)
 
 ## Offline data
 

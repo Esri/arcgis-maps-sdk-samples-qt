@@ -27,11 +27,11 @@ Pan and zoom to navigate the map to neighboring countries that use different alp
 
 ## Relevant API
 
-* Basemap
-* BasemapStyleLanguageStrategy
-* BasemapStyleParameters
-* Map
-* MapView
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [BasemapStyleLanguageStrategy](https://developers.arcgis.com/qt/cpp/api-reference/maptypes-h.html#BasemapStyleLanguageStrategy-enum)
+* [BasemapStyleParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemapstyleparameters.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## About the data
 

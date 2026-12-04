@@ -25,10 +25,10 @@ When the rasters are loaded, choose from a list of preset mosaic rules to apply 
 
 ## Relevant API
 
-* ImageServiceRaster
-* MosaicRule
-* MosaicRule::setMosaicMethod
-* MosaicRule::setMosaicOperation
+* [ImageServiceRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-imageserviceraster.html)
+* [MosaicRule::setMosaicMethod](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mosaicrule.html#setMosaicMethod)
+* [MosaicRule::setMosaicOperation](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mosaicrule.html#setMosaicOperation)
+* [MosaicRule](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mosaicrule.html)
 
 ## About the data
 

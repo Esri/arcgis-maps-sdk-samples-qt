@@ -22,10 +22,10 @@ Click on the button to reload the Map. The load status of the Map will be displa
 
 ## Relevant API
 
-* Map
-* LoadStatusChanged
-* MapView
+* [GeoModel::loadStatusChanged](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geomodel.html#loadStatusChanged)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## Tags
 
-LoadStatus, Map, Loadable pattern
+Loadable pattern, LoadStatus, Map 

@@ -23,13 +23,13 @@ When the vector tiled layer loads, zoom in to the extent you want to export. The
 
 ## Relevant API
 
-* ArcGISVectorTiledLayer
-* ExportVectorTilesJob
-* ExportVectorTilesParameters
-* ExportVectorTilesResult
-* ExportVectorTilesTask
-* ItemResourceCache
-* VectorTileCache
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisvectortiledlayer.html)
+* [ExportVectorTilesJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilesjob.html)
+* [ExportVectorTilesParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilesparameters.html)
+* [ExportVectorTilesResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilesresult.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilestask.html)
+* [ItemResourceCache](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-itemresourcecache.html)
+* [VectorTileCache](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-vectortilecache.html)
 
 ## Additional information
 

@@ -25,11 +25,11 @@ To display a `Route` using a `RouteTask` with offline data:
 
 ## Relevant API
 
-* RouteParameters
-* RouteResult
-* RouteTask
-* Stop
-* TravelMode
+* [RouteParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeparameters.html)
+* [RouteResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeresult.html)
+* [RouteTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetask.html)
+* [Stop](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stop.html)
+* [TravelMode](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-travelmode.html)
 
 ## Offline data
 

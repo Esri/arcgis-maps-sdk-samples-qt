@@ -24,10 +24,10 @@ Use the radio buttons to toggle between the dictionary symbols from the web styl
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* Portal
-* PortalItem
+* [DictionaryRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dictionaryrenderer.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dictionarysymbolstyle.html)
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
 
 ## About the data
 

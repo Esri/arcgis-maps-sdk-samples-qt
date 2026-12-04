@@ -32,15 +32,15 @@ Select features to make edits and then use 'Update and Apply Edit' to send edits
 
 ## Relevant API
 
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkCapabilities
-* UtilityNetworkState
-* UtilityNetworkValidationJob
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
+* [UtilityElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelement.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelementtraceresult.html)
+* [UtilityNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetwork.html)
+* [UtilityNetworkCapabilities](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkcapabilities.html)
+* [UtilityNetworkState](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkstate.html)
+* [UtilityNetworkValidationJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkvalidationjob.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceconfiguration.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceparameters.html)
+* [UtilityTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceresult.html)
 
 ## About the data
 
