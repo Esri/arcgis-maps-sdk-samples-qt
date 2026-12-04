@@ -48,8 +48,8 @@ Contour Line Controls (Top Left):
 * [GeoprocessingParameter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingparameter.html)
 * [GeoprocessingParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingparameters.html)
 * [GeoprocessingTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geoprocessingtask.html)
-* [LocalGeoprocessingService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localgeoprocessingservice.html)
 * [LocalGeoprocessingService::serviceType](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localgeoprocessingservice.html#serviceType)
+* [LocalGeoprocessingService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localgeoprocessingservice.html)
 * [LocalServer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localserver.html)
 * [LocalServerStatus](https://developers.arcgis.com/qt/cpp/api-reference/localservertypes-h.html#LocalServerStatus-enum)
 

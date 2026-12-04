@@ -20,8 +20,8 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 
 ## Relevant API
 
-* [Surface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html)
 * [NavigationConstraint](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#NavigationConstraint-enum)
+* [Surface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html)
 
 ## About the data
 

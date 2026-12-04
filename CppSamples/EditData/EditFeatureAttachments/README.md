@@ -28,14 +28,14 @@ Attachments can only be added to and accessed on service feature tables when the
 
 ## Relevant API
 
-* [ServiceFeatureTable::applyEditsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html#applyEditsAsync)
-* [AttachmentListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html)
-* [AttachmentListModel::deleteAttachmentAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html#deleteAttachmentAsync)
-* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
-* [AttachmentListModel::fetchAttachmentsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html#fetchAttachmentsAsync)
 * [Attachment::fetchDataAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachment.html#fetchDataAsync)
-* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [AttachmentListModel::deleteAttachmentAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html#deleteAttachmentAsync)
+* [AttachmentListModel::fetchAttachmentsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html#fetchAttachmentsAsync)
+* [AttachmentListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-attachmentlistmodel.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
 * [ServiceFeatureTable::applyEditsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html#applyEditsAsync)
+* [ServiceFeatureTable::applyEditsAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html#applyEditsAsync)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 
 ## Tags
 

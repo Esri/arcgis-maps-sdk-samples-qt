@@ -22,10 +22,10 @@ Specify a minimum population in the input field (values under 1810000 will produ
 
 ## Relevant API
 
-* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
 * [ArcGISMapImageLayer::loadTablesAndLayersAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html#loadTablesAndLayersAsync)
-* [ArcGISMapImageSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagesublayer.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
 * [ArcGISMapImageSublayer::table](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagesublayer.html#table)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagesublayer.html)
 * [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
 * [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
 

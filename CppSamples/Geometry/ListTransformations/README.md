@@ -24,8 +24,8 @@ If the selected transformation is not usable (has missing grid files) then an er
 * [DatumTransformation](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-datumtransformation.html)
 * [GeographicTransformation](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geographictransformation.html)
 * [GeographicTransformationStep](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geographictransformationstep.html)
-* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
 * [GeometryEngine::project](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#project)
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
 * [TransformationCatalog](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-transformationcatalog.html)
 
 ## About the data

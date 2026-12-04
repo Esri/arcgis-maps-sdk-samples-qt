@@ -15,8 +15,8 @@ Select one of the three available atmosphere effects. The sky will change to dis
 
 ## Relevant API
 
-* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 * [AtmosphereEffect](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#AtmosphereEffect-enum)
+* [Scene](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-scene.html)
 * [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## Additional Information

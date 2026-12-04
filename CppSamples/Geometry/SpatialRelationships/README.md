@@ -20,7 +20,6 @@ Select one of the three graphics. The tree view will list the relationships the 
 ## Relevant API
 
 * [Geometry](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometry.html)
-* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
 * [GeometryEngine::contains](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#contains)
 * [GeometryEngine::crosses](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#crosses)
 * [GeometryEngine::disjoint](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#disjoint)
@@ -28,6 +27,7 @@ Select one of the three graphics. The tree view will list the relationships the 
 * [GeometryEngine::overlaps](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#overlaps)
 * [GeometryEngine::touches](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#touches)
 * [GeometryEngine::within](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#within)
+* [GeometryEngine](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html)
 * [GeometryType](https://developers.arcgis.com/qt/cpp/api-reference/geometrytypes-h.html#GeometryType-enum)
 * [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
 * [Point](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-point.html)

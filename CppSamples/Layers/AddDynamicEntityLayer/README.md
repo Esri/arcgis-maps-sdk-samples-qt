@@ -28,8 +28,8 @@ Use the controls to connect to or disconnect from the stream service, modify dis
 * [ArcGISStreamServiceFilter](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisstreamservicefilter.html)
 * [ConnectionStatus](https://developers.arcgis.com/qt/cpp/api-reference/realtimetypes-h.html#ConnectionStatus-enum)
 * [DynamicEntity](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentity.html)
-* [DynamicEntityLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitylayer.html)
 * [DynamicEntityDataSource::purgeOptions](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitydatasource.html#purgeOptions)
+* [DynamicEntityLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-dynamicentitylayer.html)
 * [TrackDisplayProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-trackdisplayproperties.html)
 
 ## About the data

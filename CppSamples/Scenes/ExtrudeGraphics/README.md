@@ -23,9 +23,9 @@ Run the sample. Note that the graphics are extruded to the level set in their he
 
 ## Relevant API
 
-* [RendererSceneProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderersceneproperties.html)
 * [ExtrusionMode](https://developers.arcgis.com/qt/cpp/api-reference/sceneviewtypes-h.html#ExtrusionMode-enum)
 * [RendererSceneProperties::setExtrusionExpression](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderersceneproperties.html#setExtrusionExpression)
+* [RendererSceneProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderersceneproperties.html)
 * [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## About the data

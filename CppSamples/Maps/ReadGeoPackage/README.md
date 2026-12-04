@@ -23,10 +23,10 @@ When the sample loads, the feature tables and rasters from the GeoPackage will b
 
 ## Relevant API
 
-* [GeoPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html)
 * [GeoPackage::doneLoading](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html#doneLoading)
 * [GeoPackage::geoPackageFeatureTables](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html#geoPackageFeatureTables)
 * [GeoPackage::geoPackageRasters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html#geoPackageRasters)
+* [GeoPackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackage.html)
 * [GeoPackageFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackagefeaturetable.html)
 * [GeoPackageRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geopackageraster.html)
 

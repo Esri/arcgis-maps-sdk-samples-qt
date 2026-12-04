@@ -21,9 +21,9 @@ Run the sample and view the data loaded from the the WFS feature table.
 ## Relevant API
 
 * [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
-* [WfsFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wfsfeaturetable.html)
 * [WfsFeatureTable::axisOrder](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wfsfeaturetable.html#axisOrder)
 * [WfsFeatureTable::populateFromServiceAsync](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wfsfeaturetable.html#populateFromServiceAsync)
+* [WfsFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wfsfeaturetable.html)
 
 ## About the data
 

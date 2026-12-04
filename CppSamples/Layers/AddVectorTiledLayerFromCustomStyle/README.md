@@ -28,11 +28,11 @@ Pan and zoom to explore the vector tile basemap. Select a theme to see it applie
 
 ## Relevant API
 
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisvectortiledlayer.html)
 * [ExportVectorTilesJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilesjob.html)
 * [ExportVectorTilesResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilesresult.html)
 * [ExportVectorTilesTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exportvectortilestask.html)
 * [VectorTileCache](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-vectortilecache.html)
-* [ArcGISVectorTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisvectortiledlayer.html)
 
 ## Offline data
 
