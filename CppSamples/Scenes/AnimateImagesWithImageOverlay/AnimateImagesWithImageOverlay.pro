@@ -27,6 +27,15 @@ QT += qml quick
 TEMPLATE = app
 TARGET = AnimateImagesWithImageOverlay
 
+_arcgis_api_key = $$(ARCGIS_API_KEY)
+isEmpty(_arcgis_api_key) {
+    warning("Build environment variable ARCGIS_API_KEY has no value. Set it to your API key to enable API key authentication for your app")
+} else {
+    message("API key set from environment variable ARCGIS_API_KEY")
+    DEFINES += ARCGIS_API_KEY=$$_arcgis_api_key
+}
+unset(_arcgis_api_key)
+
 include($$PWD/../../../ArcGISRuntimeVersion.pri)
 include($$PWD/arcgisruntime.pri)
 

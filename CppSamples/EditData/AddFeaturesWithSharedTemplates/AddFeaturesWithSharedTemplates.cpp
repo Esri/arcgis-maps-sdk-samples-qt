@@ -41,6 +41,8 @@
 #include "SharedTemplate.h"
 #include "SharedTemplateFeatureCreationSet.h"
 #include "VertexTool.h"
+#include "Basemap.h"
+#include "MapTypes.h"
 
 // Qt headers
 #include <QBuffer>
@@ -66,6 +68,8 @@ AddFeaturesWithSharedTemplates::AddFeaturesWithSharedTemplates(QObject* parent) 
   m_geometryEditor(new GeometryEditor(this)),
   m_statusText("Loading shared templates...")
 {
+  auto* b = new Basemap(BasemapStyle::ArcGISDarkGray, this);
+  m_map->setBasemap(b);
   m_geometryEditor->setTool(new VertexTool(this));
   connect(m_geometryEditor, &GeometryEditor::geometryChanged, this, &AddFeaturesWithSharedTemplates::updateCanComplete_);
   connect(m_geometryEditor, &GeometryEditor::isStartedChanged, this, &AddFeaturesWithSharedTemplates::updateCanComplete_);

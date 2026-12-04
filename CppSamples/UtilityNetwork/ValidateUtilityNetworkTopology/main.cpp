@@ -27,6 +27,9 @@
 #include <Windows.h>
 #endif
 
+#define STRINGIZE(x) #x
+#define QUOTE(x) STRINGIZE(x)
+
 int main(int argc, char* argv[])
 {
   QGuiApplication app(argc, argv);

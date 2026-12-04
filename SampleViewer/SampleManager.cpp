@@ -96,7 +96,8 @@ static QString homePath();
 
 namespace
 {
-  QString apiKey = ""; // Provide your API key here
+  // The API key is read from ARCGIS_API_KEY build environment variable but can be overwritten here
+  QString apiKey = "";
 } // namespace
 
 SampleManager::SampleManager(QObject* parent) :

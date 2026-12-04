@@ -33,6 +33,9 @@
 #include <Windows.h>
 #endif
 
+#define STRINGIZE(x) #x
+#define QUOTE(x) STRINGIZE(x)
+
 int main(int argc, char* argv[])
 {
   QGuiApplication app(argc, argv);
@@ -50,19 +53,16 @@ int main(int argc, char* argv[])
 
   // 2. API key authentication: Get a long-lived access token that gives your application access to
   // ArcGIS location services. Go to the tutorial at https://links.esri.com/create-an-api-key.
-  // Copy the API Key access token.
+  // Set your API key in your build environment to ARCGIS_API_KEY
 
-  const QString accessToken = QString("");
-
-  if (accessToken.isEmpty())
-  {
-    qWarning() << "Use of ArcGIS location services, such as the basemap styles service, requires"
-               << "you to authenticate with an ArcGIS account or set the API Key property.";
-  }
-  else
-  {
-    Esri::ArcGISRuntime::ArcGISRuntimeEnvironment::setApiKey(accessToken);
-  }
+#ifdef ARCGIS_API_KEY
+  const QString apiKey = QString::fromUtf8(QUOTE(ARCGIS_API_KEY));
+  Esri::ArcGISRuntime::ArcGISRuntimeEnvironment::setApiKey(apiKey);
+#else
+  qWarning() << "No ArcGIS API key configured from build environment. Use of ArcGIS location services,"
+             << "such as the basemap styles service, requires you to authenticate with an ArcGIS account"
+             << "or set the API Key property.";
+#endif
 
   // Initialize the sample
   ShowPopup::init();

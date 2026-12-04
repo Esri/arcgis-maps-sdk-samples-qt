@@ -56,6 +56,17 @@ exists($$PWD/../../../DevBuildCpp.pri) {
   CONFIG += build_from_configured_sdk
   CONFIG += c++17
 
+  _arcgis_api_key = $$(ARCGIS_API_KEY)
+
+  isEmpty(_arcgis_api_key) {
+    warning("Build environment variable ARCGIS_API_KEY has no value. Set it to your API key to enable API key authentication for your app")
+  } else {
+    message("API key set from environment variable ARCGIS_API_KEY")
+    DEFINES += SAMPLE_VIEWER_API_KEY=$$_arcgis_api_key
+  }
+
+unset(_arcgis_api_key)
+
   # include the toolkitcpp.pri, which contains all the toolkit resources
   exists($$PWD/../arcgis-maps-sdk-toolkit-qt/uitools/toolkitcpp/toolkitcpp.pri) {
     include($$PWD/../arcgis-maps-sdk-toolkit-qt/uitools/toolkitcpp/toolkitcpp.pri)
