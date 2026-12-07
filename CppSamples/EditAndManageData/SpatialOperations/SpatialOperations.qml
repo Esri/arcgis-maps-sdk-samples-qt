@@ -1,4 +1,4 @@
-// [WriteFile Name=SpatialOperations, Category=Geometry]
+// [WriteFile Name=SpatialOperations, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //

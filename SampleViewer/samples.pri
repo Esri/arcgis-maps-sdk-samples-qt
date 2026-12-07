@@ -69,8 +69,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.h" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.h" \
-    "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -314,8 +314,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.cpp" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.cpp" \
-    "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -556,8 +556,8 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.qrc" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.qrc" \
-    "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \

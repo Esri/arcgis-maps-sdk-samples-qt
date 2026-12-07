@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Geometry/SpatialOperations">
+    <qresource prefix="/Samples/EditAndManageData/SpatialOperations">
         <file alias="sample.json">README.metadata.json</file>
         <file>SpatialOperations.qml</file>
         <file>SpatialOperations.h</file>

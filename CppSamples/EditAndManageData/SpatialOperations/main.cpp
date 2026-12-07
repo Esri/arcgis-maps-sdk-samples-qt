@@ -1,4 +1,4 @@
-// [WriteFile Name=SpatialOperations, Category=Geometry]
+// [WriteFile Name=SpatialOperations, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -89,7 +89,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/SpatialOperations/SpatialOperations.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/SpatialOperations/SpatialOperations.qml"));
 
   view.show();
 
