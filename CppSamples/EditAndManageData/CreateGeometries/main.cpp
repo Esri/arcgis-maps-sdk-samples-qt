@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateGeometries, Category=Geometry]
+// [WriteFile Name=CreateGeometries, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/CreateGeometries/CreateGeometries.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/CreateGeometries/CreateGeometries.qml"));
 
   view.show();
 

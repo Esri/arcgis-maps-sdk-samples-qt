@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateGeometries, Category=Geometry]
+// [WriteFile Name=CreateGeometries, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
