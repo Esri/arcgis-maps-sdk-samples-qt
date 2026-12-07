@@ -57,7 +57,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
-    "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.h" \
@@ -243,6 +242,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.h" \
+    "$$SAMPLEPATHCPP/Visualization/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h" \
     "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.h" \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.h" \
@@ -302,7 +302,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
-    "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.cpp" \
@@ -488,6 +487,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.cpp" \
     "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.cpp" \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp" \
@@ -544,7 +544,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
-    "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.qrc" \
@@ -720,6 +719,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.qrc" \
     "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.qrc" \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc" \

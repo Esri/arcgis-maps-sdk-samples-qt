@@ -1,4 +1,4 @@
-// [WriteFile Name=ControlTimeExtentTimeSlider, Category=Features]
+// [WriteFile Name=ControlTimeExtentTimeSlider, Category=Visualization]
 // [Legal]
 // Copyright 2021 Esri.
 //
@@ -80,7 +80,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(engine);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Features/ControlTimeExtentTimeSlider/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Visualization/ControlTimeExtentTimeSlider/main.qml"));
 
   return app.exec();
 }

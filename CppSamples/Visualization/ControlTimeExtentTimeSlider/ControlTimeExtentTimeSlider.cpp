@@ -1,4 +1,4 @@
-// [WriteFile Name=ControlTimeExtentTimeSlider, Category=Features]
+// [WriteFile Name=ControlTimeExtentTimeSlider, Category=Visualization]
 // [Legal]
 // Copyright 2021 Esri.
 //
