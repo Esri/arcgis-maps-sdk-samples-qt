@@ -16,10 +16,6 @@
     <categoryDisplayName>Search and Query</categoryDisplayName>
   </category>
   <category>
-    <categoryName>Geometry</categoryName>
-    <categoryDisplayName>Geometry</categoryDisplayName>
-  </category>
-  <category>
     <categoryName>RoutingAndLogistics</categoryName>
     <categoryDisplayName>Routing and Logistics</categoryDisplayName>
   </category>

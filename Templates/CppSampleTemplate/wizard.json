@@ -92,10 +92,6 @@
                                 "value": "EditAndManageData"
                             },
                             {
-                                "trKey": "Geometry",
-                                "value": "Geometry"
-                            },
-                            {
                                 "trKey": "Layers",
                                 "value": "Layers"
                             },
