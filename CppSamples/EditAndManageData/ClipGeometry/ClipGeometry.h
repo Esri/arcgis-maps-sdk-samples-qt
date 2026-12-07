@@ -1,4 +1,4 @@
-// [WriteFile Name=ClipGeometry, Category=Geometry]
+// [WriteFile Name=ClipGeometry, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //

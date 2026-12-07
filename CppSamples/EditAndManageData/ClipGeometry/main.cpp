@@ -1,4 +1,4 @@
-// [WriteFile Name=ClipGeometry, Category=Geometry]
+// [WriteFile Name=ClipGeometry, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/ClipGeometry/ClipGeometry.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/ClipGeometry/ClipGeometry.qml"));
 
   view.show();
 
