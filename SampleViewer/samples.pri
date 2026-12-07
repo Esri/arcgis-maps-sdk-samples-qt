@@ -49,12 +49,15 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateAndSaveKmlFile/CreateAndSaveKmlFile.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateGeometries/CreateGeometries.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.h" \
@@ -64,6 +67,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/FormatCoordinates/FormatCoordinates.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ListKmlContents/ListKmlContents.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListTransformations/ListTransformations.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.h" \
@@ -71,6 +75,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -89,7 +94,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.h" \
     "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h" \
-    "$$SAMPLEPATHCPP/Layers/CreateAndSaveKmlFile/CreateAndSaveKmlFile.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayAnnotation/DisplayAnnotation.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayClusters/DisplayClusters.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayDimensions/DisplayDimensions.h" \
@@ -98,8 +102,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/DisplayOgcApiFeatureCollection/DisplayOgcApiFeatureCollection.h" \
     "$$SAMPLEPATHCPP/Layers/DisplaySubtypeFeatureLayer/DisplaySubtypeFeatureLayer.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayWfsLayer/DisplayWfsLayer.h" \
-    "$$SAMPLEPATHCPP/Layers/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.h" \
-    "$$SAMPLEPATHCPP/Layers/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.h" \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerFromPortal/FeatureCollectionLayerFromPortal.h" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerQuery/FeatureCollectionLayerQuery.h" \
@@ -110,7 +112,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/Hillshade_Renderer/Hillshade_Renderer.h" \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.h" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.h" \
-    "$$SAMPLEPATHCPP/Layers/ListKmlContents/ListKmlContents.h" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.h" \
     "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/DrawOrderLayerListModel.h" \
     "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/ManageOperationalLayers.h" \
@@ -127,7 +128,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/RasterRgbRenderer/RasterRgbRenderer.h" \
     "$$SAMPLEPATHCPP/Layers/RasterStretchRenderer/RasterStretchRenderer.h" \
     "$$SAMPLEPATHCPP/Layers/StyleWmsLayer/StyleWmsLayer.h" \
-    "$$SAMPLEPATHCPP/Layers/TileCacheLayer/TileCacheLayer.h" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.h" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.h" \
@@ -294,12 +294,15 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateAndSaveKmlFile/CreateAndSaveKmlFile.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateGeometries/CreateGeometries.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.cpp" \
@@ -309,6 +312,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/FormatCoordinates/FormatCoordinates.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ListKmlContents/ListKmlContents.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListTransformations/ListTransformations.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.cpp" \
@@ -316,6 +320,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -334,7 +339,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.cpp" \
     "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.cpp" \
-    "$$SAMPLEPATHCPP/Layers/CreateAndSaveKmlFile/CreateAndSaveKmlFile.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayAnnotation/DisplayAnnotation.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayClusters/DisplayClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayDimensions/DisplayDimensions.cpp" \
@@ -343,8 +347,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/DisplayOgcApiFeatureCollection/DisplayOgcApiFeatureCollection.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplaySubtypeFeatureLayer/DisplaySubtypeFeatureLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayWfsLayer/DisplayWfsLayer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.cpp" \
-    "$$SAMPLEPATHCPP/Layers/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.cpp" \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerFromPortal/FeatureCollectionLayerFromPortal.cpp" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerQuery/FeatureCollectionLayerQuery.cpp" \
@@ -355,7 +357,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/Hillshade_Renderer/Hillshade_Renderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.cpp" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.cpp" \
-    "$$SAMPLEPATHCPP/Layers/ListKmlContents/ListKmlContents.cpp" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.cpp" \
     "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/DrawOrderLayerListModel.cpp" \
     "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/ManageOperationalLayers.cpp" \
@@ -372,7 +373,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/RasterRgbRenderer/RasterRgbRenderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterStretchRenderer/RasterStretchRenderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/StyleWmsLayer/StyleWmsLayer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/TileCacheLayer/TileCacheLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.cpp" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.cpp" \
@@ -538,11 +538,14 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateAndSaveKmlFile/CreateAndSaveKmlFile.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateGeometries/CreateGeometries.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.qrc" \
@@ -552,12 +555,14 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/FormatCoordinates/FormatCoordinates.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ListKmlContents/ListKmlContents.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListTransformations/ListTransformations.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \
@@ -575,7 +580,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.qrc" \
     "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.qrc" \
-    "$$SAMPLEPATHCPP/Layers/CreateAndSaveKmlFile/CreateAndSaveKmlFile.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayAnnotation/DisplayAnnotation.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayClusters/DisplayClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayDimensions/DisplayDimensions.qrc" \
@@ -584,8 +588,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/DisplayOgcApiFeatureCollection/DisplayOgcApiFeatureCollection.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplaySubtypeFeatureLayer/DisplaySubtypeFeatureLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayWfsLayer/DisplayWfsLayer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.qrc" \
-    "$$SAMPLEPATHCPP/Layers/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.qrc" \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerFromPortal/FeatureCollectionLayerFromPortal.qrc" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerQuery/FeatureCollectionLayerQuery.qrc" \
@@ -596,7 +598,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/Hillshade_Renderer/Hillshade_Renderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.qrc" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.qrc" \
-    "$$SAMPLEPATHCPP/Layers/ListKmlContents/ListKmlContents.qrc" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.qrc" \
     "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/ManageOperationalLayers.qrc" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.qrc" \
@@ -612,7 +613,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/RasterRgbRenderer/RasterRgbRenderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterStretchRenderer/RasterStretchRenderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/StyleWmsLayer/StyleWmsLayer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/TileCacheLayer/TileCacheLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.qrc" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.qrc" \
