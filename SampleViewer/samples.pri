@@ -60,7 +60,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
-    "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.h" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.h" \
     "$$SAMPLEPATHCPP/Geometry/ClipGeometry/ClipGeometry.h" \
     "$$SAMPLEPATHCPP/Geometry/ConvexHull/ConvexHull.h" \
@@ -232,6 +231,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/FlightInfoListModel.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/CustomDynamicEntityDataSource.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.h" \
@@ -305,7 +305,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
-    "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.cpp" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ClipGeometry/ClipGeometry.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ConvexHull/ConvexHull.cpp" \
@@ -477,6 +476,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/FlightInfoListModel.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/CustomDynamicEntityDataSource.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.cpp" \
@@ -547,7 +547,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
-    "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.qrc" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ClipGeometry/ClipGeometry.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ConvexHull/ConvexHull.qrc" \
@@ -710,6 +709,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qrc" \

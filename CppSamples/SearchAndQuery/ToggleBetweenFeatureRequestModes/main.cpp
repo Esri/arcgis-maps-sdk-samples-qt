@@ -72,7 +72,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Features/ToggleBetweenFeatureRequestModes/main.qml"));
+  engine.load(QUrl("qrc:/Samples/SearchAndQuery/ToggleBetweenFeatureRequestModes/main.qml"));
 
   return app.exec();
 }

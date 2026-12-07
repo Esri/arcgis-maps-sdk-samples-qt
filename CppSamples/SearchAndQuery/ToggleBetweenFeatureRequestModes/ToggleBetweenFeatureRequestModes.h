@@ -1,4 +1,4 @@
-// [WriteFile Name=ToggleBetweenFeatureRequestModes, Category=Features]
+// [WriteFile Name=ToggleBetweenFeatureRequestModes, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2025 Esri.
 
