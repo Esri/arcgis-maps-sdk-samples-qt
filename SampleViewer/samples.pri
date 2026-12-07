@@ -52,6 +52,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
@@ -62,7 +63,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Features/FeatureLayerQuery/FeatureLayerQuery.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerSelection/FeatureLayerSelection.h" \
     "$$SAMPLEPATHCPP/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.h" \
-    "$$SAMPLEPATHCPP/Features/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.h" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.h" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeature.h" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeatureListModel.h" \
@@ -297,6 +297,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
@@ -307,7 +308,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Features/FeatureLayerQuery/FeatureLayerQuery.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerSelection/FeatureLayerSelection.cpp" \
     "$$SAMPLEPATHCPP/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.cpp" \
-    "$$SAMPLEPATHCPP/Features/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.cpp" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.cpp" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeature.cpp" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeatureListModel.cpp" \
@@ -540,6 +540,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
@@ -549,7 +550,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Features/FeatureLayerQuery/FeatureLayerQuery.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerSelection/FeatureLayerSelection.qrc" \
     "$$SAMPLEPATHCPP/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qrc" \
-    "$$SAMPLEPATHCPP/Features/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.qrc" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.qrc" \
     "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.qrc" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.qrc" \

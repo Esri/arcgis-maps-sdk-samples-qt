@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Features/GenerateGeodatabaseReplicaFromFeatureService">
+    <qresource prefix="/Samples/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService">
         <file alias="sample.json">README.metadata.json</file>
         <file>screenshot.png</file>
         <file>GenerateGeodatabaseReplicaFromFeatureService.qml</file>

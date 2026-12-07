@@ -1,4 +1,4 @@
-// [WriteFile Name=GenerateGeodatabaseReplicaFromFeatureService, Category=Features]
+// [WriteFile Name=GenerateGeodatabaseReplicaFromFeatureService, Category=EditAndManageData]
 // [Legal]
 // Copyright 2016 Esri.
 //

@@ -1,4 +1,4 @@
-// [WriteFile Name=GenerateGeodatabaseReplicaFromFeatureService, Category=Features]
+// [WriteFile Name=GenerateGeodatabaseReplicaFromFeatureService, Category=EditAndManageData]
 // [Legal]
 // Copyright 2016 Esri.
 //
@@ -73,7 +73,7 @@ GenerateGeodatabaseReplicaFromFeatureServiceSample {
         leftPadding: 20
         rightPadding: 20
         icon {
-            source: "qrc:/Samples/Features/GenerateGeodatabaseReplicaFromFeatureService/download-24.svg"
+            source: "qrc:/Samples/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/download-24.svg"
             width: 24
             height: 24
             color: palette.buttonText

@@ -1,4 +1,4 @@
-// [WriteFile Name=GenerateGeodatabaseReplicaFromFeatureService, Category=Features]
+// [WriteFile Name=GenerateGeodatabaseReplicaFromFeatureService, Category=EditAndManageData]
 // [Legal]
 // Copyright 2015 Esri.
 //
@@ -90,7 +90,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Features/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.qml"));
 
   view.show();
 
