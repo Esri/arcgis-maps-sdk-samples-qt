@@ -1,4 +1,4 @@
-// [WriteFile Name=ListTransformations, Category=Geometry]
+// [WriteFile Name=ListTransformations, Category=EditAndManageData]
 // [Legal]
 // Copyright 2017 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/ListTransformations/ListTransformations.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/ListTransformations/ListTransformations.qml"));
 
   view.show();
 

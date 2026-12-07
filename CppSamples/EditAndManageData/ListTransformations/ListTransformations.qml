@@ -1,4 +1,4 @@
-// [WriteFile Name=ListTransformations, Category=Geometry]
+// [WriteFile Name=ListTransformations, Category=EditAndManageData]
 // [Legal]
 // Copyright 2017 Esri.
 //
