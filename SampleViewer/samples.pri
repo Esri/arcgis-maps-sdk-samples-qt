@@ -76,9 +76,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
     "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.h" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapSourceListModel.h" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.h" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.h" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/FeatureListModel.h" \
@@ -259,6 +257,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h"
 
@@ -321,9 +321,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
     "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.cpp" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapSourceListModel.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.cpp" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.cpp" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/FeatureListModel.cpp" \
@@ -504,6 +502,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp"
 
@@ -564,7 +564,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
     "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.qrc" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
@@ -735,6 +734,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc"
 

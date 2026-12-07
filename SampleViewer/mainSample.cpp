@@ -118,7 +118,6 @@
 #include "../CppSamples/EditData/EditWithBranchVersioning/EditWithBranchVersioning.h"
 #include "../CppSamples/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h"
 #include "../CppSamples/EditData/SnapGeometryEdits/SnapGeometryEdits.h"
-#include "../CppSamples/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h"
 #include "../CppSamples/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h"
 #include "../CppSamples/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.h"
 #include "../CppSamples/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h"
@@ -290,6 +289,7 @@
 #include "../CppSamples/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.h"
 #include "../CppSamples/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.h"
 #include "../CppSamples/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.h"
+#include "../CppSamples/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h"
 #include "../CppSamples/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.h"
 #include "../CppSamples/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h"
 
