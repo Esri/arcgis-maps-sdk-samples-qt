@@ -38,6 +38,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/ShowLineOfSightAnalysisInMap/ShowLineOfSightAnalysisInMap.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowInteractiveViewshedWithAnalysisOverlay/ShowInteractiveViewshedWithAnalysisOverlay.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowViewshedCalculatedFromGeoprocessingTask/ShowViewshedCalculatedFromGeoprocessingTask.h" \
+    "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.h" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.h" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.h" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.h" \
@@ -70,7 +71,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.h" \
     "$$SAMPLEPATHCPP/Geometry/ProjectGeometry/ProjectGeometry.h" \
     "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.h" \
-    "$$SAMPLEPATHCPP/Geometry/SpatialRelationships/SpatialRelationships.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -283,6 +283,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/ShowLineOfSightAnalysisInMap/ShowLineOfSightAnalysisInMap.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowInteractiveViewshedWithAnalysisOverlay/ShowInteractiveViewshedWithAnalysisOverlay.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowViewshedCalculatedFromGeoprocessingTask/ShowViewshedCalculatedFromGeoprocessingTask.cpp" \
+    "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.cpp" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.cpp" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.cpp" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.cpp" \
@@ -315,7 +316,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ProjectGeometry/ProjectGeometry.cpp" \
     "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.cpp" \
-    "$$SAMPLEPATHCPP/Geometry/SpatialRelationships/SpatialRelationships.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -528,6 +528,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/ShowLineOfSightAnalysisInMap/ShowLineOfSightAnalysisInMap.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowInteractiveViewshedWithAnalysisOverlay/ShowInteractiveViewshedWithAnalysisOverlay.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowViewshedCalculatedFromGeoprocessingTask/ShowViewshedCalculatedFromGeoprocessingTask.qrc" \
+    "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.qrc" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.qrc" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.qrc" \
@@ -557,7 +558,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ProjectGeometry/ProjectGeometry.qrc" \
     "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.qrc" \
-    "$$SAMPLEPATHCPP/Geometry/SpatialRelationships/SpatialRelationships.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \

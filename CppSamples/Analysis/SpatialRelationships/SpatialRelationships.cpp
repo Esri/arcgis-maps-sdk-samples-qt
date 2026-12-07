@@ -1,4 +1,4 @@
-// [WriteFile Name=SpatialRelationships, Category=Geometry]
+// [WriteFile Name=SpatialRelationships, Category=Analysis]
 // [Legal]
 // Copyright 2018 Esri.
 //

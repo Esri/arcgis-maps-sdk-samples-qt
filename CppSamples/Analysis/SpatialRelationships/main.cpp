@@ -1,4 +1,4 @@
-// [WriteFile Name=SpatialRelationships, Category=Geometry]
+// [WriteFile Name=SpatialRelationships, Category=Analysis]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/SpatialRelationships/SpatialRelationships.qml"));
+  view.setSource(QUrl("qrc:/Samples/Analysis/SpatialRelationships/SpatialRelationships.qml"));
 
   view.show();
 
