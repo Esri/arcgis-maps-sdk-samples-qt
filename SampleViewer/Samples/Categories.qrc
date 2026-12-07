@@ -4,7 +4,6 @@
         <file>CloudAndPortal.svg</file>
         <file>Visualization.svg</file>
         <file>EditAndManageData.svg</file>
-        <file>Features.svg</file>
         <file>Geometry.svg</file>
         <file>Layers.svg</file>
         <file>LocalServer.svg</file>
@@ -23,8 +22,6 @@
         <file>BG_Visualization@3x.png</file>
         <file>BG_EditAndManageData@2x.png</file>
         <file>BG_EditAndManageData@3x.png</file>
-        <file>BG_Features@2x.png</file>
-        <file>BG_Features@3x.png</file>
         <file>BG_Geometry@2x.png</file>
         <file>BG_Geometry@3x.png</file>
         <file>BG_Layers@2x.png</file>
@@ -41,7 +38,6 @@
         <file>BG_CloudAndPortal.png</file>
         <file>BG_Visualization.png</file>
         <file>BG_EditAndManageData.png</file>
-        <file>BG_Features.png</file>
         <file>BG_Geometry.png</file>
         <file>BG_Layers.png</file>
         <file>BG_Maps.png</file>
