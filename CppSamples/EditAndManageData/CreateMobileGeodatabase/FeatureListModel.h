@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateMobileGeodatabase, Category=Features]
+// [WriteFile Name=CreateMobileGeodatabase, Category=EditAndManageData]
 // [Legal]
 // Copyright 2024 Esri.
 //

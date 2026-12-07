@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureListModel, Category=Features]
+// [WriteFile Name=FeatureListModel, Category=EditAndManageData]
 // [Legal]
 // Copyright 2016 Esri.
 //

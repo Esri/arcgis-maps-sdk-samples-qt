@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Features/CreateMobileGeodatabase">
+    <qresource prefix="/Samples/EditAndManageData/CreateMobileGeodatabase">
         <file alias="sample.json">README.metadata.json</file>
         <file>CreateMobileGeodatabase.qml</file>
         <file>CreateMobileGeodatabase.h</file>

@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateMobileGeodatabase, Category=Features]
+// [WriteFile Name=CreateMobileGeodatabase, Category=EditAndManageData]
 // [Legal]
 // Copyright 2022 Esri.
 //
@@ -75,7 +75,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Features/CreateMobileGeodatabase/main.qml"));
+  engine.load(QUrl("qrc:/Samples/EditAndManageData/CreateMobileGeodatabase/main.qml"));
 
   return app.exec();
 }
