@@ -1,4 +1,4 @@
-// [WriteFile Name=FormatCoordinates, Category=Geometry]
+// [WriteFile Name=FormatCoordinates, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //

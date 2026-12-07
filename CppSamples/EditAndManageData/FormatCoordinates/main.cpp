@@ -1,4 +1,4 @@
-// [WriteFile Name=FormatCoordinates, Category=Geometry]
+// [WriteFile Name=FormatCoordinates, Category=EditAndManageData]
 // [Legal]
 // Copyright 2015 Esri.
 //
@@ -90,7 +90,7 @@ int main(int argc, char* argv[])
   engine.addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Geometry/FormatCoordinates/main.qml"));
+  engine.load(QUrl("qrc:/Samples/EditAndManageData/FormatCoordinates/main.qml"));
 
   return app.exec();
 }

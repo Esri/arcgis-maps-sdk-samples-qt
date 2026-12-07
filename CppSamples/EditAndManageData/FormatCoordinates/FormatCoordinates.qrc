@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Geometry/FormatCoordinates">
+    <qresource prefix="/Samples/EditAndManageData/FormatCoordinates">
         <file alias="sample.json">README.metadata.json</file>
         <file>screenshot.png</file>
         <file>README.md</file>
