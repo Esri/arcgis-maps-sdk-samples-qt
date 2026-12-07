@@ -26,6 +26,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.h" \
     "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.h" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.h" \
+    "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenGeoElements/ShowExploratoryLineOfSightBetweenGeoElements.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenPoints/ShowExploratoryLineOfSightBetweenPoints.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryViewshedFromCameraInScene/ShowExploratoryViewshedFromCameraInScene.h" \
@@ -201,16 +202,15 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/ShowMagnifier/ShowMagnifier.h" \
     "$$SAMPLEPATHCPP/Maps/TakeScreenshot/MapImageProvider.h" \
     "$$SAMPLEPATHCPP/Maps/TakeScreenshot/TakeScreenshot.h" \
-    "$$SAMPLEPATHCPP/Routing/ClosestFacility/ClosestFacility.h" \
-    "$$SAMPLEPATHCPP/Routing/DisplayRouteLayer/DisplayRouteLayer.h" \
-    "$$SAMPLEPATHCPP/Routing/FindClosestFacilityToMultipleIncidentsService/FindClosestFacilityToMultipleIncidentsService.h" \
-    "$$SAMPLEPATHCPP/Routing/FindRoute/FindRoute.h" \
-    "$$SAMPLEPATHCPP/Routing/FindServiceAreasForMultipleFacilities/FindServiceAreasForMultipleFacilities.h" \
-    "$$SAMPLEPATHCPP/Routing/NavigateRoute/NavigateRoute.h" \
-    "$$SAMPLEPATHCPP/Routing/NavigateARouteWithRerouting/NavigateARouteWithRerouting.h" \
-    "$$SAMPLEPATHCPP/Routing/OfflineRouting/OfflineRouting.h" \
-    "$$SAMPLEPATHCPP/Routing/RouteAroundBarriers/RouteAroundBarriers.h" \
-    "$$SAMPLEPATHCPP/Routing/ServiceArea/ServiceArea.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/ClosestFacility/ClosestFacility.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/DisplayRouteLayer/DisplayRouteLayer.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindClosestFacilityToMultipleIncidentsService/FindClosestFacilityToMultipleIncidentsService.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindRoute/FindRoute.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindServiceAreasForMultipleFacilities/FindServiceAreasForMultipleFacilities.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/NavigateRoute/NavigateRoute.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/NavigateARouteWithRerouting/NavigateARouteWithRerouting.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/OfflineRouting/OfflineRouting.h" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.h" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/AddAPointSceneLayer/AddAPointSceneLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/AddIntegratedMeshLayer/AddIntegratedMeshLayer.h" \
@@ -271,6 +271,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.cpp" \
     "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.cpp" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.cpp" \
+    "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenGeoElements/ShowExploratoryLineOfSightBetweenGeoElements.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenPoints/ShowExploratoryLineOfSightBetweenPoints.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryViewshedFromCameraInScene/ShowExploratoryViewshedFromCameraInScene.cpp" \
@@ -446,16 +447,15 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/ShowMagnifier/ShowMagnifier.cpp" \
     "$$SAMPLEPATHCPP/Maps/TakeScreenshot/MapImageProvider.cpp" \
     "$$SAMPLEPATHCPP/Maps/TakeScreenshot/TakeScreenshot.cpp" \
-    "$$SAMPLEPATHCPP/Routing/ClosestFacility/ClosestFacility.cpp" \
-    "$$SAMPLEPATHCPP/Routing/DisplayRouteLayer/DisplayRouteLayer.cpp" \
-    "$$SAMPLEPATHCPP/Routing/FindClosestFacilityToMultipleIncidentsService/FindClosestFacilityToMultipleIncidentsService.cpp" \
-    "$$SAMPLEPATHCPP/Routing/FindRoute/FindRoute.cpp" \
-    "$$SAMPLEPATHCPP/Routing/FindServiceAreasForMultipleFacilities/FindServiceAreasForMultipleFacilities.cpp" \
-    "$$SAMPLEPATHCPP/Routing/NavigateRoute/NavigateRoute.cpp" \
-    "$$SAMPLEPATHCPP/Routing/NavigateARouteWithRerouting/NavigateARouteWithRerouting.cpp" \
-    "$$SAMPLEPATHCPP/Routing/OfflineRouting/OfflineRouting.cpp" \
-    "$$SAMPLEPATHCPP/Routing/RouteAroundBarriers/RouteAroundBarriers.cpp" \
-    "$$SAMPLEPATHCPP/Routing/ServiceArea/ServiceArea.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/ClosestFacility/ClosestFacility.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/DisplayRouteLayer/DisplayRouteLayer.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindClosestFacilityToMultipleIncidentsService/FindClosestFacilityToMultipleIncidentsService.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindRoute/FindRoute.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindServiceAreasForMultipleFacilities/FindServiceAreasForMultipleFacilities.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/NavigateRoute/NavigateRoute.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/NavigateARouteWithRerouting/NavigateARouteWithRerouting.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/OfflineRouting/OfflineRouting.cpp" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/AddAPointSceneLayer/AddAPointSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/AddIntegratedMeshLayer/AddIntegratedMeshLayer.cpp" \
@@ -516,6 +516,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.qrc" \
     "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.qrc" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.qrc" \
+    "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenGeoElements/ShowExploratoryLineOfSightBetweenGeoElements.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenPoints/ShowExploratoryLineOfSightBetweenPoints.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryViewshedFromCameraInScene/ShowExploratoryViewshedFromCameraInScene.qrc" \
@@ -681,16 +682,15 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/ShowLocationHistory/ShowLocationHistory.qrc" \
     "$$SAMPLEPATHCPP/Maps/ShowMagnifier/ShowMagnifier.qrc" \
     "$$SAMPLEPATHCPP/Maps/TakeScreenshot/TakeScreenshot.qrc" \
-    "$$SAMPLEPATHCPP/Routing/ClosestFacility/ClosestFacility.qrc" \
-    "$$SAMPLEPATHCPP/Routing/DisplayRouteLayer/DisplayRouteLayer.qrc" \
-    "$$SAMPLEPATHCPP/Routing/FindClosestFacilityToMultipleIncidentsService/FindClosestFacilityToMultipleIncidentsService.qrc" \
-    "$$SAMPLEPATHCPP/Routing/FindRoute/FindRoute.qrc" \
-    "$$SAMPLEPATHCPP/Routing/FindServiceAreasForMultipleFacilities/FindServiceAreasForMultipleFacilities.qrc" \
-    "$$SAMPLEPATHCPP/Routing/NavigateRoute/NavigateRoute.qrc" \
-    "$$SAMPLEPATHCPP/Routing/NavigateARouteWithRerouting/NavigateARouteWithRerouting.qrc" \
-    "$$SAMPLEPATHCPP/Routing/OfflineRouting/OfflineRouting.qrc" \
-    "$$SAMPLEPATHCPP/Routing/RouteAroundBarriers/RouteAroundBarriers.qrc" \
-    "$$SAMPLEPATHCPP/Routing/ServiceArea/ServiceArea.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/ClosestFacility/ClosestFacility.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/DisplayRouteLayer/DisplayRouteLayer.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindClosestFacilityToMultipleIncidentsService/FindClosestFacilityToMultipleIncidentsService.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindRoute/FindRoute.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/FindServiceAreasForMultipleFacilities/FindServiceAreasForMultipleFacilities.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/NavigateRoute/NavigateRoute.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/NavigateARouteWithRerouting/NavigateARouteWithRerouting.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/OfflineRouting/OfflineRouting.qrc" \
+    "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.qrc" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/AddAPointSceneLayer/AddAPointSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/AddIntegratedMeshLayer/AddIntegratedMeshLayer.qrc" \

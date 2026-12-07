@@ -28,8 +28,8 @@
     <categoryDisplayName>Geometry</categoryDisplayName>
   </category>
   <category>
-    <categoryName>Routing</categoryName>
-    <categoryDisplayName>Routing</categoryDisplayName>
+    <categoryName>RoutingAndLogistics</categoryName>
+    <categoryDisplayName>Routing and Logistics</categoryDisplayName>
   </category>
   <category>
     <categoryName>EditData</categoryName>

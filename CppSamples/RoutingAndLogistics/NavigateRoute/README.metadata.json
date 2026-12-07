@@ -1,0 +1,48 @@
+{
+    "category": "Routing and Logistics",
+    "description": "Use a routing service to navigate between points.",
+    "featured": true,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "directions",
+        "maneuver",
+        "navigation",
+        "route",
+        "turn-by-turn",
+        "voice",
+        "DestinationStatus",
+        "DirectionManeuver",
+        "Location",
+        "Route",
+        "RouteParameters",
+        "RouteTask",
+        "RouteTracker",
+        "SimulatedLocationDataSource",
+        "Stop",
+        "VoiceGuidance"
+    ],
+    "redirect_from": [
+        ""
+    ],
+    "relevant_apis": [
+        "DestinationStatus",
+        "DirectionManeuver",
+        "Location",
+        "Route",
+        "RouteParameters",
+        "RouteTask",
+        "RouteTracker",
+        "SimulatedLocationDataSource",
+        "Stop",
+        "VoiceGuidance"
+    ],
+    "snippets": [
+        "NavigateRoute.cpp",
+        "NavigateRoute.h",
+        "NavigateRoute.qml"
+    ],
+    "title": "Navigate route"
+}

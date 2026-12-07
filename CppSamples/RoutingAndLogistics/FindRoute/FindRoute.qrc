@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/Samples/RoutingAndLogistics/FindRoute">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>screenshot.png</file>
+        <file>FindRoute.qml</file>
+        <file>FindRoute.h</file>
+        <file>FindRoute.cpp</file>
+        <file>README.md</file>
+        <file>pinA.png</file>
+        <file>pinB.png</file>
+		<file>tour-24.svg</file>
+    </qresource>
+</RCC>

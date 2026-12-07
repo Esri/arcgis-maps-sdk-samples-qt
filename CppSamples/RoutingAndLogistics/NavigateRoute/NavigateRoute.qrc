@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/RoutingAndLogistics/NavigateRoute">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>NavigateRoute.cpp</file>
+        <file>NavigateRoute.h</file>
+        <file>NavigateRoute.qml</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

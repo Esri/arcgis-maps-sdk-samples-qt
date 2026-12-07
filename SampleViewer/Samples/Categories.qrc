@@ -9,7 +9,7 @@
         <file>Layers.svg</file>
         <file>LocalServer.svg</file>
         <file>Maps.svg</file>
-        <file>Routing.svg</file>
+        <file>RoutingAndLogistics.svg</file>
         <file>Scenes.svg</file>
         <file>Search.svg</file>
         <file>UtilityNetworks.svg</file>
@@ -31,8 +31,8 @@
         <file>BG_Layers@3x.png</file>
         <file>BG_Maps@2x.png</file>
         <file>BG_Maps@3x.png</file>
-        <file>BG_Routing@2x.png</file>
-        <file>BG_Routing@3x.png</file>
+        <file>BG_RoutingAndLogistics@2x.png</file>
+        <file>BG_RoutingAndLogistics@3x.png</file>
         <file>BG_Scenes@2x.png</file>
         <file>BG_Scenes@3x.png</file>
         <file>BG_Search@2x.png</file>
@@ -45,7 +45,7 @@
         <file>BG_Geometry.png</file>
         <file>BG_Layers.png</file>
         <file>BG_Maps.png</file>
-        <file>BG_Routing.png</file>
+        <file>BG_RoutingAndLogistics.png</file>
         <file>BG_Scenes.png</file>
         <file>BG_Search.png</file>
         <file>BG_LocalServer.png</file>

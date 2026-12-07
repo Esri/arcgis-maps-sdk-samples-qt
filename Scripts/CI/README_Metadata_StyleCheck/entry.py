@@ -468,7 +468,7 @@ folder_names = [
     'Layers',
     'LocalServer',
     'Maps',
-    'Routing',
+    'RoutingAndLogistics',
     'Scenes',
     'Search',
     'UtilityNetworks'
@@ -485,7 +485,7 @@ metadata_categories = [
     'Layers',
     'Local Server',
     'Maps',
-    'Routing',
+    'Routing and Logistics',
     'Scenes',
     'Search',
     'Utility Networks'
