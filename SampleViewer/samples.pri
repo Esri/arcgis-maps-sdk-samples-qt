@@ -60,7 +60,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
-    "$$SAMPLEPATHCPP/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.h" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.h" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeature.h" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeatureListModel.h" \
@@ -223,6 +222,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/ViewPointCloudDataOffline/ViewPointCloudDataOffline.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FeatureLayerQuery/FeatureLayerQuery.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FeatureLayerSelection/FeatureLayerSelection.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.h" \
@@ -305,7 +305,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
-    "$$SAMPLEPATHCPP/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.cpp" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.cpp" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeature.cpp" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeatureListModel.cpp" \
@@ -468,6 +467,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ViewPointCloudDataOffline/ViewPointCloudDataOffline.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FeatureLayerQuery/FeatureLayerQuery.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FeatureLayerSelection/FeatureLayerSelection.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.cpp" \
@@ -547,7 +547,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
-    "$$SAMPLEPATHCPP/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qrc" \
     "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.qrc" \
     "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.qrc" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.qrc" \
@@ -703,6 +702,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ViewPointCloudDataOffline/ViewPointCloudDataOffline.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FeatureLayerQuery/FeatureLayerQuery.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FeatureLayerSelection/FeatureLayerSelection.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.qrc" \

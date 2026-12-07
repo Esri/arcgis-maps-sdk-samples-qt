@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Features/FilterByDefinitionExpressionOrDisplayFilter">
+    <qresource prefix="/Samples/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter">
         <file alias="sample.json">README.metadata.json</file>
         <file>screenshot.png</file>
         <file>FilterByDefinitionExpressionOrDisplayFilter.qml</file>

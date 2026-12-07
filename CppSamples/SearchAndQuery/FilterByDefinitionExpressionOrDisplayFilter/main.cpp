@@ -1,4 +1,4 @@
-// [WriteFile Name=FilterByDefinitionExpressionOrDisplayFilter, Category=Features]
+// [WriteFile Name=FilterByDefinitionExpressionOrDisplayFilter, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2015 Esri.
 //
@@ -97,7 +97,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Features/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qml"));
 
   view.show();
 

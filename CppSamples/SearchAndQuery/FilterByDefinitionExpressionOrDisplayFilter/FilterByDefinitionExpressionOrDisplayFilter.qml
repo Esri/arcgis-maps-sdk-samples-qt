@@ -1,4 +1,4 @@
-// [WriteFile Name=FilterByDefinitionExpressionOrDisplayFilter, Category=Features]
+// [WriteFile Name=FilterByDefinitionExpressionOrDisplayFilter, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2016 Esri.
 //
