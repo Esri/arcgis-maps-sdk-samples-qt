@@ -1,4 +1,4 @@
-// [WriteFile Name=ApplyMapAlgebra, Category=Layers]
+// [WriteFile Name=ApplyMapAlgebra, Category=Analysis]
 // [Legal]
 // Copyright 2026 Esri.
 //
@@ -75,7 +75,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Layers/ApplyMapAlgebra/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Analysis/ApplyMapAlgebra/main.qml"));
 
   return app.exec();
 }

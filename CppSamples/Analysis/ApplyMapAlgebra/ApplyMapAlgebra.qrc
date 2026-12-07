@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Layers/ApplyMapAlgebra">
+    <qresource prefix="/Samples/Analysis/ApplyMapAlgebra">
         <file alias="sample.json">README.metadata.json</file>
         <file>ApplyMapAlgebra.qml</file>
         <file>ApplyMapAlgebra.h</file>

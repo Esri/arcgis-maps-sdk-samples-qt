@@ -1,4 +1,4 @@
-// [WriteFile Name=ApplyMapAlgebra, Category=Layers]
+// [WriteFile Name=ApplyMapAlgebra, Category=Analysis]
 // [Legal]
 // Copyright 2026 Esri.
 
