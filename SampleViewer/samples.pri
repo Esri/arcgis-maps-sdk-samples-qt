@@ -244,14 +244,14 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/TerrainExaggeration/TerrainExaggeration.h" \
     "$$SAMPLEPATHCPP/Scenes/ViewContentBeneathTerrainSurface/ViewContentBeneathTerrainSurface.h" \
     "$$SAMPLEPATHCPP/Scenes/ViewPointCloudDataOffline/ViewPointCloudDataOffline.h" \
-    "$$SAMPLEPATHCPP/Search/FindAddress/FindAddress.h" \
-    "$$SAMPLEPATHCPP/Search/FindPlace/FindPlace.h" \
-    "$$SAMPLEPATHCPP/Search/OfflineGeocode/OfflineGeocode.h" \
-    "$$SAMPLEPATHCPP/Search/ReverseGeocodeOnline/ReverseGeocodeOnline.h" \
-    "$$SAMPLEPATHCPP/Search/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.h" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/QueryDynamicEntities.h" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/FlightInfoListModel.h" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/CustomDynamicEntityDataSource.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/FlightInfoListModel.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/CustomDynamicEntityDataSource.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.h" \
@@ -489,14 +489,14 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/TerrainExaggeration/TerrainExaggeration.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ViewContentBeneathTerrainSurface/ViewContentBeneathTerrainSurface.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ViewPointCloudDataOffline/ViewPointCloudDataOffline.cpp" \
-    "$$SAMPLEPATHCPP/Search/FindAddress/FindAddress.cpp" \
-    "$$SAMPLEPATHCPP/Search/FindPlace/FindPlace.cpp" \
-    "$$SAMPLEPATHCPP/Search/OfflineGeocode/OfflineGeocode.cpp" \
-    "$$SAMPLEPATHCPP/Search/ReverseGeocodeOnline/ReverseGeocodeOnline.cpp" \
-    "$$SAMPLEPATHCPP/Search/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.cpp" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/QueryDynamicEntities.cpp" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/FlightInfoListModel.cpp" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/CustomDynamicEntityDataSource.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/FlightInfoListModel.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/CustomDynamicEntityDataSource.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.cpp" \
@@ -723,12 +723,12 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Scenes/TerrainExaggeration/TerrainExaggeration.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ViewContentBeneathTerrainSurface/ViewContentBeneathTerrainSurface.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ViewPointCloudDataOffline/ViewPointCloudDataOffline.qrc" \
-    "$$SAMPLEPATHCPP/Search/FindAddress/FindAddress.qrc" \
-    "$$SAMPLEPATHCPP/Search/FindPlace/FindPlace.qrc" \
-    "$$SAMPLEPATHCPP/Search/OfflineGeocode/OfflineGeocode.qrc" \
-    "$$SAMPLEPATHCPP/Search/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
-    "$$SAMPLEPATHCPP/Search/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
-    "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/QueryDynamicEntities.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qrc" \

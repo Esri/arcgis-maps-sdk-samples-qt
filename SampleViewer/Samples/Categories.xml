@@ -20,8 +20,8 @@
     <categoryDisplayName>Display Information</categoryDisplayName>
   </category>
   <category>
-    <categoryName>Search</categoryName>
-    <categoryDisplayName>Search</categoryDisplayName>
+    <categoryName>SearchAndQuery</categoryName>
+    <categoryDisplayName>Search and Query</categoryDisplayName>
   </category>
   <category>
     <categoryName>Geometry</categoryName>

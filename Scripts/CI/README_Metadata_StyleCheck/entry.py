@@ -470,7 +470,7 @@ folder_names = [
     'Maps',
     'RoutingAndLogistics',
     'Scenes',
-    'Search',
+    'SearchAndQuery',
     'UtilityNetworks'
 ]
 
@@ -487,7 +487,7 @@ metadata_categories = [
     'Maps',
     'Routing and Logistics',
     'Scenes',
-    'Search',
+    'Search and Query',
     'Utility Networks'
 ]
 

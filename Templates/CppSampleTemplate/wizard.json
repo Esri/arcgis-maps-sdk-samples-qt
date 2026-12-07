@@ -124,8 +124,8 @@
                                 "value": "Scenes"
                             },
                             {
-                                "trKey": "Search",
-                                "value": "Search"
+                                "trKey": "SearchAndQuery",
+                                "value": "SearchAndQuery"
                             },
                             {
                                 "trKey": "UtilityNetworks",

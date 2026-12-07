@@ -11,7 +11,7 @@
         <file>Maps.svg</file>
         <file>RoutingAndLogistics.svg</file>
         <file>Scenes.svg</file>
-        <file>Search.svg</file>
+        <file>SearchAndQuery.svg</file>
         <file>UtilityNetworks.svg</file>
         <file>Accessibility.svg</file>
         <file>Categories.xml</file>
@@ -35,8 +35,8 @@
         <file>BG_RoutingAndLogistics@3x.png</file>
         <file>BG_Scenes@2x.png</file>
         <file>BG_Scenes@3x.png</file>
-        <file>BG_Search@2x.png</file>
-        <file>BG_Search@3x.png</file>
+        <file>BG_SearchAndQuery@2x.png</file>
+        <file>BG_SearchAndQuery@3x.png</file>
         <file>BG_Analysis.png</file>
         <file>BG_CloudAndPortal.png</file>
         <file>BG_DisplayInformation.png</file>
@@ -47,7 +47,7 @@
         <file>BG_Maps.png</file>
         <file>BG_RoutingAndLogistics.png</file>
         <file>BG_Scenes.png</file>
-        <file>BG_Search.png</file>
+        <file>BG_SearchAndQuery.png</file>
         <file>BG_LocalServer.png</file>
         <file>BG_LocalServer@2x.png</file>
         <file>BG_LocalServer@3x.png</file>
