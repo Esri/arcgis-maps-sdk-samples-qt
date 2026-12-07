@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowCallout, Category=DisplayInformation]
+// [WriteFile Name=ShowCallout, Category=Maps]
 // [Legal]
 // Copyright 2016 Esri.
 //
@@ -68,7 +68,7 @@ void ShowCallout::componentComplete()
   //! [initialize callout]
   m_mapView->calloutData()->setVisible(false);
   m_mapView->calloutData()->setTitle("Location");
-  QImage image(":/Samples/DisplayInformation/ShowCallout/RedShinyPin.png");
+  QImage image(":/Samples/Maps/ShowCallout/RedShinyPin.png");
   m_mapView->calloutData()->setImage(image);
   //! [initialize callout]
 

@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowCallout, Category=DisplayInformation]
+// [WriteFile Name=ShowCallout, Category=Maps]
 // [Legal]
 // Copyright 2016 Esri.
 //
