@@ -34,28 +34,28 @@ Example barrier conditions for the default dataset:
 
 ## Relevant API
 
-* CodedValueDomain
-* UtilityAssetType
-* UtilityAttributeComparisonOperator
-* UtilityCategory
-* UtilityCategoryComparison
-* UtilityCategoryComparisonOperator
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkAttribute
-* UtilityNetworkAttributeComparison
-* UtilityNetworkDefinition
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceAndCondition
-* UtilityTraceConfiguration
-* UtilityTraceOrCondition
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [CodedValueDomain](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-codedvaluedomain.html)
+* [UtilityAssetType](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityassettype.html)
+* [UtilityAttributeComparisonOperator](https://developers.arcgis.com/qt/cpp/api-reference/utilitynetworktypes-h.html#UtilityAttributeComparisonOperator-enum)
+* [UtilityCategory](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitycategory.html)
+* [UtilityCategoryComparison](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitycategorycomparison.html)
+* [UtilityCategoryComparisonOperator](https://developers.arcgis.com/qt/cpp/api-reference/utilitynetworktypes-h.html#UtilityCategoryComparisonOperator-enum)
+* [UtilityDomainNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitydomainnetwork.html)
+* [UtilityElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelement.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelementtraceresult.html)
+* [UtilityNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetwork.html)
+* [UtilityNetworkAttribute](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkattribute.html)
+* [UtilityNetworkAttributeComparison](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkattributecomparison.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkdefinition.html)
+* [UtilityTerminal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityterminal.html)
+* [UtilityTier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytier.html)
+* [UtilityTraceAndCondition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceandcondition.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceconfiguration.html)
+* [UtilityTraceOrCondition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceorcondition.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceparameters.html)
+* [UtilityTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceresult.html)
+* [UtilityTraceType](https://developers.arcgis.com/qt/cpp/api-reference/utilitynetworktypes-h.html#UtilityTraceType-enum)
+* [UtilityTraversability](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraversability.html)
 
 ## About the data
 

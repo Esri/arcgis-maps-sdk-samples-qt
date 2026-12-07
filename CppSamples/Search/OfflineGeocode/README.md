@@ -19,10 +19,10 @@ Type the address in the Search menu option or select from the list to `Geocode` 
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocodeparameters.html)
+* [GeocodeResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocoderesult.html)
+* [LocatorTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locatortask.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-reversegeocodeparameters.html)
 
 ## Offline Data
 

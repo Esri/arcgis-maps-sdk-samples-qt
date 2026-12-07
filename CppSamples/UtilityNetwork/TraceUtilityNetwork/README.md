@@ -32,22 +32,22 @@ Tap on one or more features while 'Add starting locations' or 'Add barriers' is 
 
 ## Relevant API
 
-* GeometryEngine::fractionAlong
-* ServiceGeodatabase
-* UtilityAssetType
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [GeometryEngine::fractionAlong](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryengine.html#fractionAlong)
+* [ServiceGeodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html)
+* [UtilityAssetType](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityassettype.html)
+* [UtilityDomainNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitydomainnetwork.html)
+* [UtilityElement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelement.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityelementtraceresult.html)
+* [UtilityNetwork](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetwork.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworkdefinition.html)
+* [UtilityNetworkSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitynetworksource.html)
+* [UtilityTerminal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilityterminal.html)
+* [UtilityTier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytier.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceconfiguration.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceparameters.html)
+* [UtilityTraceResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraceresult.html)
+* [UtilityTraceType](https://developers.arcgis.com/qt/cpp/api-reference/utilitynetworktypes-h.html#UtilityTraceType-enum)
+* [UtilityTraversability](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utilitytraversability.html)
 
 ## About the data
 

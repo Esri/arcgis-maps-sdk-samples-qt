@@ -20,9 +20,9 @@ When the map loads, note the specific location of the initial map view.
 
 ## Relevant API
 
-* Basemap
-* Map
-* MapView
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## About the data
 

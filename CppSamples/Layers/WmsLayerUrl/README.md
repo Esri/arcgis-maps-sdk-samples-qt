@@ -20,9 +20,9 @@ The map will load automatically when the sample starts.
 
 ## Relevant API
 
-* Map
-* MapView
-* WmsLayer
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [WmsLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-wmslayer.html)
 
 ## About the data
 

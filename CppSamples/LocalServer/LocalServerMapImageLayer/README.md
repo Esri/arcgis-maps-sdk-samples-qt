@@ -33,10 +33,10 @@ The Local Server and local map service will automatically be started and, once r
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* LocalMapService
-* LocalServer
-* LocalServerStatus
+* [ArcGISMapImageLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgismapimagelayer.html)
+* [LocalMapService](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localmapservice.html)
+* [LocalServer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-localserver.html)
+* [LocalServerStatus](https://developers.arcgis.com/qt/cpp/api-reference/localservertypes-h.html#LocalServerStatus-enum)
 
 ## Offline data
 

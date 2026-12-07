@@ -22,9 +22,9 @@ Tap the map to see the nearest address displayed in a callout.
 
 ## Relevant API
 
-* GeocodeParameters
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geocodeparameters.html)
+* [LocatorTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locatortask.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-reversegeocodeparameters.html)
 
 ## Offline data
 

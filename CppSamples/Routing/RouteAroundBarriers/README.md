@@ -30,13 +30,13 @@ Click 'Add stop' to add stops to the route. Click 'Add barrier' to add areas tha
 
 ## Relevant API
 
-* DirectionManeuverListModel
-* PolygonBarrier
-* Route
-* RouteParameters
-* RouteResult
-* RouteTask
-* Stop
+* [DirectionManeuverListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-directionmaneuverlistmodel.html)
+* [PolygonBarrier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-polygonbarrier.html)
+* [Route](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-route.html)
+* [RouteParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeparameters.html)
+* [RouteResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routeresult.html)
+* [RouteTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-routetask.html)
+* [Stop](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stop.html)
 
 ## About the data
 

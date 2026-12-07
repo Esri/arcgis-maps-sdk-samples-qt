@@ -23,9 +23,9 @@ Run the sample and use the drop-down menu at the top to select a rendering rule.
 
 ## Relevant API
 
-*   ImageServiceRaster
-*   RasterLayer
-*   RenderingRule
+* [ImageServiceRaster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-imageserviceraster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
+* [RenderingRule](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-renderingrule.html)
 
 ## About the data
 

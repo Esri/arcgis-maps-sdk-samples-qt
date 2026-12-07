@@ -25,11 +25,11 @@ The application loads a scene showing four points that use individual surface pl
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* LayerSceneProperties::surfacePlacement
-* SceneProperties
-* Surface
+* [Graphic](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-graphicsoverlay.html)
+* [LayerSceneProperties::surfacePlacement](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layersceneproperties.html#surfacePlacement)
+* [LayerSceneProperties](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layersceneproperties.html)
+* [Surface](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-surface.html)
 
 ## About the data
 

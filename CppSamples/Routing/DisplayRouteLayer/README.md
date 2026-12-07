@@ -25,12 +25,12 @@ Pan and zoom to view the route displayed by the feature collection layer. Press 
 
 ## Relevant API
 
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTableListModel
-* FeatureQueryResult
-* Portal
-* PortalItem
+* [FeatureCollection](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollection.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectionlayer.html)
+* [FeatureCollectionTableListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectiontablelistmodel.html)
+* [FeatureQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurequeryresult.html)
+* [Portal](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portal.html)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
 
 ## Tags
 

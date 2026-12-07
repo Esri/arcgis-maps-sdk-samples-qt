@@ -22,10 +22,10 @@ Choose and adjust the settings to update the hillshade renderer on the raster la
 
 ## Relevant API
 
-* Basemap
-* HillshadeRenderer
-* Raster
-* RasterLayer
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [HillshadeRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-hillshaderenderer.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
 
 ## Offline Data
 

@@ -23,9 +23,9 @@ Tap "Start" to parse the NMEA sentences into a simulated location data source, a
 
 ## Relevant API
 
-* Location
-* LocationDisplay
-* NmeaLocationDataSource
+* [Location](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-location.html)
+* [LocationDisplay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-locationdisplay.html)
+* [NmeaLocationDataSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-nmealocationdatasource.html)
 
 ## About the data
 

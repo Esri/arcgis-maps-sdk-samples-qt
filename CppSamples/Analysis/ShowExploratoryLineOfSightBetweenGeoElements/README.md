@@ -27,9 +27,9 @@ The taxi will be highlighted when it is visible. You can change the observer hei
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryGeoElementLineOfSight
-* ExploratoryLineOfSight.TargetVisibility
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [ExploratoryGeoElementLineOfSight](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorygeoelementlineofsight.html)
+* [ExploratoryLineOfSight.TargetVisibility](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exploratorylineofsight.html#targetVisibility)
 
 ## Offline data
 

@@ -28,14 +28,14 @@ Then configure the parameters and click 'Render'.
 
 ## Relevant API
 
-* ColorRamp
-* MinMaxStretchParameters
-* PercentClipStretchParameters
-* Raster
-* RasterLayer
-* StandardDeviationStretchParameters
-* StretchParameters
-* StretchRenderer
+* [ColorRamp](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colorramp.html)
+* [MinMaxStretchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-minmaxstretchparameters.html)
+* [PercentClipStretchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-percentclipstretchparameters.html)
+* [Raster](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-raster.html)
+* [RasterLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-rasterlayer.html)
+* [StandardDeviationStretchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-standarddeviationstretchparameters.html)
+* [StretchParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stretchparameters.html)
+* [StretchRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stretchrenderer.html)
 
 ## Offline Data
 

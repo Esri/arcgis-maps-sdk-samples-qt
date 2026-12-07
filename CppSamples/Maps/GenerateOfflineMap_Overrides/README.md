@@ -48,15 +48,15 @@ Having adjusted the `GenerateOfflineMapParameterOverrides` to reflect the custom
 
 ## Relevant API
 
-* ExportTileCacheParameters
-* GenerateGeodatabaseParameters
-* GenerateLayerOption
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameterOverrides
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapParametersKey
-* OfflineMapTask
+* [ExportTileCacheParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-exporttilecacheparameters.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generategeodatabaseparameters.html)
+* [GenerateLayerOption](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generatelayeroption.html)
+* [GenerateOfflineMapJob](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapjob.html)
+* [GenerateOfflineMapParameterOverrides](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapparameteroverrides.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapparameters.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-generateofflinemapresult.html)
+* [OfflineMapParametersKey](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-offlinemapparameterskey.html)
+* [OfflineMapTask](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-offlinemaptask.html)
 
 ## Additional information
 

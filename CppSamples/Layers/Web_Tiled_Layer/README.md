@@ -29,8 +29,8 @@ For more information about web tiled layers, see the following resources:
 
 ## Relevant API
 
-* Basemap
-* WebTiledLayer
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [WebTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-webtiledlayer.html)
 
 ## About the data
 

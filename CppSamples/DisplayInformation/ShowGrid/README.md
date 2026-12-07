@@ -24,15 +24,15 @@ Tap on the `Change Grid` button in the toolbar to open a settings view. You can 
 
 ## Relevant API
 
-* ArcGISGrid
-* LatitudeLongitudeGrid
-* MapView
-* MGRSGrid
-* SceneView
-* SimpleLineSymbol
-* TextSymbol
-* USNGGrid
-* UTMGrid
+* [Grid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-grid.html)
+* [LatitudeLongitudeGrid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-latitudelongitudegrid.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
+* [MGRSGrid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mgrsgrid.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelinesymbol.html)
+* [TextSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-textsymbol.html)
+* [USNGGrid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-usnggrid.html)
+* [UTMGrid](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-utmgrid.html)
 
 ## Tags
 

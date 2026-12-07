@@ -25,12 +25,12 @@ When launched, this sample displays a `FeatureCollectionLayer` with a `Point`, `
 
 ## Relevant API
 
-* Feature
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* Field
-* SimpleRenderer
+* [Feature](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-feature.html)
+* [FeatureCollection](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollection.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectionlayer.html)
+* [FeatureCollectionTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurecollectiontable.html)
+* [Field](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-field.html)
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## Tags
 

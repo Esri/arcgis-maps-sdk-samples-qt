@@ -25,8 +25,8 @@ This sample takes a Mobile Scene Package that was created in ArcGIS Pro, and dis
 
 ## Relevant API
 
-* MobileScenePackage
-* SceneView
+* [MobileScenePackage](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mobilescenepackage.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## Offline data
 

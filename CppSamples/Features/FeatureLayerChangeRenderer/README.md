@@ -21,9 +21,9 @@ Use the button to change the renderer on the feature layer. The original rendere
 
 ## Relevant API
 
-* FeatureLayer::setRenderer
-* ServiceFeatureTable
-* SimpleRenderer
+* [FeatureLayer::setRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html#setRenderer)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [SimpleRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplerenderer.html)
 
 ## About the data
 

@@ -21,9 +21,9 @@ The application loads a map of the Southwestern United States. Click the "Start"
 
 ## Relevant API
 
-* ImageFrame
-* ImageOverlay
-* SceneView
+* [ImageFrame](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-imageframe.html)
+* [ImageOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-imageoverlay.html)
+* [SceneView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sceneview.html)
 
 ## Offline data
 

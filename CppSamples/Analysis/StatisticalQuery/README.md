@@ -21,13 +21,13 @@ Pan and zoom to define the extent for the query. Use the 'Cities in current exte
 
 ## Relevant API
 
-* QueryParameters
-* ServiceFeatureTable
-* StatisticDefinition
-* StatisticRecord
-* StatisticsQueryParameters
-* StatisticsQueryResult
-* StatisticType
+* [QueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-queryparameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [StatisticDefinition](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticdefinition.html)
+* [StatisticRecord](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticrecord.html)
+* [StatisticsQueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticsqueryparameters.html)
+* [StatisticsQueryResult](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-statisticsqueryresult.html)
+* [StatisticType](https://developers.arcgis.com/qt/cpp/api-reference/coretypes-h.html#StatisticType-enum)
 
 ## Tags
 

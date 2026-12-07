@@ -26,13 +26,13 @@ Select "Create new .geodatabase" to create a new mobile geodatabase in a tempora
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureLayer
-* FeatureTable
-* FieldDescription
-* Geodatabase
-* GeodatabaseFeatureTable
-* TableDescription
+* [ArcGISFeature](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgisfeature.html)
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [FeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featuretable.html)
+* [FieldDescription](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fielddescription.html)
+* [Geodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabase.html)
+* [GeodatabaseFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geodatabasefeaturetable.html)
+* [TableDescription](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-tabledescription.html)
 
 ## Additional information
 

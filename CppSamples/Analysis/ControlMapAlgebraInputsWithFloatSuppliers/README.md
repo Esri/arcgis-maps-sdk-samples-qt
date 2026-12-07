@@ -26,15 +26,15 @@ When the sample opens, the map shows the result of a slope analysis which displa
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
-* ColorRamp
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
-* FloatSupplier
-* StretchRenderer
+* [AnalysisOverlay](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-analysisoverlay.html)
+* [BooleanFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-booleanfieldfunction.html)
+* [ColorRamp](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-colorramp.html)
+* [ContinuousField](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfield.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldfunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-continuousfieldsupplier.html)
+* [FieldAnalysis](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-fieldanalysis.html)
+* [FloatSupplier](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-floatsupplier.html)
+* [StretchRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-stretchrenderer.html)
 
 ## About the data
 

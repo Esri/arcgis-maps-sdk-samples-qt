@@ -23,12 +23,12 @@ This sample demonstrates how to use a `UniqueValueRenderer` to style different f
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-featurelayer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicefeaturetable.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplefillsymbol.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-simplelinesymbol.html)
+* [UniqueValue](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-uniquevalue.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-uniquevaluerenderer.html)
 
 ## About the data
 

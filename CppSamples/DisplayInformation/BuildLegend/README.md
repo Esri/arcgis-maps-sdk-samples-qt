@@ -21,10 +21,10 @@ Legends are used to describe what each symbol on a map represents. A common form
 
 ## Relevant API
 
-* Layer::setAutoFetchLegendInfos
-* LayerContent
-* LegendInfo
-* LegendInfoListModel
+* [Layer::setAutoFetchLegendInfos](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layer.html#setAutoFetchLegendInfos)
+* [LayerContent](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-layercontent.html)
+* [LegendInfo](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-legendinfo.html)
+* [LegendInfoListModel](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-legendinfolistmodel.html)
 
 ## Tags
 

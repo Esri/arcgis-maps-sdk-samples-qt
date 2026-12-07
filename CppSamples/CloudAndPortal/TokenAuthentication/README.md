@@ -24,10 +24,10 @@ Once you launch the app, you will be challenged for an ArcGIS Online login to vi
 
 ## Relevant API
 
-* Authenticator
-* Authentication::ArcGISCredential
-* Authentication::AuthenticationManager
-* PortalItem
+* [Authentication::ArcGISCredential](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication-arcgiscredential.html)
+* [Authentication::AuthenticationManager](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-authentication-authenticationmanager.html)
+* [Authenticator](https://github.com/Esri/arcgis-maps-sdk-toolkit-qt/blob/main/uitools/toolkitcpp/docs/Authenticator.md)
+* [PortalItem](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-portalitem.html)
 
 ## About the data
 

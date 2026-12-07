@@ -21,10 +21,10 @@ Launch the app to view the "World Topographic Map" tile layer as the basemap.
 
 ## Relevant API
 
-* Map
-* ArcGISTiledLayer
-* Basemap
-* MapView
+* [ArcGISTiledLayer](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-arcgistiledlayer.html)
+* [Basemap](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-basemap.html)
+* [Map](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-map.html)
+* [MapView](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-mapview.html)
 
 ## About the data
 

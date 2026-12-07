@@ -23,13 +23,13 @@ Hover over a shared template to view its description. Select a template and clic
 
 ## Relevant API
 
-* GeometryConstructionTool
-* GeometryEditor
-* ServiceGeodatabase
-* SharedTemplate
-* SharedTemplateFeatureCreationSet
-* SharedTemplateQueryParameters
-* SharedTemplateSource
+* [GeometryConstructionTool](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryconstructiontool.html)
+* [GeometryEditor](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-geometryeditor.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-servicegeodatabase.html)
+* [SharedTemplate](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sharedtemplate.html)
+* [SharedTemplateFeatureCreationSet](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sharedtemplatefeaturecreationset.html)
+* [SharedTemplateQueryParameters](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sharedtemplatequeryparameters.html)
+* [SharedTemplateSource](https://developers.arcgis.com/qt/cpp/api-reference/esri-arcgisruntime-sharedtemplatesource.html)
 
 ## About the data
 
