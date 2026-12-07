@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureLayerQuery, Category=Features]
+// [WriteFile Name=FeatureLayerQuery, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2015 Esri.
 //
@@ -90,7 +90,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Features/FeatureLayerQuery/FeatureLayerQuery.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/FeatureLayerQuery/FeatureLayerQuery.qml"));
 
   view.show();
 
