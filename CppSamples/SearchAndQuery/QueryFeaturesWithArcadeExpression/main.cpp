@@ -1,4 +1,4 @@
-// [WriteFile Name=QueryFeaturesWithArcadeExpression, Category=DisplayInformation]
+// [WriteFile Name=QueryFeaturesWithArcadeExpression, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2022 Esri.
 //
@@ -80,7 +80,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(engine);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/DisplayInformation/QueryFeaturesWithArcadeExpression/main.qml"));
+  engine.load(QUrl("qrc:/Samples/SearchAndQuery/QueryFeaturesWithArcadeExpression/main.qml"));
 
   return app.exec();
 }

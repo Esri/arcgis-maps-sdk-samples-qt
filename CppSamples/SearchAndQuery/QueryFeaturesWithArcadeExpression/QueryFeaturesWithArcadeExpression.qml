@@ -1,4 +1,4 @@
-// [WriteFile Name=QueryFeaturesWithArcadeExpression, Category=DisplayInformation]
+// [WriteFile Name=QueryFeaturesWithArcadeExpression, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2022 Esri.
 //

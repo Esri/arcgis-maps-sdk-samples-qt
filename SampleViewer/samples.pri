@@ -50,7 +50,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/DisplayInformation/GOSymbols/GOSymbols.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/IdentifyGraphics/IdentifyGraphics.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/Picture_Marker_Symbol/Picture_Marker_Symbol.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/SymbolImageProvider.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.h" \
@@ -246,6 +245,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.h" \
@@ -295,7 +295,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/DisplayInformation/GOSymbols/GOSymbols.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/IdentifyGraphics/IdentifyGraphics.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/Picture_Marker_Symbol/Picture_Marker_Symbol.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/SymbolImageProvider.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.cpp" \
@@ -491,6 +490,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.cpp" \
@@ -539,7 +539,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/DisplayInformation/GOSymbols/GOSymbols.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/IdentifyGraphics/IdentifyGraphics.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/Picture_Marker_Symbol/Picture_Marker_Symbol.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.qrc" \
@@ -725,6 +724,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.qrc" \
