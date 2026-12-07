@@ -482,7 +482,7 @@ ApplicationWindow {
                                         "qrc:/Samples/CloudAndPortal/SearchForWebmap/SearchForWebmap.qml",
                                         "qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.qml",
                                         "qrc:/Samples/CloudAndPortal/TokenAuthentication/TokenAuthentication.qml",
-                                        "qrc:/Samples/EditData/EditWithBranchVersioning/EditWithBranchVersioning.qml",
+                                        "qrc:/Samples/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qml",
                                         "qrc:/Samples/Maps/CreateAndSaveMap/CreateAndSaveMap.qml",
                                         "qrc:/Samples/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qml"
                                     ];

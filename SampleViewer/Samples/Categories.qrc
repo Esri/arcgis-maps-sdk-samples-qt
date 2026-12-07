@@ -3,7 +3,11 @@
         <file>Analysis.svg</file>
         <file>CloudAndPortal.svg</file>
         <file>DisplayInformation.svg</file>
-        <file>EditData.svg</file>
+        <file alias="Visualization.svg">DisplayInformation.svg</file>
+        <file alias="BG_Visualization.png">BG_DisplayInformation.png</file>
+        <file alias="BG_Visualization@2x.png">BG_DisplayInformation@2x.png</file>
+        <file alias="BG_Visualization@3x.png">BG_DisplayInformation@3x.png</file>
+        <file>EditAndManageData.svg</file>
         <file>Features.svg</file>
         <file>Geometry.svg</file>
         <file>Layers.svg</file>
@@ -21,8 +25,8 @@
         <file>BG_CloudAndPortal@3x.png</file>
         <file>BG_DisplayInformation@2x.png</file>
         <file>BG_DisplayInformation@3x.png</file>
-        <file>BG_EditData@2x.png</file>
-        <file>BG_EditData@3x.png</file>
+        <file>BG_EditAndManageData@2x.png</file>
+        <file>BG_EditAndManageData@3x.png</file>
         <file>BG_Features@2x.png</file>
         <file>BG_Features@3x.png</file>
         <file>BG_Geometry@2x.png</file>
@@ -40,7 +44,7 @@
         <file>BG_Analysis.png</file>
         <file>BG_CloudAndPortal.png</file>
         <file>BG_DisplayInformation.png</file>
-        <file>BG_EditData.png</file>
+        <file>BG_EditAndManageData.png</file>
         <file>BG_Features.png</file>
         <file>BG_Geometry.png</file>
         <file>BG_Layers.png</file>

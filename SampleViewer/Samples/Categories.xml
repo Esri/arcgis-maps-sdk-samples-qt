@@ -32,8 +32,8 @@
     <categoryDisplayName>Routing and Logistics</categoryDisplayName>
   </category>
   <category>
-    <categoryName>EditData</categoryName>
-    <categoryDisplayName>Edit Data</categoryDisplayName>
+    <categoryName>EditAndManageData</categoryName>
+    <categoryDisplayName>Edit and Manage Data</categoryDisplayName>
   </category>
   <category>
     <categoryName>CloudAndPortal</categoryName>
@@ -50,5 +50,9 @@
   <category>
     <categoryName>Accessibility</categoryName>
     <categoryDisplayName>Accessibility</categoryDisplayName>
+  </category>
+  <category>
+    <categoryName>Visualization</categoryName>
+    <categoryDisplayName>Visualization</categoryDisplayName>
   </category>
 </samplelist>

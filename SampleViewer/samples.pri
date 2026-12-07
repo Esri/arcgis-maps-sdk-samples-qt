@@ -64,20 +64,19 @@ HEADERS += \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/Unique_Value_Renderer/Unique_Value_Renderer.h" \
-    "$$SAMPLEPATHCPP/EditData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.h" \
-    "$$SAMPLEPATHCPP/EditData/ContingentValues/ContingentValues.h" \
-    "$$SAMPLEPATHCPP/EditData/CreateKmlMultiTrack/CreateKmlMultiTrack.h" \
-    "$$SAMPLEPATHCPP/EditData/EditAndSyncFeatures/EditAndSyncFeatures.h" \
-    "$$SAMPLEPATHCPP/EditData/EditFeatureAttachments/EditFeatureAttachments.h" \
-    "$$SAMPLEPATHCPP/EditData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.h" \
-    "$$SAMPLEPATHCPP/EditData/EditGeodatabaseWithTransactions/EditGeodatabaseWithTransactions.h" \
-    "$$SAMPLEPATHCPP/EditData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.h" \
-    "$$SAMPLEPATHCPP/EditData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.h" \
-    "$$SAMPLEPATHCPP/EditData/EditKmlGroundOverlay/EditKmlGroundOverlay.h" \
-    "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
-    "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.h" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapSourceListModel.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditGeodatabaseWithTransactions/EditGeodatabaseWithTransactions.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.h" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/FeatureListModel.h" \
@@ -260,7 +259,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.h" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h"
+    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h" \
+    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.h"
 
 SOURCES += \
     "$$SAMPLEPATHCPP/Accessibility/NavigateMapViewAndIdentifyFeaturesWithKeyboard/NavigateMapViewAndIdentifyFeaturesWithKeyboard.cpp" \
@@ -309,20 +309,19 @@ SOURCES += \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/Unique_Value_Renderer/Unique_Value_Renderer.cpp" \
-    "$$SAMPLEPATHCPP/EditData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.cpp" \
-    "$$SAMPLEPATHCPP/EditData/ContingentValues/ContingentValues.cpp" \
-    "$$SAMPLEPATHCPP/EditData/CreateKmlMultiTrack/CreateKmlMultiTrack.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditAndSyncFeatures/EditAndSyncFeatures.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditFeatureAttachments/EditFeatureAttachments.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditGeodatabaseWithTransactions/EditGeodatabaseWithTransactions.cpp" \
-    "$$SAMPLEPATHCPP/EditData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp" \
-    "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
-    "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapSourceListModel.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditGeodatabaseWithTransactions/EditGeodatabaseWithTransactions.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.cpp" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/FeatureListModel.cpp" \
@@ -505,7 +504,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp"
+    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp"
 
 RESOURCES += \
     "$$SAMPLEPATHCPP/Accessibility/NavigateMapViewAndIdentifyFeaturesWithKeyboard/NavigateMapViewAndIdentifyFeaturesWithKeyboard.qrc" \
@@ -552,19 +552,18 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/Unique_Value_Renderer/Unique_Value_Renderer.qrc" \
-    "$$SAMPLEPATHCPP/EditData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.qrc" \
-    "$$SAMPLEPATHCPP/EditData/ContingentValues/ContingentValues.qrc" \
-    "$$SAMPLEPATHCPP/EditData/CreateKmlMultiTrack/CreateKmlMultiTrack.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditAndSyncFeatures/EditAndSyncFeatures.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditFeatureAttachments/EditFeatureAttachments.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditGeodatabaseWithTransactions/EditGeodatabaseWithTransactions.qrc" \
-    "$$SAMPLEPATHCPP/EditData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc" \
-    "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
-    "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditGeodatabaseWithTransactions/EditGeodatabaseWithTransactions.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DisplayGeometryEditorInformationDuringInteraction/DisplayGeometryEditorInformationDuringInteraction.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
@@ -736,7 +735,8 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc"
+    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc"
 
 # Include the accessibility sample's text scale monitor sources and platform-specific dependencies.
 include($$SAMPLEPATHCPP/Accessibility/UpdateLabelsAndSymbolsToScaleForVisualAccessibility/SystemTextScaleMonitor/SystemTextScaleMonitor.pri)

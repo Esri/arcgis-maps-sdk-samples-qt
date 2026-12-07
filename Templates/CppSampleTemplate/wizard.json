@@ -92,8 +92,8 @@
                                 "value": "DisplayInformation"
                             },
                             {
-                                "trKey": "EditData",
-                                "value": "EditData"
+                                "trKey": "EditAndManageData",
+                                "value": "EditAndManageData"
                             },
                             {
                                 "trKey": "Features",
@@ -130,6 +130,10 @@
                             {
                                 "trKey": "UtilityNetworks",
                                 "value": "UtilityNetworks"
+                            },
+                            {
+                                "trKey": "Visualization",
+                                "value": "Visualization"
                             }
                         ]
                     }

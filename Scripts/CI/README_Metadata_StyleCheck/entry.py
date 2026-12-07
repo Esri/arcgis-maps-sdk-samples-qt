@@ -462,7 +462,7 @@ folder_names = [
     'AR',
     'CloudAndPortal',
     'DisplayInformation',
-    'EditData',
+    'EditAndManageData',
     'Features',
     'Geometry',
     'Layers',
@@ -471,7 +471,8 @@ folder_names = [
     'RoutingAndLogistics',
     'Scenes',
     'SearchAndQuery',
-    'UtilityNetworks'
+    'UtilityNetworks',
+    'Visualization'
 ]
 
 metadata_categories = [
@@ -479,7 +480,7 @@ metadata_categories = [
     'AR',
     'Cloud and portal',
     'Display information',
-    'Edit data',
+    'Edit and Manage Data',
     'Features',
     'Geometry',
     'Layers',
@@ -488,7 +489,8 @@ metadata_categories = [
     'Routing and Logistics',
     'Scenes',
     'Search and Query',
-    'Utility Networks'
+    'Utility Networks',
+    'Visualization'
 ]
 
 required_metadata_keys = [

@@ -1,0 +1,44 @@
+{
+    "category": "Edit and Manage Data",
+    "description": "Create, query and edit a specific server version using service geodatabase.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "branch versioning",
+        "edit",
+        "version control",
+        "version management server",
+        "FeatureLayer",
+        "ServiceFeatureTable",
+        "ServiceGeodatabase",
+        "ServiceGeodatabase::applyEditsAsync",
+        "ServiceGeodatabase::createVersionAsync",
+        "ServiceGeodatabase::switchVersionAsync",
+        "ServiceVersionInfo",
+        "ServiceVersionParameters",
+        "VersionAccess"
+    ],
+    "redirect_from": [
+        ""
+    ],
+    "relevant_apis": [
+        "FeatureLayer",
+        "ServiceFeatureTable",
+        "ServiceGeodatabase",
+        "ServiceGeodatabase::applyEditsAsync",
+        "ServiceGeodatabase::createVersionAsync",
+        "ServiceGeodatabase::switchVersionAsync",
+        "ServiceVersionInfo",
+        "ServiceVersionParameters",
+        "VersionAccess"
+    ],
+    "snippets": [
+        "EditWithBranchVersioning.cpp",
+        "EditWithBranchVersioning.h",
+        "EditWithBranchVersioning.qml"
+    ],
+    "title": "Edit with branch versioning"
+}
