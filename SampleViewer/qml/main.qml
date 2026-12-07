@@ -484,7 +484,7 @@ ApplicationWindow {
                                         "qrc:/Samples/CloudAndPortal/TokenAuthentication/TokenAuthentication.qml",
                                         "qrc:/Samples/EditData/EditWithBranchVersioning/EditWithBranchVersioning.qml",
                                         "qrc:/Samples/Maps/CreateAndSaveMap/CreateAndSaveMap.qml",
-                                        "qrc:/Samples/UtilityNetwork/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qml"
+                                        "qrc:/Samples/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qml"
                                     ];
 
             if (noAuthSamplesList.indexOf(SampleManager.currentSample.source.toString()) === -1) {

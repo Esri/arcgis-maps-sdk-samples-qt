@@ -471,7 +471,7 @@ folder_names = [
     'Routing',
     'Scenes',
     'Search',
-    'UtilityNetwork'
+    'UtilityNetworks'
 ]
 
 metadata_categories = [
@@ -488,7 +488,7 @@ metadata_categories = [
     'Routing',
     'Scenes',
     'Search',
-    'Utility network'
+    'Utility Networks'
 ]
 
 required_metadata_keys = [

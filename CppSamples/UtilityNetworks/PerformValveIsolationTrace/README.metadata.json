@@ -1,0 +1,64 @@
+{
+    "category": "Utility Networks",
+    "description": "Run a filtered trace to locate operable features that will isolate an area from the flow of network resources.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "category comparison",
+        "condition barriers",
+        "filter barriers",
+        "isolated features",
+        "network analysis",
+        "subnetwork trace",
+        "trace configuration",
+        "trace filter",
+        "utility network",
+        "GeometryEngine::fractionAlong",
+        "ServiceGeodatabase",
+        "UtilityCategory",
+        "UtilityCategoryComparison",
+        "UtilityCategoryComparisonOperator",
+        "UtilityDomainNetwork",
+        "UtilityElement",
+        "UtilityElementTraceResult",
+        "UtilityNetwork",
+        "UtilityNetworkDefinition",
+        "UtilityTerminal",
+        "UtilityTier",
+        "UtilityTraceFilter",
+        "UtilityTraceParameters",
+        "UtilityTraceResult",
+        "UtilityTraceType"
+    ],
+    "redirect_from": [
+        ""
+    ],
+    "relevant_apis": [
+        "GeometryEngine::fractionAlong",
+        "ServiceGeodatabase",
+        "UtilityCategory",
+        "UtilityCategoryComparison",
+        "UtilityCategoryComparisonOperator",
+        "UtilityDomainNetwork",
+        "UtilityElement",
+        "UtilityElementTraceResult",
+        "UtilityNetwork",
+        "UtilityNetworkDefinition",
+        "UtilityTerminal",
+        "UtilityTier",
+        "UtilityTraceFilter",
+        "UtilityTraceParameters",
+        "UtilityTraceResult",
+        "UtilityTraceType"
+    ],
+    "snippets": [
+        "PerformValveIsolationTrace.cpp",
+        "PerformValveIsolationTrace.h",
+        "TerminalPickerView.qml",
+        "PerformValveIsolationTrace.qml"
+    ],
+    "title": "Perform valve isolation trace"
+}

@@ -128,8 +128,8 @@
                                 "value": "Search"
                             },
                             {
-                                "trKey": "UtilityNetwork",
-                                "value": "UtilityNetwork"
+                                "trKey": "UtilityNetworks",
+                                "value": "UtilityNetworks"
                             }
                         ]
                     }

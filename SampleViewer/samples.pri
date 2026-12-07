@@ -76,9 +76,9 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
     "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.h" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.h" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapSourceListModel.h" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEditsWithRules/SnapSourcesListModel.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.h" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.h" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/FeatureListModel.h" \
@@ -254,13 +254,13 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/QueryDynamicEntities.h" \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/FlightInfoListModel.h" \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/CustomDynamicEntityDataSource.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/CreateLoadReport/CreateLoadReport.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/DisplayUtilityAssociations/DisplayUtilityAssociations.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/PerformValveIsolationTrace/PerformValveIsolationTrace.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/TraceUtilityNetwork/TraceUtilityNetwork.h" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h"
+    "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.h" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h"
 
 SOURCES += \
     "$$SAMPLEPATHCPP/Accessibility/NavigateMapViewAndIdentifyFeaturesWithKeyboard/NavigateMapViewAndIdentifyFeaturesWithKeyboard.cpp" \
@@ -321,9 +321,9 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
     "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.cpp" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapSourceListModel.cpp" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEditsWithRules/SnapSourcesListModel.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.cpp" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.cpp" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/FeatureListModel.cpp" \
@@ -499,13 +499,13 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/QueryDynamicEntities.cpp" \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/FlightInfoListModel.cpp" \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/CustomDynamicEntityDataSource.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/CreateLoadReport/CreateLoadReport.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/DisplayUtilityAssociations/DisplayUtilityAssociations.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/PerformValveIsolationTrace/PerformValveIsolationTrace.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/TraceUtilityNetwork/TraceUtilityNetwork.cpp" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp"
+    "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.cpp" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp"
 
 RESOURCES += \
     "$$SAMPLEPATHCPP/Accessibility/NavigateMapViewAndIdentifyFeaturesWithKeyboard/NavigateMapViewAndIdentifyFeaturesWithKeyboard.qrc" \
@@ -564,7 +564,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
     "$$SAMPLEPATHCPP/EditData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
-    "$$SAMPLEPATHCPP/EditData/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.qrc" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
@@ -730,13 +730,13 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Search/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
     "$$SAMPLEPATHCPP/Search/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
     "$$SAMPLEPATHCPP/Search/QueryDynamicEntities/QueryDynamicEntities.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/CreateLoadReport/CreateLoadReport.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/DisplayUtilityAssociations/DisplayUtilityAssociations.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/PerformValveIsolationTrace/PerformValveIsolationTrace.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/TraceUtilityNetwork/TraceUtilityNetwork.qrc" \
-    "$$SAMPLEPATHCPP/UtilityNetwork/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc"
+    "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/DisplayUtilityAssociations/DisplayUtilityAssociations.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/PerformValveIsolationTrace/PerformValveIsolationTrace.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.qrc" \
+    "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc"
 
 # Include the accessibility sample's text scale monitor sources and platform-specific dependencies.
 include($$SAMPLEPATHCPP/Accessibility/UpdateLabelsAndSymbolsToScaleForVisualAccessibility/SystemTextScaleMonitor/SystemTextScaleMonitor.pri)
