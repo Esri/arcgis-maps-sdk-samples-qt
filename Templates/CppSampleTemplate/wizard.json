@@ -88,10 +88,6 @@
                                 "value": "CloudAndPortal"
                             },
                             {
-                                "trKey": "DisplayInformation",
-                                "value": "DisplayInformation"
-                            },
-                            {
                                 "trKey": "EditAndManageData",
                                 "value": "EditAndManageData"
                             },

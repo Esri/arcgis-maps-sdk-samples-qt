@@ -40,25 +40,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/BuildLegend/BuildLegend.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GODictionaryRenderer_3D/GODictionaryRenderer_3D.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GODictionaryRenderer/GODictionaryRenderer.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GOSymbols/GOSymbols.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/IdentifyGraphics/IdentifyGraphics.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Picture_Marker_Symbol/Picture_Marker_Symbol.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/SymbolImageProvider.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowLabelsOnLayers/ShowLabelsOnLayers.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Simple_Marker_Symbol/Simple_Marker_Symbol.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Unique_Value_Renderer/Unique_Value_Renderer.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.h" \
@@ -260,7 +241,26 @@ HEADERS += \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h" \
-    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.h"
+    "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.h" \
+    "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h" \
+    "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.h" \
+    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.h" \
+    "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.h" \
+    "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.h" \
+    "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.h" \
+    "$$SAMPLEPATHCPP/Visualization/IdentifyGraphics/IdentifyGraphics.h" \
+    "$$SAMPLEPATHCPP/Visualization/Picture_Marker_Symbol/Picture_Marker_Symbol.h" \
+    "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.h" \
+    "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/SymbolImageProvider.h" \
+    "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.h" \
+    "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.h" \
+    "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.h" \
+    "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.h" \
+    "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.h" \
+    "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.h"
 
 SOURCES += \
     "$$SAMPLEPATHCPP/Accessibility/NavigateMapViewAndIdentifyFeaturesWithKeyboard/NavigateMapViewAndIdentifyFeaturesWithKeyboard.cpp" \
@@ -285,25 +285,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/BuildLegend/BuildLegend.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GODictionaryRenderer_3D/GODictionaryRenderer_3D.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GODictionaryRenderer/GODictionaryRenderer.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GOSymbols/GOSymbols.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/IdentifyGraphics/IdentifyGraphics.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Picture_Marker_Symbol/Picture_Marker_Symbol.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/SymbolImageProvider.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowLabelsOnLayers/ShowLabelsOnLayers.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Simple_Marker_Symbol/Simple_Marker_Symbol.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Unique_Value_Renderer/Unique_Value_Renderer.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.cpp" \
@@ -505,7 +486,26 @@ SOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapSourcesListModel.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp" \
-    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp"
+    "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/IdentifyGraphics/IdentifyGraphics.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/Picture_Marker_Symbol/Picture_Marker_Symbol.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/SymbolImageProvider.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.cpp"
 
 RESOURCES += \
     "$$SAMPLEPATHCPP/Accessibility/NavigateMapViewAndIdentifyFeaturesWithKeyboard/NavigateMapViewAndIdentifyFeaturesWithKeyboard.qrc" \
@@ -529,24 +529,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/BuildLegend/BuildLegend.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GODictionaryRenderer_3D/GODictionaryRenderer_3D.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GODictionaryRenderer/GODictionaryRenderer.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/GOSymbols/GOSymbols.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/IdentifyGraphics/IdentifyGraphics.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Picture_Marker_Symbol/Picture_Marker_Symbol.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowLabelsOnLayers/ShowLabelsOnLayers.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Simple_Marker_Symbol/Simple_Marker_Symbol.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/Unique_Value_Renderer/Unique_Value_Renderer.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.qrc" \
@@ -736,7 +718,25 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/SnapGeometryEditsWithRules/SnapGeometryEditsWithRules.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc" \
-    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc"
+    "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/IdentifyGraphics/IdentifyGraphics.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/Picture_Marker_Symbol/Picture_Marker_Symbol.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.qrc"
 
 # Include the accessibility sample's text scale monitor sources and platform-specific dependencies.
 include($$SAMPLEPATHCPP/Accessibility/UpdateLabelsAndSymbolsToScaleForVisualAccessibility/SystemTextScaleMonitor/SystemTextScaleMonitor.pri)

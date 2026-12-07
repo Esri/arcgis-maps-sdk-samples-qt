@@ -16,10 +16,6 @@
     <categoryDisplayName>Features</categoryDisplayName>
   </category>
   <category>
-    <categoryName>DisplayInformation</categoryName>
-    <categoryDisplayName>Display Information</categoryDisplayName>
-  </category>
-  <category>
     <categoryName>SearchAndQuery</categoryName>
     <categoryDisplayName>Search and Query</categoryDisplayName>
   </category>
