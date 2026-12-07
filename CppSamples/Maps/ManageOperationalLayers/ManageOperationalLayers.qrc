@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Layers/ManageOperationalLayers">
+    <qresource prefix="/Samples/Maps/ManageOperationalLayers">
         <file alias="sample.json">README.metadata.json</file>
         <file>ManageOperationalLayers.qml</file>
         <file>ManageOperationalLayers.h</file>

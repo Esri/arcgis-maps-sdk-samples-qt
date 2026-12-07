@@ -1,4 +1,4 @@
-// [WriteFile Name=ManageOperationalLayers, Category=Layers]
+// [WriteFile Name=ManageOperationalLayers, Category=Maps]
 // [Legal]
 // Copyright 2019 Esri.
 //
@@ -84,7 +84,7 @@ int main(int argc, char* argv[])
   engine.addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Layers/ManageOperationalLayers/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Maps/ManageOperationalLayers/main.qml"));
 
   return app.exec();
 }

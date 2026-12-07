@@ -52,7 +52,6 @@
 #include "TextDocumentUtils.h"
 #include "../CppSamples/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h"
 #include "../CppSamples/Layers/DisplayClusters/DisplayClusters.h"
-#include "../CppSamples/Layers/ManageOperationalLayers/DrawOrderLayerListModel.h"
 
 #ifdef ESRI_BUILD
 #include "buildnum.h"
@@ -153,7 +152,6 @@
 #include "../CppSamples/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.h"
 #include "../CppSamples/Layers/IdentifyRasterCell/IdentifyRasterCell.h"
 #include "../CppSamples/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.h"
-#include "../CppSamples/Layers/ManageOperationalLayers/ManageOperationalLayers.h"
 #include "../CppSamples/Layers/OSM_Layer/OSM_Layer.h"
 #include "../CppSamples/Layers/PlayAKmlTour/PlayAKmlTour.h"
 #include "../CppSamples/Layers/QueryMapImageSublayer/QueryMapImageSublayer.h"
@@ -190,6 +188,8 @@
 #include "../CppSamples/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.h"
 #include "../CppSamples/Maps/IdentifyLayers/IdentifyLayers.h"
 #include "../CppSamples/Maps/ManageBookmarks/ManageBookmarks.h"
+#include "../CppSamples/Maps/ManageOperationalLayers/DrawOrderLayerListModel.h"
+#include "../CppSamples/Maps/ManageOperationalLayers/ManageOperationalLayers.h"
 #include "../CppSamples/Maps/MapLoaded/MapLoaded.h"
 #include "../CppSamples/Maps/MapReferenceScale/MapReferenceScale.h"
 #include "../CppSamples/Maps/MapRotation/MapRotation.h"

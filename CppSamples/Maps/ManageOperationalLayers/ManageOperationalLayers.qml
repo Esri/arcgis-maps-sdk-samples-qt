@@ -1,4 +1,4 @@
-// [WriteFile Name=ManageOperationalLayers, Category=Layers]
+// [WriteFile Name=ManageOperationalLayers, Category=Maps]
 // [Legal]
 // Copyright 2019 Esri.
 //
@@ -90,7 +90,7 @@ Item {
                         Layout.alignment: Qt.AlignRight
                         Layout.preferredHeight: 25
                         Layout.preferredWidth: 25
-                        source: "qrc:/Samples/Layers/ManageOperationalLayers/handle-vertical-24.svg"
+                        source: "qrc:/Samples/Maps/ManageOperationalLayers/handle-vertical-24.svg"
                         layer.enabled: true
                         layer.effect: MultiEffect {
                             colorization: 1.0
@@ -195,7 +195,7 @@ Item {
                         Layout.alignment: Qt.AlignRight
                         Layout.preferredHeight: 25
                         Layout.preferredWidth: 25
-                        source: "qrc:/Samples/Layers/ManageOperationalLayers/handle-vertical-24.svg"
+                        source: "qrc:/Samples/Maps/ManageOperationalLayers/handle-vertical-24.svg"
                         layer.enabled: true
                         layer.effect: MultiEffect {
                             colorization: 1.0

@@ -113,8 +113,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.h" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.h" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.h" \
-    "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/DrawOrderLayerListModel.h" \
-    "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/ManageOperationalLayers.h" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.h" \
     "$$SAMPLEPATHCPP/Layers/QueryMapImageSublayer/QueryMapImageSublayer.h" \
@@ -152,6 +150,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.h" \
     "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.h" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.h" \
+    "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/DrawOrderLayerListModel.h" \
+    "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.h" \
     "$$SAMPLEPATHCPP/Maps/MapLoaded/MapLoaded.h" \
     "$$SAMPLEPATHCPP/Maps/MapReferenceScale/MapReferenceScale.h" \
     "$$SAMPLEPATHCPP/Maps/MapRotation/MapRotation.h" \
@@ -358,8 +358,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.cpp" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.cpp" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.cpp" \
-    "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/DrawOrderLayerListModel.cpp" \
-    "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/ManageOperationalLayers.cpp" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.cpp" \
     "$$SAMPLEPATHCPP/Layers/QueryMapImageSublayer/QueryMapImageSublayer.cpp" \
@@ -397,6 +395,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.cpp" \
     "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.cpp" \
+    "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/DrawOrderLayerListModel.cpp" \
+    "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.cpp" \
     "$$SAMPLEPATHCPP/Maps/MapLoaded/MapLoaded.cpp" \
     "$$SAMPLEPATHCPP/Maps/MapReferenceScale/MapReferenceScale.cpp" \
     "$$SAMPLEPATHCPP/Maps/MapRotation/MapRotation.cpp" \
@@ -599,7 +599,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.qrc" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.qrc" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.qrc" \
-    "$$SAMPLEPATHCPP/Layers/ManageOperationalLayers/ManageOperationalLayers.qrc" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.qrc" \
     "$$SAMPLEPATHCPP/Layers/QueryMapImageSublayer/QueryMapImageSublayer.qrc" \
@@ -636,6 +635,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.qrc" \
     "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.qrc" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.qrc" \
+    "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.qrc" \
     "$$SAMPLEPATHCPP/Maps/MapLoaded/MapLoaded.qrc" \
     "$$SAMPLEPATHCPP/Maps/MapReferenceScale/MapReferenceScale.qrc" \
     "$$SAMPLEPATHCPP/Maps/MapRotation/MapRotation.qrc" \

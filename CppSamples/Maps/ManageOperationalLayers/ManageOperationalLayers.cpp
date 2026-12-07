@@ -1,4 +1,4 @@
-// [WriteFile Name=ManageOperationalLayers, Category=Layers]
+// [WriteFile Name=ManageOperationalLayers, Category=Maps]
 // [Legal]
 // Copyright 2019 Esri.
 //
