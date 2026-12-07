@@ -1,4 +1,4 @@
-// [WriteFile Name=NearestVertex, Category=Geometry]
+// [WriteFile Name=NearestVertex, Category=Analysis]
 // [Legal]
 // Copyright 2020 Esri.
 //

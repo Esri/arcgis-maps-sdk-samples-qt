@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Geometry/NearestVertex">
+    <qresource prefix="/Samples/Analysis/NearestVertex">
         <file alias="sample.json">README.metadata.json</file>
         <file>NearestVertex.qml</file>
         <file>NearestVertex.h</file>

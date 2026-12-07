@@ -1,4 +1,4 @@
-// [WriteFile Name=NearestVertex, Category=Geometry]
+// [WriteFile Name=NearestVertex, Category=Analysis]
 // [Legal]
 // Copyright 2020 Esri.
 //
@@ -74,7 +74,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Geometry/NearestVertex/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Analysis/NearestVertex/main.qml"));
 
   return app.exec();
 }

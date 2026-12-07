@@ -28,6 +28,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.h" \
     "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.h" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.h" \
+    "$$SAMPLEPATHCPP/Analysis/NearestVertex/NearestVertex.h" \
     "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenGeoElements/ShowExploratoryLineOfSightBetweenGeoElements.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenPoints/ShowExploratoryLineOfSightBetweenPoints.h" \
@@ -67,7 +68,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Geometry/FormatCoordinates/FormatCoordinates.h" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.h" \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.h" \
-    "$$SAMPLEPATHCPP/Geometry/NearestVertex/NearestVertex.h" \
     "$$SAMPLEPATHCPP/Geometry/ProjectGeometry/ProjectGeometry.h" \
     "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.h" \
     "$$SAMPLEPATHCPP/Geometry/SpatialRelationships/SpatialRelationships.h" \
@@ -273,6 +273,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.cpp" \
     "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.cpp" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.cpp" \
+    "$$SAMPLEPATHCPP/Analysis/NearestVertex/NearestVertex.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenGeoElements/ShowExploratoryLineOfSightBetweenGeoElements.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenPoints/ShowExploratoryLineOfSightBetweenPoints.cpp" \
@@ -312,7 +313,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Geometry/FormatCoordinates/FormatCoordinates.cpp" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.cpp" \
-    "$$SAMPLEPATHCPP/Geometry/NearestVertex/NearestVertex.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ProjectGeometry/ProjectGeometry.cpp" \
     "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.cpp" \
     "$$SAMPLEPATHCPP/Geometry/SpatialRelationships/SpatialRelationships.cpp" \
@@ -518,6 +518,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.qrc" \
     "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.qrc" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.qrc" \
+    "$$SAMPLEPATHCPP/Analysis/NearestVertex/NearestVertex.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenGeoElements/ShowExploratoryLineOfSightBetweenGeoElements.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowExploratoryLineOfSightBetweenPoints/ShowExploratoryLineOfSightBetweenPoints.qrc" \
@@ -554,7 +555,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Geometry/FormatCoordinates/FormatCoordinates.qrc" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.qrc" \
-    "$$SAMPLEPATHCPP/Geometry/NearestVertex/NearestVertex.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ProjectGeometry/ProjectGeometry.qrc" \
     "$$SAMPLEPATHCPP/Geometry/SpatialOperations/SpatialOperations.qrc" \
     "$$SAMPLEPATHCPP/Geometry/SpatialRelationships/SpatialRelationships.qrc" \
