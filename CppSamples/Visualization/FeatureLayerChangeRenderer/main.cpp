@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureLayerChangeRenderer, Category=Features]
+// [WriteFile Name=FeatureLayerChangeRenderer, Category=Visualization]
 // [Legal]
 // Copyright 2015 Esri.
 //
@@ -90,7 +90,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qml"));
+  view.setSource(QUrl("qrc:/Samples/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qml"));
 
   view.show();
 
