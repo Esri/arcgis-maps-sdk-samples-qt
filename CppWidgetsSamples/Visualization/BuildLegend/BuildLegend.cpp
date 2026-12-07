@@ -1,4 +1,4 @@
-// [WriteFile Name=BuildLegend, Category=DisplayInformation]
+// [WriteFile Name=BuildLegend, Category=Visualization]
 // [Legal]
 // Copyright 2018 Esri.
 

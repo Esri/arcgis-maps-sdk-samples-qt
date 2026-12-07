@@ -1,4 +1,4 @@
-// [WriteFile Name=GORenderers, Category=DisplayInformation]
+// [WriteFile Name=GORenderers, Category=Visualization]
 // [Legal]
 // Copyright 2015 Esri.
 

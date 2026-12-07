@@ -1,4 +1,4 @@
-// [WriteFile Name=GOSymbols, Category=DisplayInformation]
+// [WriteFile Name=GOSymbols, Category=Visualization]
 // [Legal]
 // Copyright 2015 Esri.
 

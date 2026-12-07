@@ -1,6 +1,6 @@
-// [WriteFile Name=GORenderers, Category=DisplayInformation]
+// [WriteFile Name=GORenderers, Category=Visualization]
 // [Legal]
-// Copyright 2018 Esri.
+// Copyright 2015 Esri.
 
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -14,34 +14,31 @@
 // limitations under the License.
 // [Legal]
 
-#ifndef BUILDLEGEND_H
-#define BUILDLEGEND_H
-
-namespace Ui
-{
-  class BuildLegend;
-}
+#ifndef GORENDERERS_H
+#define GORENDERERS_H
 
 namespace Esri::ArcGISRuntime
 {
   class Map;
+  class MapViewWidget;
 } // namespace Esri::ArcGISRuntime
 
 #include <QWidget>
 
-class BuildLegend : public QWidget
+class GORenderers : public QWidget
 {
   Q_OBJECT
 
 public:
-  explicit BuildLegend(QWidget* parent = nullptr);
-  ~BuildLegend() override;
+  explicit GORenderers(QWidget* parent = nullptr);
+  ~GORenderers() override;
 
 private:
-  void addLayers();
+  void createUi();
+  void addGraphicsOverlay();
 
   Esri::ArcGISRuntime::Map* m_map = nullptr;
-  Ui::BuildLegend* m_ui = nullptr;
+  Esri::ArcGISRuntime::MapViewWidget* m_mapViewWidget = nullptr;
 };
 
-#endif // BUILDLEGEND_H
+#endif // GORENDERERS_H
