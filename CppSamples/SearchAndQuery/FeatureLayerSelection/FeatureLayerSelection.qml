@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureLayerSelection, Category=Features]
+// [WriteFile Name=FeatureLayerSelection, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2022 Esri.
 //

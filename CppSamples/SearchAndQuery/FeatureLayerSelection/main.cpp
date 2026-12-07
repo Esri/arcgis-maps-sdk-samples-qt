@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureLayerSelection, Category=Features]
+// [WriteFile Name=FeatureLayerSelection, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2022 Esri.
 //
@@ -75,7 +75,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Features/FeatureLayerSelection/main.qml"));
+  engine.load(QUrl("qrc:/Samples/SearchAndQuery/FeatureLayerSelection/main.qml"));
 
   return app.exec();
 }
