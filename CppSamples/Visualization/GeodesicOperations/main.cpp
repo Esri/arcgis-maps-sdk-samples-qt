@@ -1,4 +1,4 @@
-// [WriteFile Name=GeodesicOperations, Category=Geometry]
+// [WriteFile Name=GeodesicOperations, Category=Visualization]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/GeodesicOperations/GeodesicOperations.qml"));
+  view.setSource(QUrl("qrc:/Samples/Visualization/GeodesicOperations/GeodesicOperations.qml"));
 
   view.show();
 

@@ -70,7 +70,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.h" \
-    "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -247,6 +246,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.h" \
+    "$$SAMPLEPATHCPP/Visualization/GeodesicOperations/GeodesicOperations.h" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.h" \
     "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.h" \
@@ -315,7 +315,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.cpp" \
-    "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -492,6 +491,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/GeodesicOperations/GeodesicOperations.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.cpp" \
@@ -557,7 +557,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.qrc" \
-    "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \
@@ -724,6 +723,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/GeodesicOperations/GeodesicOperations.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.qrc" \

@@ -1,4 +1,4 @@
-// [WriteFile Name=GeodesicOperations, Category=Geometry]
+// [WriteFile Name=GeodesicOperations, Category=Visualization]
 // [Legal]
 // Copyright 2018 Esri.
 //
