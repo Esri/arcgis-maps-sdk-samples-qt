@@ -42,7 +42,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/BuildLegend/BuildLegend.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/DisplayClusters/DisplayClusters.h" \
@@ -122,6 +121,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerRenderer/ChangeSublayerRenderer.h" \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.h" \
+    "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h" \
     "$$SAMPLEPATHCPP/Layers/CreateAndSaveKmlFile/CreateAndSaveKmlFile.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayAnnotation/DisplayAnnotation.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayDimensions/DisplayDimensions.h" \
@@ -287,7 +287,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/BuildLegend/BuildLegend.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/DisplayClusters/DisplayClusters.cpp" \
@@ -367,6 +366,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerRenderer/ChangeSublayerRenderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.cpp" \
+    "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.cpp" \
     "$$SAMPLEPATHCPP/Layers/CreateAndSaveKmlFile/CreateAndSaveKmlFile.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayAnnotation/DisplayAnnotation.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayDimensions/DisplayDimensions.cpp" \
@@ -531,7 +531,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/BuildLegend/BuildLegend.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/DisplayClusters/DisplayClusters.qrc" \
@@ -605,6 +604,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerRenderer/ChangeSublayerRenderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.qrc" \
+    "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.qrc" \
     "$$SAMPLEPATHCPP/Layers/CreateAndSaveKmlFile/CreateAndSaveKmlFile.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayAnnotation/DisplayAnnotation.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayDimensions/DisplayDimensions.qrc" \

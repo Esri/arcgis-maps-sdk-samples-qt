@@ -50,6 +50,7 @@
 #include "SourceCodeListModel.h"
 #include "SyntaxHighlighter/SyntaxHighlighter.h"
 #include "TextDocumentUtils.h"
+#include "../CppSamples/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h"
 #include "../CppSamples/Layers/ManageOperationalLayers/DrawOrderLayerListModel.h"
 
 #ifdef ESRI_BUILD
@@ -85,7 +86,6 @@
 #include "../CppSamples/CloudAndPortal/TokenAuthentication/TokenAuthentication.h"
 #include "../CppSamples/DisplayInformation/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h"
 #include "../CppSamples/DisplayInformation/BuildLegend/BuildLegend.h"
-#include "../CppSamples/DisplayInformation/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h"
 #include "../CppSamples/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h"
 #include "../CppSamples/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.h"
 #include "../CppSamples/DisplayInformation/DisplayClusters/DisplayClusters.h"

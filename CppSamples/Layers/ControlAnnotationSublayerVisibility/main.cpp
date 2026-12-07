@@ -1,4 +1,4 @@
-// [WriteFile Name=ControlAnnotationSublayerVisibility, Category=DisplayInformation]
+// [WriteFile Name=ControlAnnotationSublayerVisibility, Category=Layers]
 // [Legal]
 // Copyright 2019 Esri.
 //
@@ -84,7 +84,7 @@ int main(int argc, char* argv[])
   engine.addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/DisplayInformation/ControlAnnotationSublayerVisibility/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Layers/ControlAnnotationSublayerVisibility/main.qml"));
 
   return app.exec();
 }

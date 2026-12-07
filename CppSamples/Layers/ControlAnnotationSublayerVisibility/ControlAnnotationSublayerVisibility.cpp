@@ -1,4 +1,4 @@
-// [WriteFile Name=ControlAnnotationSublayerVisibility, Category=DisplayInformation]
+// [WriteFile Name=ControlAnnotationSublayerVisibility, Category=Layers]
 // [Legal]
 // Copyright 2019 Esri.
 //
