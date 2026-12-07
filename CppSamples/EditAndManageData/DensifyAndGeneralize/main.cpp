@@ -1,4 +1,4 @@
-// [WriteFile Name=DensifyAndGeneralize, Category=Geometry]
+// [WriteFile Name=DensifyAndGeneralize, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -87,7 +87,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.qml"));
 
   view.show();
 

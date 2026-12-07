@@ -1,4 +1,4 @@
-// [WriteFile Name=DensifyAndGeneralize, Category=Geometry]
+// [WriteFile Name=DensifyAndGeneralize, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //

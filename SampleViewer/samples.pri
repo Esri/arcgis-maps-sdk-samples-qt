@@ -53,6 +53,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.h" \
@@ -65,7 +66,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
-    "$$SAMPLEPATHCPP/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.h" \
     "$$SAMPLEPATHCPP/Geometry/FormatCoordinates/FormatCoordinates.h" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.h" \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.h" \
@@ -298,6 +298,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.cpp" \
@@ -310,7 +311,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
-    "$$SAMPLEPATHCPP/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.cpp" \
     "$$SAMPLEPATHCPP/Geometry/FormatCoordinates/FormatCoordinates.cpp" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.cpp" \
@@ -541,6 +541,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeatureAttachments/EditFeatureAttachments.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditFeaturesWithFeatureLinkedAnnotation/EditFeaturesWithFeatureLinkedAnnotation.qrc" \
@@ -552,7 +553,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
-    "$$SAMPLEPATHCPP/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.qrc" \
     "$$SAMPLEPATHCPP/Geometry/FormatCoordinates/FormatCoordinates.qrc" \
     "$$SAMPLEPATHCPP/Geometry/GeodesicOperations/GeodesicOperations.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ListTransformations/ListTransformations.qrc" \

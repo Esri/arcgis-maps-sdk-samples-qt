@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Geometry/DensifyAndGeneralize">
+    <qresource prefix="/Samples/EditAndManageData/DensifyAndGeneralize">
         <file alias="sample.json">README.metadata.json</file>
         <file>DensifyAndGeneralize.qml</file>
         <file>DensifyAndGeneralize.h</file>
