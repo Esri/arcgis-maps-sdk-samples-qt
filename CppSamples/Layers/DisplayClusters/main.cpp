@@ -1,4 +1,4 @@
-// [WriteFile Name=DisplayClusters, Category=DisplayInformation]
+// [WriteFile Name=DisplayClusters, Category=Layers]
 // [Legal]
 // Copyright 2020 Esri.
 //
@@ -79,7 +79,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(engine);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/DisplayInformation/DisplayClusters/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Layers/DisplayClusters/main.qml"));
 
   return app.exec();
 }

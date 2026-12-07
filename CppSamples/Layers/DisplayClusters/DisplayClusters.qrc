@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/DisplayInformation/DisplayClusters">
+    <qresource prefix="/Samples/Layers/DisplayClusters">
         <file alias="sample.json">README.metadata.json</file>
         <file>DisplayClusters.qml</file>
         <file>DisplayClusters.h</file>

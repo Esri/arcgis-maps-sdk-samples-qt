@@ -51,6 +51,7 @@
 #include "SyntaxHighlighter/SyntaxHighlighter.h"
 #include "TextDocumentUtils.h"
 #include "../CppSamples/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h"
+#include "../CppSamples/Layers/DisplayClusters/DisplayClusters.h"
 #include "../CppSamples/Layers/ManageOperationalLayers/DrawOrderLayerListModel.h"
 
 #ifdef ESRI_BUILD
@@ -88,7 +89,6 @@
 #include "../CppSamples/DisplayInformation/BuildLegend/BuildLegend.h"
 #include "../CppSamples/DisplayInformation/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h"
 #include "../CppSamples/DisplayInformation/CustomDictionaryStyle/CustomDictionaryStyle.h"
-#include "../CppSamples/DisplayInformation/DisplayClusters/DisplayClusters.h"
 #include "../CppSamples/DisplayInformation/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.h"
 #include "../CppSamples/DisplayInformation/GODictionaryRenderer/GODictionaryRenderer.h"
 #include "../CppSamples/DisplayInformation/GODictionaryRenderer_3D/GODictionaryRenderer_3D.h"

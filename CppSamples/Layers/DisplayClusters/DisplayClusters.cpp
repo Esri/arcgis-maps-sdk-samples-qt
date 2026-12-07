@@ -1,4 +1,4 @@
-// [WriteFile Name=DisplayClusters, Category=DisplayInformation]
+// [WriteFile Name=DisplayClusters, Category=Layers]
 // [Legal]
 // Copyright 2023 Esri.
 //
