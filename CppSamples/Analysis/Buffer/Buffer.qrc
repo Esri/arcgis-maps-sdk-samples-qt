@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Geometry/Buffer">
+    <qresource prefix="/Samples/Analysis/Buffer">
         <file alias="sample.json">README.metadata.json</file>
         <file>Buffer.qml</file>
         <file>Buffer.h</file>

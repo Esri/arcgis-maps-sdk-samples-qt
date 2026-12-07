@@ -1,4 +1,4 @@
-// [WriteFile Name=Buffer, Category=Geometry]
+// [WriteFile Name=Buffer, Category=Analysis]
 // [Legal]
 // Copyright 2022 Esri.
 //
@@ -75,7 +75,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Geometry/Buffer/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Analysis/Buffer/main.qml"));
 
   return app.exec();
 }

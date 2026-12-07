@@ -1,4 +1,4 @@
-// [WriteFile Name=Buffer, Category=Geometry]
+// [WriteFile Name=Buffer, Category=Analysis]
 // [Legal]
 // Copyright 2022 Esri.
 //
