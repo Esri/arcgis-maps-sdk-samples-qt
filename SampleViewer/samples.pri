@@ -55,7 +55,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowLabelsOnLayers/ShowLabelsOnLayers.h" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Marker_Symbol/Simple_Marker_Symbol.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.h" \
     "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.h" \
@@ -71,6 +70,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
@@ -300,7 +300,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowLabelsOnLayers/ShowLabelsOnLayers.cpp" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Marker_Symbol/Simple_Marker_Symbol.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.cpp" \
     "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.cpp" \
@@ -316,6 +315,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
@@ -543,7 +543,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/DisplayInformation/RenderMultilayerSymbols/RenderMultilayerSymbols.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowGrid/ShowGrid.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/ShowLabelsOnLayers/ShowLabelsOnLayers.qrc" \
-    "$$SAMPLEPATHCPP/DisplayInformation/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Marker_Symbol/Simple_Marker_Symbol.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/Simple_Renderer/Simple_Renderer.qrc" \
     "$$SAMPLEPATHCPP/DisplayInformation/SymbolizeShapefile/SymbolizeShapefile.qrc" \
@@ -559,6 +558,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditGeometriesWithProgrammaticReticleTool/EditGeometriesWithProgrammaticReticleTool.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \

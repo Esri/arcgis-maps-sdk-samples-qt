@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowPopup, Category=DisplayInformation]
+// [WriteFile Name=ShowPopup, Category=EditAndManageData]
 // [Legal]
 // Copyright 2020 Esri.
 //

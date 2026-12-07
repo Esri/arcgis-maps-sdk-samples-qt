@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/DisplayInformation/ShowPopup">
+    <qresource prefix="/Samples/EditAndManageData/ShowPopup">
         <file alias="sample.json">README.metadata.json</file>
         <file>ShowPopup.qml</file>
         <file>ShowPopup.h</file>

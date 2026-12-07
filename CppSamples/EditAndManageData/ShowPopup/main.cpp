@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowPopup, Category=DisplayInformation]
+// [WriteFile Name=ShowPopup, Category=EditAndManageData]
 // [Legal]
 // Copyright 2020 Esri.
 //
@@ -79,7 +79,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(engine);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/DisplayInformation/ShowPopup/main.qml"));
+  engine.load(QUrl("qrc:/Samples/EditAndManageData/ShowPopup/main.qml"));
 
   return app.exec();
 }
