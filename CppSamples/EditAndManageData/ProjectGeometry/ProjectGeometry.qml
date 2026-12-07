@@ -1,4 +1,4 @@
-// [WriteFile Name=ProjectGeometry, Category=Geometry]
+// [WriteFile Name=ProjectGeometry, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //

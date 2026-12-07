@@ -1,4 +1,4 @@
-// [WriteFile Name=ProjectGeometry, Category=Geometry]
+// [WriteFile Name=ProjectGeometry, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -93,7 +93,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(*(view.engine()));
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/ProjectGeometry/ProjectGeometry.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/ProjectGeometry/ProjectGeometry.qml"));
 
   view.show();
 
