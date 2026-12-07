@@ -1,4 +1,4 @@
-// [WriteFile Name=CutGeometry, Category=Geometry]
+// [WriteFile Name=CutGeometry, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Geometry/CutGeometry/CutGeometry.qml"));
+  view.setSource(QUrl("qrc:/Samples/EditAndManageData/CutGeometry/CutGeometry.qml"));
 
   view.show();
 

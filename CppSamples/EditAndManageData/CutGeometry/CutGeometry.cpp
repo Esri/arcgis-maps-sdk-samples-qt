@@ -1,4 +1,4 @@
-// [WriteFile Name=CutGeometry, Category=Geometry]
+// [WriteFile Name=CutGeometry, Category=EditAndManageData]
 // [Legal]
 // Copyright 2018 Esri.
 //
