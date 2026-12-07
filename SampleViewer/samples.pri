@@ -60,9 +60,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.h" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeature.h" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeatureListModel.h" \
     "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.h" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.h" \
     "$$SAMPLEPATHCPP/Geometry/ClipGeometry/ClipGeometry.h" \
@@ -225,6 +222,9 @@ HEADERS += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeature.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeatureListModel.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.h" \
@@ -305,9 +305,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.cpp" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeature.cpp" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/RelatedFeatureListModel.cpp" \
     "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.cpp" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.cpp" \
     "$$SAMPLEPATHCPP/Geometry/ClipGeometry/ClipGeometry.cpp" \
@@ -470,6 +467,9 @@ SOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeature.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeatureListModel.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.cpp" \
@@ -547,7 +547,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Features/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
-    "$$SAMPLEPATHCPP/Features/ListRelatedFeatures/ListRelatedFeatures.qrc" \
     "$$SAMPLEPATHCPP/Features/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.qrc" \
     "$$SAMPLEPATHCPP/Geometry/Buffer/Buffer.qrc" \
     "$$SAMPLEPATHCPP/Geometry/ClipGeometry/ClipGeometry.qrc" \
@@ -705,6 +704,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \

@@ -1,4 +1,4 @@
-// [WriteFile Name=ListRelatedFeatures, Category=Features]
+// [WriteFile Name=ListRelatedFeatures, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2017 Esri.
 //

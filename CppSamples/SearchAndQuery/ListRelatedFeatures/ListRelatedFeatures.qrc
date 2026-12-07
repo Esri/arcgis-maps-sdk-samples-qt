@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Features/ListRelatedFeatures">
+    <qresource prefix="/Samples/SearchAndQuery/ListRelatedFeatures">
         <file alias="sample.json">README.metadata.json</file>
         <file>ListRelatedFeatures.qml</file>
         <file>ListRelatedFeatures.h</file>

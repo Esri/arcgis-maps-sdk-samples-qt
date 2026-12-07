@@ -1,4 +1,4 @@
-// [WriteFile Name=ListRelatedFeatures, Category=Features]
+// [WriteFile Name=ListRelatedFeatures, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2017 Esri.
 //
@@ -88,7 +88,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Features/ListRelatedFeatures/ListRelatedFeatures.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.qml"));
 
   view.show();
 
