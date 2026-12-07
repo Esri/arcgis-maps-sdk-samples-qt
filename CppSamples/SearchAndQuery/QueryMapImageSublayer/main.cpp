@@ -1,4 +1,4 @@
-// [WriteFile Name=QueryMapImageSublayer, Category=Layers]
+// [WriteFile Name=QueryMapImageSublayer, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -87,7 +87,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Layers/QueryMapImageSublayer/QueryMapImageSublayer.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/QueryMapImageSublayer/QueryMapImageSublayer.qml"));
 
   view.show();
 

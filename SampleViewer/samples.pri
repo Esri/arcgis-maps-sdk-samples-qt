@@ -115,8 +115,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.h" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.h" \
-    "$$SAMPLEPATHCPP/Layers/QueryMapImageSublayer/QueryMapImageSublayer.h" \
-    "$$SAMPLEPATHCPP/Layers/QueryOGCAPICQLFilters/QueryOGCAPICQLFilters.h" \
     "$$SAMPLEPATHCPP/Layers/RasterColormapRenderer/RasterColormapRenderer.h" \
     "$$SAMPLEPATHCPP/Layers/RasterFunctionService/RasterFunctionService.h" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.h" \
@@ -222,6 +220,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeatureListModel.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryMapImageSublayer/QueryMapImageSublayer.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryOGCAPICQLFilters/QueryOGCAPICQLFilters.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.h" \
@@ -360,8 +360,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.cpp" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.cpp" \
-    "$$SAMPLEPATHCPP/Layers/QueryMapImageSublayer/QueryMapImageSublayer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/QueryOGCAPICQLFilters/QueryOGCAPICQLFilters.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterColormapRenderer/RasterColormapRenderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterFunctionService/RasterFunctionService.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.cpp" \
@@ -467,6 +465,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeatureListModel.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryMapImageSublayer/QueryMapImageSublayer.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryOGCAPICQLFilters/QueryOGCAPICQLFilters.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.cpp" \
@@ -601,8 +601,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.qrc" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.qrc" \
-    "$$SAMPLEPATHCPP/Layers/QueryMapImageSublayer/QueryMapImageSublayer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/QueryOGCAPICQLFilters/QueryOGCAPICQLFilters.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterColormapRenderer/RasterColormapRenderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterFunctionService/RasterFunctionService.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.qrc" \
@@ -702,6 +700,8 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryMapImageSublayer/QueryMapImageSublayer.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/QueryOGCAPICQLFilters/QueryOGCAPICQLFilters.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.qrc" \

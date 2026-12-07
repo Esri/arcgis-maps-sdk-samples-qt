@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Layers/QueryOGCAPICQLFilters">
+    <qresource prefix="/Samples/SearchAndQuery/QueryOGCAPICQLFilters">
         <file alias="sample.json">README.metadata.json</file>
         <file>QueryOGCAPICQLFilters.qml</file>
         <file>QueryOGCAPICQLFilters.h</file>

@@ -1,4 +1,4 @@
-// [WriteFile Name=QueryOGCAPICQLFilters, Category=Layers]
+// [WriteFile Name=QueryOGCAPICQLFilters, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2021 Esri.
 //
@@ -75,7 +75,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Layers/QueryOGCAPICQLFilters/main.qml"));
+  engine.load(QUrl("qrc:/Samples/SearchAndQuery/QueryOGCAPICQLFilters/main.qml"));
 
   return app.exec();
 }

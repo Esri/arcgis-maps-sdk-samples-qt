@@ -1,4 +1,4 @@
-// [WriteFile Name=QueryOGCAPICQLFiltersQuery_OGC, Category=Layers]
+// [WriteFile Name=QueryOGCAPICQLFiltersQuery_OGC, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2021 Esri.
 //

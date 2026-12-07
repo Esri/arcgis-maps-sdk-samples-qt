@@ -1,4 +1,4 @@
-// [WriteFile Name=QueryMapImageSublayer, Category=Layers]
+// [WriteFile Name=QueryMapImageSublayer, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2018 Esri.
 //
