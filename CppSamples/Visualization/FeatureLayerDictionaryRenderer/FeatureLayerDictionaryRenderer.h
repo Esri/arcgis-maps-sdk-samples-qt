@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureLayerDictionaryRenderer, Category=Features]
+// [WriteFile Name=FeatureLayerDictionaryRenderer, Category=Visualization]
 // [Legal]
 // Copyright 2016 Esri.
 //

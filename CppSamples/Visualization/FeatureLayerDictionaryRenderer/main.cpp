@@ -1,4 +1,4 @@
-// [WriteFile Name=FeatureLayerDictionaryRenderer, Category=Features]
+// [WriteFile Name=FeatureLayerDictionaryRenderer, Category=Visualization]
 // [Legal]
 // Copyright 2015-2016 Esri.
 //
@@ -87,7 +87,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Features/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qml"));
+  view.setSource(QUrl("qrc:/Samples/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qml"));
 
   view.show();
 
