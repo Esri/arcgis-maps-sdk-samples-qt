@@ -1,0 +1,37 @@
+{
+    "category": "Visualization",
+    "description": "Render features statically or dynamically by setting the feature layer rendering mode.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "dynamic",
+        "feature layer",
+        "features",
+        "rendering",
+        "static",
+        "FeatureLayer",
+        "FeatureLayer::renderingMode",
+        "LoadSettings",
+        "Map",
+        "MapView"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-featurelayerrenderingmodemap.htm"
+    ],
+    "relevant_apis": [
+        "FeatureLayer",
+        "FeatureLayer::renderingMode",
+        "LoadSettings",
+        "Map",
+        "MapView"
+    ],
+    "snippets": [
+        "FeatureLayerRenderingModeMap.cpp",
+        "FeatureLayerRenderingModeMap.h",
+        "FeatureLayerRenderingModeMap.qml"
+    ],
+    "title": "Feature layer rendering mode (map)"
+}

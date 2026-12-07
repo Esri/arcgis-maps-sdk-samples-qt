@@ -1,0 +1,31 @@
+{
+    "category": "Visualization",
+    "description": "Display a raster on a map and apply different rendering rules to that raster.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "raster",
+        "rendering rules",
+        "visualization",
+        "ImageServiceRaster",
+        "RasterLayer",
+        "RenderingRule"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-rasterrenderingrule.htm"
+    ],
+    "relevant_apis": [
+        "ImageServiceRaster",
+        "RasterLayer",
+        "RenderingRule"
+    ],
+    "snippets": [
+        "RasterRenderingRule.cpp",
+        "RasterRenderingRule.h",
+        "RasterRenderingRule.qml"
+    ],
+    "title": "Raster rendering rule"
+}

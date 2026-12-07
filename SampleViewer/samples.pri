@@ -82,15 +82,11 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/CustomDataSource.h" \
     "$$SAMPLEPATHCPP/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddKmlLayer/AddKmlLayer.h" \
-    "$$SAMPLEPATHCPP/Layers/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.h" \
     "$$SAMPLEPATHCPP/Layers/ApplyMosaicRuleToRasters/ApplyMosaicRuleToRasters.h" \
-    "$$SAMPLEPATHCPP/Layers/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.h" \
     "$$SAMPLEPATHCPP/Layers/ArcGISMapImageLayerUrl/ArcGISMapImageLayerUrl.h" \
     "$$SAMPLEPATHCPP/Layers/ArcGISTiledLayerUrl/ArcGISTiledLayerUrl.h" \
-    "$$SAMPLEPATHCPP/Layers/BlendRasterLayer/BlendRasterLayer.h" \
     "$$SAMPLEPATHCPP/Layers/BrowseOGCAPIFeatureService/BrowseOGCAPIFeatureService.h" \
     "$$SAMPLEPATHCPP/Layers/BrowseWfsLayers/BrowseWfsLayers.h" \
-    "$$SAMPLEPATHCPP/Layers/ChangeSublayerRenderer/ChangeSublayerRenderer.h" \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.h" \
     "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.h" \
@@ -105,25 +101,15 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerFromPortal/FeatureCollectionLayerFromPortal.h" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerQuery/FeatureCollectionLayerQuery.h" \
-    "$$SAMPLEPATHCPP/Layers/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.h" \
-    "$$SAMPLEPATHCPP/Layers/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.h" \
     "$$SAMPLEPATHCPP/Layers/FilterBuildingSceneLayer/FilterBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/GroupLayers/GroupLayers.h" \
-    "$$SAMPLEPATHCPP/Layers/Hillshade_Renderer/Hillshade_Renderer.h" \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.h" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.h" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.h" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.h" \
-    "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.h" \
-    "$$SAMPLEPATHCPP/Layers/RasterColormapRenderer/RasterColormapRenderer.h" \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionService/RasterFunctionService.h" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.h" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerGeoPackage/RasterLayerGeoPackage.h" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerService/RasterLayerService.h"\
-    "$$SAMPLEPATHCPP/Layers/RasterRenderingRule/RasterRenderingRule.h" \
-    "$$SAMPLEPATHCPP/Layers/RasterRgbRenderer/RasterRgbRenderer.h" \
-    "$$SAMPLEPATHCPP/Layers/RasterStretchRenderer/RasterStretchRenderer.h" \
-    "$$SAMPLEPATHCPP/Layers/StyleWmsLayer/StyleWmsLayer.h" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.h" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.h" \
@@ -238,20 +224,33 @@ HEADERS += \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.h" \
+    "$$SAMPLEPATHCPP/Visualization/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.h" \
+    "$$SAMPLEPATHCPP/Visualization/BlendRasterLayer/BlendRasterLayer.h" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.h" \
+    "$$SAMPLEPATHCPP/Visualization/ChangeSublayerRenderer/ChangeSublayerRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.h" \
     "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.h" \
     "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.h" \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.h" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.h" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.h" \
     "$$SAMPLEPATHCPP/Visualization/GeodesicOperations/GeodesicOperations.h" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.h" \
     "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.h" \
+    "$$SAMPLEPATHCPP/Visualization/Hillshade_Renderer/Hillshade_Renderer.h" \
     "$$SAMPLEPATHCPP/Visualization/IdentifyGraphics/IdentifyGraphics.h" \
     "$$SAMPLEPATHCPP/Visualization/Picture_Marker_Symbol/Picture_Marker_Symbol.h" \
+    "$$SAMPLEPATHCPP/Visualization/PlayAKmlTour/PlayAKmlTour.h" \
+    "$$SAMPLEPATHCPP/Visualization/RasterColormapRenderer/RasterColormapRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionService/RasterFunctionService.h" \
+    "$$SAMPLEPATHCPP/Visualization/RasterRenderingRule/RasterRenderingRule.h" \
+    "$$SAMPLEPATHCPP/Visualization/RasterRgbRenderer/RasterRgbRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/RasterStretchRenderer/RasterStretchRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.h" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/SymbolImageProvider.h" \
     "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.h" \
@@ -259,6 +258,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.h" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.h" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/StyleWmsLayer/StyleWmsLayer.h" \
     "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.h" \
     "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.h"
 
@@ -327,15 +327,11 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/CustomDataSource.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddKmlLayer/AddKmlLayer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.cpp" \
     "$$SAMPLEPATHCPP/Layers/ApplyMosaicRuleToRasters/ApplyMosaicRuleToRasters.cpp" \
-    "$$SAMPLEPATHCPP/Layers/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.cpp" \
     "$$SAMPLEPATHCPP/Layers/ArcGISMapImageLayerUrl/ArcGISMapImageLayerUrl.cpp" \
     "$$SAMPLEPATHCPP/Layers/ArcGISTiledLayerUrl/ArcGISTiledLayerUrl.cpp" \
-    "$$SAMPLEPATHCPP/Layers/BlendRasterLayer/BlendRasterLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/BrowseOGCAPIFeatureService/BrowseOGCAPIFeatureService.cpp" \
     "$$SAMPLEPATHCPP/Layers/BrowseWfsLayers/BrowseWfsLayers.cpp" \
-    "$$SAMPLEPATHCPP/Layers/ChangeSublayerRenderer/ChangeSublayerRenderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.cpp" \
     "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.cpp" \
@@ -350,25 +346,15 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerFromPortal/FeatureCollectionLayerFromPortal.cpp" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerQuery/FeatureCollectionLayerQuery.cpp" \
-    "$$SAMPLEPATHCPP/Layers/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.cpp" \
-    "$$SAMPLEPATHCPP/Layers/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.cpp" \
     "$$SAMPLEPATHCPP/Layers/FilterBuildingSceneLayer/FilterBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/GroupLayers/GroupLayers.cpp" \
-    "$$SAMPLEPATHCPP/Layers/Hillshade_Renderer/Hillshade_Renderer.cpp" \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.cpp" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.cpp" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.cpp" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.cpp" \
-    "$$SAMPLEPATHCPP/Layers/RasterColormapRenderer/RasterColormapRenderer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionService/RasterFunctionService.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerGeoPackage/RasterLayerGeoPackage.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerService/RasterLayerService.cpp" \
-    "$$SAMPLEPATHCPP/Layers/RasterRenderingRule/RasterRenderingRule.cpp" \
-    "$$SAMPLEPATHCPP/Layers/RasterRgbRenderer/RasterRgbRenderer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/RasterStretchRenderer/RasterStretchRenderer.cpp" \
-    "$$SAMPLEPATHCPP/Layers/StyleWmsLayer/StyleWmsLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.cpp" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.cpp" \
@@ -483,20 +469,33 @@ SOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/BlendRasterLayer/BlendRasterLayer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ChangeSublayerRenderer/ChangeSublayerRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.cpp" \
     "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.cpp" \
     "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.cpp" \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GeodesicOperations/GeodesicOperations.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.cpp" \
     "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/Hillshade_Renderer/Hillshade_Renderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/IdentifyGraphics/IdentifyGraphics.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Picture_Marker_Symbol/Picture_Marker_Symbol.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/PlayAKmlTour/PlayAKmlTour.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/RasterColormapRenderer/RasterColormapRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionService/RasterFunctionService.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/RasterRenderingRule/RasterRenderingRule.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/RasterRgbRenderer/RasterRgbRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/RasterStretchRenderer/RasterStretchRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/SymbolImageProvider.cpp" \
     "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.cpp" \
@@ -504,6 +503,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/StyleWmsLayer/StyleWmsLayer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.cpp"
 
@@ -568,15 +568,11 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddKmlLayer/AddKmlLayer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.qrc" \
     "$$SAMPLEPATHCPP/Layers/ApplyMosaicRuleToRasters/ApplyMosaicRuleToRasters.qrc" \
-    "$$SAMPLEPATHCPP/Layers/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.qrc" \
     "$$SAMPLEPATHCPP/Layers/ArcGISMapImageLayerUrl/ArcGISMapImageLayerUrl.qrc" \
     "$$SAMPLEPATHCPP/Layers/ArcGISTiledLayerUrl/ArcGISTiledLayerUrl.qrc" \
-    "$$SAMPLEPATHCPP/Layers/BlendRasterLayer/BlendRasterLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/BrowseOGCAPIFeatureService/BrowseOGCAPIFeatureService.qrc" \
     "$$SAMPLEPATHCPP/Layers/BrowseWfsLayers/BrowseWfsLayers.qrc" \
-    "$$SAMPLEPATHCPP/Layers/ChangeSublayerRenderer/ChangeSublayerRenderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ChangeSublayerVisibility/ChangeSublayerVisibility.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureElectronicNavigationalCharts/ConfigureElectronicNavigationalCharts.qrc" \
     "$$SAMPLEPATHCPP/Layers/ControlAnnotationSublayerVisibility/ControlAnnotationSublayerVisibility.qrc" \
@@ -591,25 +587,15 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerFromPortal/FeatureCollectionLayerFromPortal.qrc" \
     "$$SAMPLEPATHCPP/Layers/FeatureCollectionLayerQuery/FeatureCollectionLayerQuery.qrc" \
-    "$$SAMPLEPATHCPP/Layers/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.qrc" \
-    "$$SAMPLEPATHCPP/Layers/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.qrc" \
     "$$SAMPLEPATHCPP/Layers/FilterBuildingSceneLayer/FilterBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/GroupLayers/GroupLayers.qrc" \
-    "$$SAMPLEPATHCPP/Layers/Hillshade_Renderer/Hillshade_Renderer.qrc" \
     "$$SAMPLEPATHCPP/Layers/IdentifyKmlFeatures/IdentifyKmlFeatures.qrc" \
     "$$SAMPLEPATHCPP/Layers/IdentifyRasterCell/IdentifyRasterCell.qrc" \
     "$$SAMPLEPATHCPP/Layers/LoadWfsXmlQuery/LoadWfsXmlQuery.qrc" \
     "$$SAMPLEPATHCPP/Layers/OSM_Layer/OSM_Layer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/PlayAKmlTour/PlayAKmlTour.qrc" \
-    "$$SAMPLEPATHCPP/Layers/RasterColormapRenderer/RasterColormapRenderer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionService/RasterFunctionService.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerGeoPackage/RasterLayerGeoPackage.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerService/RasterLayerService.qrc" \
-    "$$SAMPLEPATHCPP/Layers/RasterRenderingRule/RasterRenderingRule.qrc" \
-    "$$SAMPLEPATHCPP/Layers/RasterRgbRenderer/RasterRgbRenderer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/RasterStretchRenderer/RasterStretchRenderer.qrc" \
-    "$$SAMPLEPATHCPP/Layers/StyleWmsLayer/StyleWmsLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.qrc" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.qrc" \
@@ -715,26 +701,40 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/TraceUtilityNetwork/TraceUtilityNetwork.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/BlendRasterLayer/BlendRasterLayer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ChangeSublayerRenderer/ChangeSublayerRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ControlTimeExtentTimeSlider/ControlTimeExtentTimeSlider.qrc" \
     "$$SAMPLEPATHCPP/Visualization/CreateSymbolStylesFromWebStyles/CreateSymbolStylesFromWebStyles.qrc" \
     "$$SAMPLEPATHCPP/Visualization/CustomDictionaryStyle/CustomDictionaryStyle.qrc" \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GeodesicOperations/GeodesicOperations.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer/GODictionaryRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GODictionaryRenderer_3D/GODictionaryRenderer_3D.qrc" \
     "$$SAMPLEPATHCPP/Visualization/GOSymbols/GOSymbols.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/Hillshade_Renderer/Hillshade_Renderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/IdentifyGraphics/IdentifyGraphics.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Picture_Marker_Symbol/Picture_Marker_Symbol.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/PlayAKmlTour/PlayAKmlTour.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/RasterColormapRenderer/RasterColormapRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionService/RasterFunctionService.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/RasterRenderingRule/RasterRenderingRule.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/RasterRgbRenderer/RasterRgbRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/RasterStretchRenderer/RasterStretchRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.qrc" \
     "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/StyleWmsLayer/StyleWmsLayer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.qrc"
 
@@ -802,14 +802,14 @@ win32|android|ios {
   DEFINES += SHOW_RASTER_FUNCTION_SAMPLE
 
   INCLUDEPATH += \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionFile"
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionFile"
 
   HEADERS += \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionFile/RasterFunctionFile.h"
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionFile/RasterFunctionFile.h"
 
   SOURCES += \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionFile/RasterFunctionFile.cpp"
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionFile/RasterFunctionFile.cpp"
 
   RESOURCES += \
-    "$$SAMPLEPATHCPP/Layers/RasterFunctionFile/RasterFunctionFile.qrc"
+    "$$SAMPLEPATHCPP/Visualization/RasterFunctionFile/RasterFunctionFile.qrc"
 }
