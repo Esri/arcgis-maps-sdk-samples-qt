@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Geometry/ConvexHull">
+    <qresource prefix="/Samples/Analysis/ConvexHull">
         <file alias="sample.json">README.metadata.json</file>
         <file>ConvexHull.qml</file>
         <file>ConvexHull.h</file>

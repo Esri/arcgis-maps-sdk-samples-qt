@@ -1,4 +1,4 @@
-// [WriteFile Name=ConvexHull, Category=Geometry]
+// [WriteFile Name=ConvexHull, Category=Analysis]
 // [Legal]
 // Copyright 2020 Esri.
 //

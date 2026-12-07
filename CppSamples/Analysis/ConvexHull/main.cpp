@@ -1,4 +1,4 @@
-// [WriteFile Name=ConvexHull, Category=Geometry]
+// [WriteFile Name=ConvexHull, Category=Analysis]
 // [Legal]
 // Copyright 2020 Esri.
 //
@@ -74,7 +74,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Geometry/ConvexHull/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Analysis/ConvexHull/main.qml"));
 
   return app.exec();
 }
