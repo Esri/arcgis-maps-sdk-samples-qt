@@ -47,6 +47,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.h" \
@@ -62,7 +63,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
-    "$$SAMPLEPATHCPP/Geometry/CreateAndEditGeometries/CreateAndEditGeometries.h" \
     "$$SAMPLEPATHCPP/Geometry/CreateGeometries/CreateGeometries.h" \
     "$$SAMPLEPATHCPP/Geometry/CutGeometry/CutGeometry.h" \
     "$$SAMPLEPATHCPP/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.h" \
@@ -292,6 +292,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.cpp" \
@@ -307,7 +308,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
-    "$$SAMPLEPATHCPP/Geometry/CreateAndEditGeometries/CreateAndEditGeometries.cpp" \
     "$$SAMPLEPATHCPP/Geometry/CreateGeometries/CreateGeometries.cpp" \
     "$$SAMPLEPATHCPP/Geometry/CutGeometry/CutGeometry.cpp" \
     "$$SAMPLEPATHCPP/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.cpp" \
@@ -536,6 +536,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateKmlMultiTrack/CreateKmlMultiTrack.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.qrc" \
@@ -549,7 +550,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
-    "$$SAMPLEPATHCPP/Geometry/CreateAndEditGeometries/CreateAndEditGeometries.qrc" \
     "$$SAMPLEPATHCPP/Geometry/CreateGeometries/CreateGeometries.qrc" \
     "$$SAMPLEPATHCPP/Geometry/CutGeometry/CutGeometry.qrc" \
     "$$SAMPLEPATHCPP/Geometry/DensifyAndGeneralize/DensifyAndGeneralize.qrc" \

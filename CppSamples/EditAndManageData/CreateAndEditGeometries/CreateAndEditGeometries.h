@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateAndEditGeometries, Category=Geometry]
+// [WriteFile Name=CreateAndEditGeometries, Category=EditAndManageData]
 // [Legal]
 // Copyright 2023 Esri.
 //

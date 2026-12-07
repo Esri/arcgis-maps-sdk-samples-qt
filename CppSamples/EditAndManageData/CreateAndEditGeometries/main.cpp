@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateAndEditGeometries, Category=Geometry]
+// [WriteFile Name=CreateAndEditGeometries, Category=EditAndManageData]
 // [Legal]
 // Copyright 2023 Esri.
 //
@@ -75,7 +75,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Geometry/CreateAndEditGeometries/main.qml"));
+  engine.load(QUrl("qrc:/Samples/EditAndManageData/CreateAndEditGeometries/main.qml"));
 
   return app.exec();
 }
