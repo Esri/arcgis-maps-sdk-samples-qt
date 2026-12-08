@@ -1,4 +1,4 @@
-// [WriteFile Name=AddAPointSceneLayer, Category=Scenes]
+// [WriteFile Name=AddAPointSceneLayer, Category=Layers]
 // [Legal]
 // Copyright 2019 Esri.
 //

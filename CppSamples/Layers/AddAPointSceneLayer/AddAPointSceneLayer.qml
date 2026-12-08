@@ -1,6 +1,6 @@
-// [WriteFile Name=AddIntegratedMeshLayer, Category=Scenes]
+// [WriteFile Name=AddAPointSceneLayer, Category=Layers]
 // [Legal]
-// Copyright 2018 Esri.
+// Copyright 2019 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -31,19 +31,8 @@ Item {
     }
 
     // Declare the C++ instance which creates the scene etc. and supply the view
-    AddIntegratedMeshLayerSample {
+    AddAPointSceneLayerSample {
         id: model
         sceneView: view
     }
-
-    Dialog {
-        id: errorMessageDialog
-        anchors.centerIn: parent
-        visible: model.errorMessage !== ""
-        title: qsTr("Error:")
-        contentItem: Label {
-            text: model.errorMessage
-        }
-    }
 }
-

@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Scenes/AddAPointSceneLayer">
+    <qresource prefix="/Samples/Layers/AddAPointSceneLayer">
         <file alias="sample.json">README.metadata.json</file>
         <file>AddAPointSceneLayer.qml</file>
         <file>AddAPointSceneLayer.h</file>

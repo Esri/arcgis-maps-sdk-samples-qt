@@ -1,5 +1,5 @@
 // [Legal]
-// Copyright 2019 Esri.
+// Copyright 2015 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -14,15 +14,18 @@
 // [Legal]
 
 // sample headers
-#include "AddAPointSceneLayer.h"
+#include "DisplaySceneLayer.h"
 
 // ArcGIS Maps SDK headers
 #include "ArcGISRuntimeEnvironment.h"
 
 // Qt headers
+#include <QCommandLineParser>
 #include <QDir>
 #include <QGuiApplication>
-#include <QQmlApplicationEngine>
+#include <QQmlEngine>
+#include <QQuickView>
+#include <QSettings>
 #include <QSurfaceFormat>
 
 // Platform specific headers
@@ -44,7 +47,7 @@ int main(int argc, char* argv[])
 #endif
 
   QGuiApplication app(argc, argv);
-  app.setApplicationName(QString("AddAPointSceneLayer"));
+  app.setApplicationName(QString("DisplaySceneLayer"));
 
   // Use of ArcGIS location services, such as basemap styles, geocoding, and routing services,
   // requires an access token. For more information see
@@ -73,7 +76,14 @@ int main(int argc, char* argv[])
   }
 
   // Initialize the sample
-  AddAPointSceneLayer::init();
+  DisplaySceneLayer::init();
+
+  // Initialize application view
+  QQuickView view;
+  view.setResizeMode(QQuickView::SizeRootObjectToView);
+
+  // Add the import Path
+  view.engine()->addImportPath(QDir(QCoreApplication::applicationDirPath()).filePath("qml"));
 
   QString arcGISRuntimeImportPath = QUOTE(ARCGIS_RUNTIME_IMPORT_PATH);
 
@@ -84,15 +94,13 @@ int main(int argc, char* argv[])
   arcGISRuntimeImportPath = arcGISRuntimeImportPath.replace(replaceString, "linux", Qt::CaseSensitive);
 #endif
 
-  // Initialize application view
-  QQmlApplicationEngine engine;
-  // Add the import Path
-  engine.addImportPath(QDir(QCoreApplication::applicationDirPath()).filePath("qml"));
   // Add the Runtime and Extras path
-  engine.addImportPath(arcGISRuntimeImportPath);
+  view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Scenes/AddAPointSceneLayer/main.qml"));
+  view.setSource(QUrl("qrc:/Samples/Layers/DisplaySceneLayer/DisplaySceneLayer.qml"));
+
+  view.show();
 
   return app.exec();
 }

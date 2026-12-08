@@ -1,6 +1,6 @@
-// [WriteFile Name=AddAPointSceneLayer, Category=Scenes]
+// [WriteFile Name=AddIntegratedMeshLayer, Category=Layers]
 // [Legal]
-// Copyright 2019 Esri.
+// Copyright 2018 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -14,34 +14,38 @@
 // limitations under the License.
 // [Legal]
 
-#ifndef ADDAPOINTSCENELAYER_H
-#define ADDAPOINTSCENELAYER_H
+#ifndef ADDINTEGRATEDMESHLAYER_H
+#define ADDINTEGRATEDMESHLAYER_H
 
 // Qt headers
 #include <QObject>
 
 namespace Esri::ArcGISRuntime
 {
+  class Error;
+  class IntegratedMeshLayer;
   class Scene;
   class SceneQuickView;
 } // namespace Esri::ArcGISRuntime
 
 Q_MOC_INCLUDE("SceneQuickView.h")
 
-class AddAPointSceneLayer : public QObject
+class AddIntegratedMeshLayer : public QObject
 {
   Q_OBJECT
 
   Q_PROPERTY(Esri::ArcGISRuntime::SceneQuickView* sceneView READ sceneView WRITE setSceneView NOTIFY sceneViewChanged)
+  Q_PROPERTY(QString errorMessage MEMBER m_errorMessage NOTIFY errorMessageChanged)
 
 public:
-  explicit AddAPointSceneLayer(QObject* parent = nullptr);
-  ~AddAPointSceneLayer();
+  explicit AddIntegratedMeshLayer(QObject* parent = nullptr);
+  ~AddIntegratedMeshLayer() override;
 
   static void init();
 
 signals:
   void sceneViewChanged();
+  void errorMessageChanged();
 
 private:
   Esri::ArcGISRuntime::SceneQuickView* sceneView() const;
@@ -49,6 +53,11 @@ private:
 
   Esri::ArcGISRuntime::Scene* m_scene = nullptr;
   Esri::ArcGISRuntime::SceneQuickView* m_sceneView = nullptr;
+  Esri::ArcGISRuntime::IntegratedMeshLayer* m_integratedMeshLyr = nullptr;
+  QString m_errorMessage;
+
+  void handleError(const Esri::ArcGISRuntime::Error& error);
+  void setIntegratedMeshViewpoint();
 };
 
-#endif // ADDAPOINTSCENELAYER_H
+#endif // ADDINTEGRATEDMESHLAYER_H

@@ -1,5 +1,5 @@
 // [Legal]
-// Copyright 2018 Esri.
+// Copyright 2019 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -14,7 +14,7 @@
 // [Legal]
 
 // sample headers
-#include "AddIntegratedMeshLayer.h"
+#include "AddAPointSceneLayer.h"
 
 // ArcGIS Maps SDK headers
 #include "ArcGISRuntimeEnvironment.h"
@@ -44,7 +44,7 @@ int main(int argc, char* argv[])
 #endif
 
   QGuiApplication app(argc, argv);
-  app.setApplicationName(QString("AddIntegratedMeshLayer"));
+  app.setApplicationName(QString("AddAPointSceneLayer"));
 
   // Use of ArcGIS location services, such as basemap styles, geocoding, and routing services,
   // requires an access token. For more information see
@@ -73,7 +73,7 @@ int main(int argc, char* argv[])
   }
 
   // Initialize the sample
-  AddIntegratedMeshLayer::init();
+  AddAPointSceneLayer::init();
 
   QString arcGISRuntimeImportPath = QUOTE(ARCGIS_RUNTIME_IMPORT_PATH);
 
@@ -92,7 +92,7 @@ int main(int argc, char* argv[])
   engine.addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Scenes/AddIntegratedMeshLayer/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Layers/AddAPointSceneLayer/main.qml"));
 
   return app.exec();
 }

@@ -83,6 +83,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.h" \
+    "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.h" \
+    "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -103,6 +105,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/DisplayFeatureLayers/DisplayFeatureLayers.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayKmlNetworkLinks/DisplayKmlNetworkLinks.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayOgcApiFeatureCollection/DisplayOgcApiFeatureCollection.h" \
+    "$$SAMPLEPATHCPP/Layers/DisplaySceneLayer/DisplaySceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/DisplaySubtypeFeatureLayer/DisplaySubtypeFeatureLayer.h" \
     "$$SAMPLEPATHCPP/Layers/DisplayWfsLayer/DisplayWfsLayer.h" \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.h" \
@@ -163,8 +166,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/OfflineRouting/OfflineRouting.h" \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.h" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.h" \
-    "$$SAMPLEPATHCPP/Scenes/AddAPointSceneLayer/AddAPointSceneLayer.h" \
-    "$$SAMPLEPATHCPP/Scenes/AddIntegratedMeshLayer/AddIntegratedMeshLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.h" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/MissionData.h" \
     "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.h" \
@@ -177,7 +178,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.h" \
-    "$$SAMPLEPATHCPP/Scenes/DisplaySceneLayer/DisplaySceneLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.h" \
     "$$SAMPLEPATHCPP/Scenes/DistanceCompositeSymbol/DistanceCompositeSymbol.h" \
     "$$SAMPLEPATHCPP/Scenes/ExtrudeGraphics/ExtrudeGraphics.h" \
@@ -328,6 +328,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapSourceListModel.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.cpp" \
+    "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.cpp" \
+    "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -348,6 +350,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/DisplayFeatureLayers/DisplayFeatureLayers.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayKmlNetworkLinks/DisplayKmlNetworkLinks.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayOgcApiFeatureCollection/DisplayOgcApiFeatureCollection.cpp" \
+    "$$SAMPLEPATHCPP/Layers/DisplaySceneLayer/DisplaySceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplaySubtypeFeatureLayer/DisplaySubtypeFeatureLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/DisplayWfsLayer/DisplayWfsLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.cpp" \
@@ -408,8 +411,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/OfflineRouting/OfflineRouting.cpp" \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/AddAPointSceneLayer/AddAPointSceneLayer.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/AddIntegratedMeshLayer/AddIntegratedMeshLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/MissionData.cpp" \
     "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.cpp" \
@@ -422,7 +423,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/DisplaySceneLayer/DisplaySceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DistanceCompositeSymbol/DistanceCompositeSymbol.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ExtrudeGraphics/ExtrudeGraphics.cpp" \
@@ -570,7 +570,9 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SpatialOperations/SpatialOperations.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.qrc" \
+    "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
+    "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.qrc" \
@@ -589,6 +591,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/DisplayFeatureLayers/DisplayFeatureLayers.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayKmlNetworkLinks/DisplayKmlNetworkLinks.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayOgcApiFeatureCollection/DisplayOgcApiFeatureCollection.qrc" \
+    "$$SAMPLEPATHCPP/Layers/DisplaySceneLayer/DisplaySceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplaySubtypeFeatureLayer/DisplaySubtypeFeatureLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/DisplayWfsLayer/DisplayWfsLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/Feature_Collection_Layer/Feature_Collection_Layer.qrc" \
@@ -646,8 +649,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/OfflineRouting/OfflineRouting.qrc" \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.qrc" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/AddAPointSceneLayer/AddAPointSceneLayer.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/AddIntegratedMeshLayer/AddIntegratedMeshLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.qrc" \
     "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.qrc" \
@@ -659,7 +660,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/DisplaySceneLayer/DisplaySceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DistanceCompositeSymbol/DistanceCompositeSymbol.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ExtrudeGraphics/ExtrudeGraphics.qrc" \

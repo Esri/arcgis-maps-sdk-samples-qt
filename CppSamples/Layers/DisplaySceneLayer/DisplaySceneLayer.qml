@@ -1,6 +1,6 @@
-// [WriteFile Name=AddAPointSceneLayer, Category=Scenes]
+// [WriteFile Name=DisplaySceneLayer, Category=Layers]
 // [Legal]
-// Copyright 2019 Esri.
+// Copyright 2016 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -18,21 +18,18 @@ import QtQuick
 import QtQuick.Controls
 import Esri.Samples
 
-Item {
+DisplaySceneLayerSample {
+    width: 800
+    height: 600
 
+    // add a mapView component
     SceneView {
-        id: view
         anchors.fill: parent
+        objectName: "sceneView"
 
         Component.onCompleted: {
             // Set the focus on SceneView to initially enable keyboard navigation
             forceActiveFocus();
         }
-    }
-
-    // Declare the C++ instance which creates the scene etc. and supply the view
-    AddAPointSceneLayerSample {
-        id: model
-        sceneView: view
     }
 }

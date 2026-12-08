@@ -1,5 +1,5 @@
 // [Legal]
-// Copyright 2015 Esri.
+// Copyright 2018 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -14,18 +14,15 @@
 // [Legal]
 
 // sample headers
-#include "DisplaySceneLayer.h"
+#include "AddIntegratedMeshLayer.h"
 
 // ArcGIS Maps SDK headers
 #include "ArcGISRuntimeEnvironment.h"
 
 // Qt headers
-#include <QCommandLineParser>
 #include <QDir>
 #include <QGuiApplication>
-#include <QQmlEngine>
-#include <QQuickView>
-#include <QSettings>
+#include <QQmlApplicationEngine>
 #include <QSurfaceFormat>
 
 // Platform specific headers
@@ -47,7 +44,7 @@ int main(int argc, char* argv[])
 #endif
 
   QGuiApplication app(argc, argv);
-  app.setApplicationName(QString("DisplaySceneLayer"));
+  app.setApplicationName(QString("AddIntegratedMeshLayer"));
 
   // Use of ArcGIS location services, such as basemap styles, geocoding, and routing services,
   // requires an access token. For more information see
@@ -76,14 +73,7 @@ int main(int argc, char* argv[])
   }
 
   // Initialize the sample
-  DisplaySceneLayer::init();
-
-  // Initialize application view
-  QQuickView view;
-  view.setResizeMode(QQuickView::SizeRootObjectToView);
-
-  // Add the import Path
-  view.engine()->addImportPath(QDir(QCoreApplication::applicationDirPath()).filePath("qml"));
+  AddIntegratedMeshLayer::init();
 
   QString arcGISRuntimeImportPath = QUOTE(ARCGIS_RUNTIME_IMPORT_PATH);
 
@@ -94,13 +84,15 @@ int main(int argc, char* argv[])
   arcGISRuntimeImportPath = arcGISRuntimeImportPath.replace(replaceString, "linux", Qt::CaseSensitive);
 #endif
 
+  // Initialize application view
+  QQmlApplicationEngine engine;
+  // Add the import Path
+  engine.addImportPath(QDir(QCoreApplication::applicationDirPath()).filePath("qml"));
   // Add the Runtime and Extras path
-  view.engine()->addImportPath(arcGISRuntimeImportPath);
+  engine.addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Scenes/DisplaySceneLayer/DisplaySceneLayer.qml"));
-
-  view.show();
+  engine.load(QUrl("qrc:/Samples/Layers/AddIntegratedMeshLayer/main.qml"));
 
   return app.exec();
 }

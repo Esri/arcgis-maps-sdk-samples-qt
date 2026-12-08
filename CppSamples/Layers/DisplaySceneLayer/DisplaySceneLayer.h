@@ -1,4 +1,4 @@
-// [WriteFile Name=DisplaySceneLayer, Category=Scenes]
+// [WriteFile Name=DisplaySceneLayer, Category=Layers]
 // [Legal]
 // Copyright 2016 Esri.
 //

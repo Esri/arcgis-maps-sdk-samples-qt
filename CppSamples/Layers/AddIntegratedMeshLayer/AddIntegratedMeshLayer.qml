@@ -1,6 +1,6 @@
-// [WriteFile Name=DisplaySceneLayer, Category=Scenes]
+// [WriteFile Name=AddIntegratedMeshLayer, Category=Layers]
 // [Legal]
-// Copyright 2016 Esri.
+// Copyright 2018 Esri.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -18,18 +18,32 @@ import QtQuick
 import QtQuick.Controls
 import Esri.Samples
 
-DisplaySceneLayerSample {
-    width: 800
-    height: 600
+Item {
 
-    // add a mapView component
     SceneView {
+        id: view
         anchors.fill: parent
-        objectName: "sceneView"
 
         Component.onCompleted: {
             // Set the focus on SceneView to initially enable keyboard navigation
             forceActiveFocus();
         }
     }
+
+    // Declare the C++ instance which creates the scene etc. and supply the view
+    AddIntegratedMeshLayerSample {
+        id: model
+        sceneView: view
+    }
+
+    Dialog {
+        id: errorMessageDialog
+        anchors.centerIn: parent
+        visible: model.errorMessage !== ""
+        title: qsTr("Error:")
+        contentItem: Label {
+            text: model.errorMessage
+        }
+    }
 }
+

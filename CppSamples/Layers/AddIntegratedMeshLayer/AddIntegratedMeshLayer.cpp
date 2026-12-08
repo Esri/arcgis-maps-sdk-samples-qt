@@ -1,4 +1,4 @@
-// [WriteFile Name=AddIntegratedMeshLayer, Category=Scenes]
+// [WriteFile Name=AddIntegratedMeshLayer, Category=Layers]
 // [Legal]
 // Copyright 2018 Esri.
 //
