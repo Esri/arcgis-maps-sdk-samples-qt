@@ -776,25 +776,25 @@ win32|android|ios {
     "$$SAMPLEPATHCPP/CloudAndPortal/AddItemsToPortal" \
     "$$SAMPLEPATHCPP/CloudAndPortal/PortalUserInfo" \
     "$$SAMPLEPATHCPP/CloudAndPortal/SearchForWebmap" \
-    "$$SAMPLEPATHCPP/CloudAndPortal/ShowOrgBasemaps"
+    "$$SAMPLEPATHCPP/Maps/ShowOrgBasemaps"
 
   HEADERS += \
     "$$SAMPLEPATHCPP/CloudAndPortal/AddItemsToPortal/AddItemsToPortal.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/PortalUserInfo/PortalUserInfo.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/SearchForWebmap/SearchForWebmap.h" \
-    "$$SAMPLEPATHCPP/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.h"
+    "$$SAMPLEPATHCPP/Maps/ShowOrgBasemaps/ShowOrgBasemaps.h"
 
   SOURCES += \
     "$$SAMPLEPATHCPP/CloudAndPortal/AddItemsToPortal/AddItemsToPortal.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/PortalUserInfo/PortalUserInfo.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/SearchForWebmap/SearchForWebmap.cpp" \
-    "$$SAMPLEPATHCPP/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.cpp"
+    "$$SAMPLEPATHCPP/Maps/ShowOrgBasemaps/ShowOrgBasemaps.cpp"
 
   RESOURCES += \
     "$$SAMPLEPATHCPP/CloudAndPortal/AddItemsToPortal/AddItemsToPortal.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/PortalUserInfo/PortalUserInfo.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/SearchForWebmap/SearchForWebmap.qrc" \
-    "$$SAMPLEPATHCPP/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.qrc"
+    "$$SAMPLEPATHCPP/Maps/ShowOrgBasemaps/ShowOrgBasemaps.qrc"
 }
 
 # Exclude Raster Function File from macOS

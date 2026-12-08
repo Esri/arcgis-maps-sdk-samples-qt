@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowOrgBasemaps, Category=CloudAndPortal]
+// [WriteFile Name=ShowOrgBasemaps, Category=Maps]
 // [Legal]
 // Copyright 2016 Esri.
 //

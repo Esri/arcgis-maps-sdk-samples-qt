@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowOrgBasemaps, Category=CloudAndPortal]
+// [WriteFile Name=ShowOrgBasemaps, Category=Maps]
 // [Legal]
 // Copyright 2016 Esri.
 //
@@ -179,7 +179,7 @@ ShowOrgBasemapsSample {
         }
         visible: mapView.visible
         text: qsTr("Back")
-        icon.source: "qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/chevron-left-24.svg"
+        icon.source: "qrc:/Samples/Maps/ShowOrgBasemaps/chevron-left-24.svg"
         icon.color: palette.buttonText
 
         opacity: 1
@@ -200,7 +200,7 @@ ShowOrgBasemapsSample {
             top: titleLabel.bottom
         }
         text: qsTr("Anonymous")
-        icon.source: "qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/question-24.svg"
+        icon.source: "qrc:/Samples/Maps/ShowOrgBasemaps/question-24.svg"
         icon.color: palette.buttonText
         visible: !portalLoaded
 
@@ -218,7 +218,7 @@ ShowOrgBasemapsSample {
         }
         width: anonymousLogIn.width
         text: qsTr("Sign-in")
-        icon.source: "qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/user-24.svg"
+        icon.source: "qrc:/Samples/Maps/ShowOrgBasemaps/user-24.svg"
         icon.color: palette.buttonText
         visible: !portalLoaded
 

@@ -1,4 +1,4 @@
-// [WriteFile Name=ShowOrgBasemaps, Category=CloudAndPortal]
+// [WriteFile Name=ShowOrgBasemaps, Category=Maps]
 // [Legal]
 // Copyright 2015 Esri.
 //
@@ -94,7 +94,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(*(view.engine()));
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.qml"));
+  view.setSource(QUrl("qrc:/Samples/Maps/ShowOrgBasemaps/ShowOrgBasemaps.qml"));
 
   view.show();
 

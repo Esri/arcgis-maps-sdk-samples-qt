@@ -304,7 +304,7 @@
 #include "../CppSamples/CloudAndPortal/SearchForWebmap/SearchForWebmap.h"
 #include "../CppSamples/CloudAndPortal/AddItemsToPortal/AddItemsToPortal.h"
 #include "../CppSamples/CloudAndPortal/PortalUserInfo/PortalUserInfo.h"
-#include "../CppSamples/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.h"
+#include "../CppSamples/Maps/ShowOrgBasemaps/ShowOrgBasemaps.h"
 #endif // HIDE_PORTAL_SAMPLES
 
 #ifdef SHOW_RASTER_FUNCTION_SAMPLE
