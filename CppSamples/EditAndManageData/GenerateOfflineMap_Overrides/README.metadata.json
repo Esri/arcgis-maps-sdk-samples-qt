@@ -1,0 +1,53 @@
+{
+    "category": "Edit and Manage Data",
+    "description": "Take a web map offline with additional options for each layer.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "LOD",
+        "adjust",
+        "download",
+        "extent",
+        "filter",
+        "offline",
+        "override",
+        "parameters",
+        "reduce",
+        "scale range",
+        "setting",
+        "ExportTileCacheParameters",
+        "GenerateGeodatabaseParameters",
+        "GenerateLayerOption",
+        "GenerateOfflineMapJob",
+        "GenerateOfflineMapParameterOverrides",
+        "GenerateOfflineMapParameters",
+        "GenerateOfflineMapResult",
+        "OfflineMapParametersKey",
+        "OfflineMapTask"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-generateofflinemapoverrides.htm"
+    ],
+    "relevant_apis": [
+        "ExportTileCacheParameters",
+        "GenerateGeodatabaseParameters",
+        "GenerateLayerOption",
+        "GenerateOfflineMapJob",
+        "GenerateOfflineMapParameterOverrides",
+        "GenerateOfflineMapParameters",
+        "GenerateOfflineMapResult",
+        "OfflineMapParametersKey",
+        "OfflineMapTask"
+    ],
+    "snippets": [
+        "GenerateOfflineMap_Overrides.cpp",
+        "GenerateOfflineMap_Overrides.h",
+        "GenerateWindow.qml",
+        "OverridesWindow.qml",
+        "GenerateOfflineMap_Overrides.qml"
+    ],
+    "title": "Generate offline map (overrides)"
+}

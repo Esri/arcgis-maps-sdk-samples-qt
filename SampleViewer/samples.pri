@@ -47,6 +47,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ApplyScheduledMapUpdates/ApplyScheduledMapUpdates.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.h" \
@@ -57,6 +58,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadPreplannedMap/DownloadPreplannedMap.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.h" \
@@ -68,9 +70,13 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/FormatCoordinates/FormatCoordinates.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMap/GenerateOfflineMap.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMap_Overrides/GenerateOfflineMap_Overrides.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMapLocalBasemap/GenerateOfflineMapLocalBasemap.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListKmlContents/ListKmlContents.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListTransformations/ListTransformations.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.h" \
+    "$$SAMPLEPATHCPP/EditAndManageData/OpenMobileMap_MapPackage/OpenMobileMap_MapPackage.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.h" \
@@ -114,7 +120,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.h" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.h" \
-    "$$SAMPLEPATHCPP/Maps/ApplyScheduledMapUpdates/ApplyScheduledMapUpdates.h" \
     "$$SAMPLEPATHCPP/Maps/BrowseBuildingFloors/BrowseBuildingFloors.h" \
     "$$SAMPLEPATHCPP/Maps/ChangeBasemap/ChangeBasemap.h" \
     "$$SAMPLEPATHCPP/Maps/ChangeViewpoint/ChangeViewpoint.h" \
@@ -127,10 +132,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/DisplayLayerViewDrawState/DisplayLayerViewDrawState.h" \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.h" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.h" \
-    "$$SAMPLEPATHCPP/Maps/DownloadPreplannedMap/DownloadPreplannedMap.h" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMap_Overrides/GenerateOfflineMap_Overrides.h" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMap/GenerateOfflineMap.h" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMapLocalBasemap/GenerateOfflineMapLocalBasemap.h" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.h" \
     "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.h" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.h" \
@@ -142,7 +143,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/MinMaxScale/MinMaxScale.h" \
     "$$SAMPLEPATHCPP/Maps/MobileMap_SearchAndRoute/MobileMap_SearchAndRoute.h" \
     "$$SAMPLEPATHCPP/Maps/OpenMapUrl/OpenMapUrl.h" \
-    "$$SAMPLEPATHCPP/Maps/OpenMobileMap_MapPackage/OpenMobileMap_MapPackage.h" \
     "$$SAMPLEPATHCPP/Maps/ReadGeoPackage/ReadGeoPackage.h" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapArea/SetInitialMapArea.h" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapLocation/SetInitialMapLocation.h" \
@@ -292,6 +292,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ApplyScheduledMapUpdates/ApplyScheduledMapUpdates.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.cpp" \
@@ -302,6 +303,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/FeatureListModel.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadPreplannedMap/DownloadPreplannedMap.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.cpp" \
@@ -313,9 +315,13 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/FormatCoordinates/FormatCoordinates.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMap/GenerateOfflineMap.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMap_Overrides/GenerateOfflineMap_Overrides.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMapLocalBasemap/GenerateOfflineMapLocalBasemap.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListKmlContents/ListKmlContents.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListTransformations/ListTransformations.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.cpp" \
+    "$$SAMPLEPATHCPP/EditAndManageData/OpenMobileMap_MapPackage/OpenMobileMap_MapPackage.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.cpp" \
@@ -359,7 +365,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.cpp" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.cpp" \
-    "$$SAMPLEPATHCPP/Maps/ApplyScheduledMapUpdates/ApplyScheduledMapUpdates.cpp" \
     "$$SAMPLEPATHCPP/Maps/BrowseBuildingFloors/BrowseBuildingFloors.cpp" \
     "$$SAMPLEPATHCPP/Maps/ChangeBasemap/ChangeBasemap.cpp" \
     "$$SAMPLEPATHCPP/Maps/ChangeViewpoint/ChangeViewpoint.cpp" \
@@ -372,10 +377,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/DisplayLayerViewDrawState/DisplayLayerViewDrawState.cpp" \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.cpp" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.cpp" \
-    "$$SAMPLEPATHCPP/Maps/DownloadPreplannedMap/DownloadPreplannedMap.cpp" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMap_Overrides/GenerateOfflineMap_Overrides.cpp" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMap/GenerateOfflineMap.cpp" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMapLocalBasemap/GenerateOfflineMapLocalBasemap.cpp" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.cpp" \
     "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.cpp" \
@@ -387,7 +388,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/MinMaxScale/MinMaxScale.cpp" \
     "$$SAMPLEPATHCPP/Maps/MobileMap_SearchAndRoute/MobileMap_SearchAndRoute.cpp" \
     "$$SAMPLEPATHCPP/Maps/OpenMapUrl/OpenMapUrl.cpp" \
-    "$$SAMPLEPATHCPP/Maps/OpenMobileMap_MapPackage/OpenMobileMap_MapPackage.cpp" \
     "$$SAMPLEPATHCPP/Maps/ReadGeoPackage/ReadGeoPackage.cpp" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapArea/SetInitialMapArea.cpp" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapLocation/SetInitialMapLocation.cpp" \
@@ -536,6 +536,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/ApplyScheduledMapUpdates/ApplyScheduledMapUpdates.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ClipGeometry/ClipGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ContingentValues/ContingentValues.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateAndEditGeometries/CreateAndEditGeometries.qrc" \
@@ -545,6 +546,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/CreateMobileGeodatabase/CreateMobileGeodatabase.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/CutGeometry/CutGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/DensifyAndGeneralize/DensifyAndGeneralize.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/DownloadPreplannedMap/DownloadPreplannedMap.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/DownloadRasterTilesToLocalCache/DownloadRasterTilesToLocalCache.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/DownloadVectorTilesToLocalCache/DownloadVectorTilesToLocalCache.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/EditAndSyncFeatures/EditAndSyncFeatures.qrc" \
@@ -556,9 +558,13 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/FormatCoordinates/FormatCoordinates.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/GenerateGeodatabaseReplicaFromFeatureService/GenerateGeodatabaseReplicaFromFeatureService.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMap/GenerateOfflineMap.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMap_Overrides/GenerateOfflineMap_Overrides.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/GenerateOfflineMapLocalBasemap/GenerateOfflineMapLocalBasemap.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListKmlContents/ListKmlContents.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ListTransformations/ListTransformations.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ManageFeaturesFeatureService/ManageFeaturesFeatureService.qrc" \
+    "$$SAMPLEPATHCPP/EditAndManageData/OpenMobileMap_MapPackage/OpenMobileMap_MapPackage.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ProjectGeometry/ProjectGeometry.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/ShowPopup/ShowPopup.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/SnapGeometryEdits/SnapGeometryEdits.qrc" \
@@ -600,7 +606,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.qrc" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.qrc" \
-    "$$SAMPLEPATHCPP/Maps/ApplyScheduledMapUpdates/ApplyScheduledMapUpdates.qrc" \
     "$$SAMPLEPATHCPP/Maps/BrowseBuildingFloors/BrowseBuildingFloors.qrc" \
     "$$SAMPLEPATHCPP/Maps/ChangeBasemap/ChangeBasemap.qrc" \
     "$$SAMPLEPATHCPP/Maps/ChangeViewpoint/ChangeViewpoint.qrc" \
@@ -612,10 +617,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/DisplayLayerViewDrawState/DisplayLayerViewDrawState.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.qrc" \
-    "$$SAMPLEPATHCPP/Maps/DownloadPreplannedMap/DownloadPreplannedMap.qrc" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMap_Overrides/GenerateOfflineMap_Overrides.qrc" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMap/GenerateOfflineMap.qrc" \
-    "$$SAMPLEPATHCPP/Maps/GenerateOfflineMapLocalBasemap/GenerateOfflineMapLocalBasemap.qrc" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.qrc" \
     "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.qrc" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.qrc" \
@@ -626,7 +627,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/MinMaxScale/MinMaxScale.qrc" \
     "$$SAMPLEPATHCPP/Maps/MobileMap_SearchAndRoute/MobileMap_SearchAndRoute.qrc" \
     "$$SAMPLEPATHCPP/Maps/OpenMapUrl/OpenMapUrl.qrc" \
-    "$$SAMPLEPATHCPP/Maps/OpenMobileMap_MapPackage/OpenMobileMap_MapPackage.qrc" \
     "$$SAMPLEPATHCPP/Maps/ReadGeoPackage/ReadGeoPackage.qrc" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapArea/SetInitialMapArea.qrc" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapLocation/SetInitialMapLocation.qrc" \
