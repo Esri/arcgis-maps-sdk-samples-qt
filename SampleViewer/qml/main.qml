@@ -483,7 +483,7 @@ ApplicationWindow {
                                         "qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.qml",
                                         "qrc:/Samples/CloudAndPortal/TokenAuthentication/TokenAuthentication.qml",
                                         "qrc:/Samples/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qml",
-                                        "qrc:/Samples/Maps/CreateAndSaveMap/CreateAndSaveMap.qml",
+                                        "qrc:/Samples/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.qml",
                                         "qrc:/Samples/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qml"
                                     ];
 

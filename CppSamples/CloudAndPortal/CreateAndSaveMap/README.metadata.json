@@ -1,5 +1,5 @@
 {
-    "category": "Maps",
+    "category": "Cloud and Portal",
     "description": "Create and save a map as an ArcGIS `PortalItem` (i.e. web map).",
     "featured": false,
     "ignore": false,

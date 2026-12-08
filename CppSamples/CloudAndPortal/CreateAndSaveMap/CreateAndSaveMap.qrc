@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Maps/CreateAndSaveMap">
+    <qresource prefix="/Samples/CloudAndPortal/CreateAndSaveMap">
         <file alias="sample.json">README.metadata.json</file>
         <file>CreateAndSaveMap.qml</file>
         <file>CreateAndSaveMap.h</file>

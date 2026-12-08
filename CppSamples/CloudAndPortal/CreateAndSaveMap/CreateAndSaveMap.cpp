@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateAndSaveMap, Category=Maps]
+// [WriteFile Name=CreateAndSaveMap, Category=CloudAndPortal]
 // [Legal]
 // Copyright 2018 Esri.
 //

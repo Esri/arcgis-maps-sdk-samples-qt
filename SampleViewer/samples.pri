@@ -43,6 +43,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.h" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.h" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.h" \
+    "$$SAMPLEPATHCPP/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.h" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.h" \
@@ -118,7 +119,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/ChangeBasemap/ChangeBasemap.h" \
     "$$SAMPLEPATHCPP/Maps/ChangeViewpoint/ChangeViewpoint.h" \
     "$$SAMPLEPATHCPP/Maps/ConfigureBasemapStyleLanguage/ConfigureBasemapStyleLanguage.h" \
-    "$$SAMPLEPATHCPP/Maps/CreateAndSaveMap/CreateAndSaveMap.h" \
     "$$SAMPLEPATHCPP/Maps/CreateDynamicBasemapGallery/CreateDynamicBasemapGallery.h" \
     "$$SAMPLEPATHCPP/Maps/CreateDynamicBasemapGallery/BasemapStyleListModel.h" \
     "$$SAMPLEPATHCPP/Maps/DisplayDeviceLocation/DisplayDeviceLocation.h" \
@@ -288,6 +288,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.cpp" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.cpp" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.cpp" \
+    "$$SAMPLEPATHCPP/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.cpp" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.cpp" \
@@ -363,7 +364,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/ChangeBasemap/ChangeBasemap.cpp" \
     "$$SAMPLEPATHCPP/Maps/ChangeViewpoint/ChangeViewpoint.cpp" \
     "$$SAMPLEPATHCPP/Maps/ConfigureBasemapStyleLanguage/ConfigureBasemapStyleLanguage.cpp" \
-    "$$SAMPLEPATHCPP/Maps/CreateAndSaveMap/CreateAndSaveMap.cpp" \
     "$$SAMPLEPATHCPP/Maps/CreateDynamicBasemapGallery/CreateDynamicBasemapGallery.cpp" \
     "$$SAMPLEPATHCPP/Maps/CreateDynamicBasemapGallery/BasemapStyleListModel.cpp" \
     "$$SAMPLEPATHCPP/Maps/DisplayDeviceLocation/DisplayDeviceLocation.cpp" \
@@ -532,6 +532,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.qrc" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.qrc" \
     "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qrc" \
+    "$$SAMPLEPATHCPP/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.qrc" \
     "$$SAMPLEPATHCPP/EditAndManageData/AddFeaturesWithSharedTemplates/AddFeaturesWithSharedTemplates.qrc" \
@@ -604,7 +605,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/ChangeBasemap/ChangeBasemap.qrc" \
     "$$SAMPLEPATHCPP/Maps/ChangeViewpoint/ChangeViewpoint.qrc" \
     "$$SAMPLEPATHCPP/Maps/ConfigureBasemapStyleLanguage/ConfigureBasemapStyleLanguage.qrc" \
-    "$$SAMPLEPATHCPP/Maps/CreateAndSaveMap/CreateAndSaveMap.qrc" \
     "$$SAMPLEPATHCPP/Maps/CreateDynamicBasemapGallery/CreateDynamicBasemapGallery.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayDeviceLocation/DisplayDeviceLocation.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayDeviceLocationWithNmeaDataSources/DisplayDeviceLocationWithNmeaDataSources.qrc" \

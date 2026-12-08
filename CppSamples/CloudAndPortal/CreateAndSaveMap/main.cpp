@@ -1,4 +1,4 @@
-// [WriteFile Name=CreateAndSaveMap, Category=Maps]
+// [WriteFile Name=CreateAndSaveMap, Category=CloudAndPortal]
 // [Legal]
 // Copyright 2018 Esri.
 //
@@ -68,7 +68,7 @@ int main(int argc, char* argv[])
   Esri::ArcGISRuntime::Toolkit::registerComponents(*(view.engine()));
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Maps/CreateAndSaveMap/CreateAndSaveMap.qml"));
+  view.setSource(QUrl("qrc:/Samples/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.qml"));
 
   view.show();
 
