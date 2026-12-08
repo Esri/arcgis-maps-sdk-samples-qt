@@ -27,7 +27,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/AnalyzeTerrainSuitabilityWithSlopeAndAspect/AnalyzeTerrainSuitabilityWithSlopeAndAspect.h" \
     "$$SAMPLEPATHCPP/Analysis/ConvexHull/ConvexHull.h" \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.h" \
-    "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.h" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.h" \
     "$$SAMPLEPATHCPP/Analysis/NearestVertex/NearestVertex.h" \
     "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.h" \
@@ -136,6 +135,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/DisplayLayerViewDrawState/DisplayLayerViewDrawState.h" \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.h" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.h" \
+    "$$SAMPLEPATHCPP/Maps/Geotriggers/Geotriggers.h" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.h" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.h" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/DrawOrderLayerListModel.h" \
@@ -272,7 +272,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/AnalyzeTerrainSuitabilityWithSlopeAndAspect/AnalyzeTerrainSuitabilityWithSlopeAndAspect.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ConvexHull/ConvexHull.cpp" \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.cpp" \
-    "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.cpp" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.cpp" \
     "$$SAMPLEPATHCPP/Analysis/NearestVertex/NearestVertex.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.cpp" \
@@ -381,6 +380,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/DisplayLayerViewDrawState/DisplayLayerViewDrawState.cpp" \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.cpp" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.cpp" \
+    "$$SAMPLEPATHCPP/Maps/Geotriggers/Geotriggers.cpp" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/DrawOrderLayerListModel.cpp" \
@@ -517,7 +517,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/AnalyzeTerrainSuitabilityWithSlopeAndAspect/AnalyzeTerrainSuitabilityWithSlopeAndAspect.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ConvexHull/ConvexHull.qrc" \
     "$$SAMPLEPATHCPP/Analysis/DistanceMeasurementAnalysis/DistanceMeasurementAnalysis.qrc" \
-    "$$SAMPLEPATHCPP/Analysis/Geotriggers/Geotriggers.qrc" \
     "$$SAMPLEPATHCPP/Analysis/GetFieldFunctionValueFromAPoint/GetFieldFunctionValueFromAPoint.qrc" \
     "$$SAMPLEPATHCPP/Analysis/NearestVertex/NearestVertex.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ServiceArea/ServiceArea.qrc" \
@@ -621,6 +620,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/DisplayLayerViewDrawState/DisplayLayerViewDrawState.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.qrc" \
+    "$$SAMPLEPATHCPP/Maps/Geotriggers/Geotriggers.qrc" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.qrc" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.qrc" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.qrc" \

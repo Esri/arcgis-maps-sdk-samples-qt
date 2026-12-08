@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Analysis/Geotriggers">
+    <qresource prefix="/Samples/Maps/Geotriggers">
         <file alias="sample.json">README.metadata.json</file>
         <file>Geotriggers.qml</file>
         <file>Geotriggers.h</file>

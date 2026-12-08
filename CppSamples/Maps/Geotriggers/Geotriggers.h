@@ -1,4 +1,4 @@
-// [WriteFile Name=Geotriggers, Category=Analysis]
+// [WriteFile Name=Geotriggers, Category=Maps]
 // [Legal]
 // Copyright 2021 Esri.
 //

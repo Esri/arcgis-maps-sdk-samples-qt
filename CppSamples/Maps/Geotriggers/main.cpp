@@ -1,4 +1,4 @@
-// [WriteFile Name=Geotriggers, Category=Analysis]
+// [WriteFile Name=Geotriggers, Category=Maps]
 // [Legal]
 // Copyright 2021 Esri.
 //
@@ -74,7 +74,7 @@ int main(int argc, char* argv[])
 #endif
 
   // Set the source
-  engine.load(QUrl("qrc:/Samples/Analysis/Geotriggers/main.qml"));
+  engine.load(QUrl("qrc:/Samples/Maps/Geotriggers/main.qml"));
 
   return app.exec();
 }
