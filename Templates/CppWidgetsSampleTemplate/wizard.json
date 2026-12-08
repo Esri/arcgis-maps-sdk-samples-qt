@@ -102,8 +102,8 @@
                 "value": "Visualization"
               },
               {
-                "trKey": "EditData",
-                "value": "EditData"
+                "trKey": "EditAndManageData",
+                "value": "EditAndManageData"
               },
               {
                 "trKey": "Layers",
@@ -114,16 +114,16 @@
                 "value": "Maps"
               },
               {
-                "trKey": "Routing",
-                "value": "Routing"
+                "trKey": "RoutingAndLogistics",
+                "value": "RoutingAndLogistics"
               },
               {
                 "trKey": "Scenes",
                 "value": "Scenes"
               },
               {
-                "trKey": "Search",
-                "value": "Search"
+                "trKey": "SearchAndQuery",
+                "value": "SearchAndQuery"
               }
             ]
           }
