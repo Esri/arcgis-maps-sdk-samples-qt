@@ -458,6 +458,7 @@ class READMEFile:
 # ***** Large variable sets (from utilities.common_dicts) *****
 
 folder_names = [
+    'Accessibility',
     'Analysis',
     'AR',
     'CloudAndPortal',
@@ -473,6 +474,7 @@ folder_names = [
 ]
 
 metadata_categories = [
+    'Accessibility',
     'Analysis',
     'AR',
     'Cloud and Portal',
