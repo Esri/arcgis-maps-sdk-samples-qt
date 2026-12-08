@@ -77,7 +77,13 @@ Page {
 
         Label {
             anchors.centerIn: parent
+            width: Math.max(0, parent.width - 2 * (back.x + back.width + 4))
             text: currentCategory
+            wrapMode: Text.NoWrap
+            fontSizeMode: Text.HorizontalFit
+            minimumPixelSize: 14
+            elide: Text.ElideRight
+            horizontalAlignment: Text.AlignHCenter
             font {
                 pixelSize: 18
                 family: fontFamily
