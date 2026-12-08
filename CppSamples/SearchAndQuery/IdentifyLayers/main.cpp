@@ -87,7 +87,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Maps/IdentifyLayers/IdentifyLayers.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/IdentifyLayers/IdentifyLayers.qml"));
 
   view.show();
 

@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Maps/IdentifyLayers">
+    <qresource prefix="/Samples/SearchAndQuery/IdentifyLayers">
         <file alias="sample.json">README.metadata.json</file>
         <file>IdentifyLayers.qml</file>
         <file>IdentifyLayers.h</file>

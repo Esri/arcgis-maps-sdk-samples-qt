@@ -1,4 +1,4 @@
-// [WriteFile Name=IdentifyLayers, Category=Maps]
+// [WriteFile Name=IdentifyLayers, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2017 Esri.
 //

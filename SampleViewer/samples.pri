@@ -134,7 +134,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.h" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.h" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.h" \
-    "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.h" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.h" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/DrawOrderLayerListModel.h" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.h" \
@@ -201,6 +200,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/IdentifyLayers/IdentifyLayers.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeature.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeatureListModel.h" \
@@ -379,7 +379,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.cpp" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.cpp" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.cpp" \
-    "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/DrawOrderLayerListModel.cpp" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.cpp" \
@@ -446,6 +445,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/IdentifyLayers/IdentifyLayers.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeature.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/RelatedFeatureListModel.cpp" \
@@ -619,7 +619,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/DisplayMap/DisplayMap.qrc" \
     "$$SAMPLEPATHCPP/Maps/DisplayOverviewMap/DisplayOverviewMap.qrc" \
     "$$SAMPLEPATHCPP/Maps/HonorMobileMapPackageExpiration/HonorMobileMapPackageExpiration.qrc" \
-    "$$SAMPLEPATHCPP/Maps/IdentifyLayers/IdentifyLayers.qrc" \
     "$$SAMPLEPATHCPP/Maps/ManageBookmarks/ManageBookmarks.qrc" \
     "$$SAMPLEPATHCPP/Maps/ManageOperationalLayers/ManageOperationalLayers.qrc" \
     "$$SAMPLEPATHCPP/Maps/MapLoaded/MapLoaded.qrc" \
@@ -683,6 +682,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/FilterByDefinitionExpressionOrDisplayFilter/FilterByDefinitionExpressionOrDisplayFilter.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindAddress/FindAddress.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/FindPlace/FindPlace.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/IdentifyLayers/IdentifyLayers.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ListRelatedFeatures/ListRelatedFeatures.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/OfflineGeocode/OfflineGeocode.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryFeaturesWithArcadeExpression/QueryFeaturesWithArcadeExpression.qrc" \
