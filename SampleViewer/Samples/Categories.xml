@@ -12,6 +12,10 @@
     <categoryDisplayName>Layers</categoryDisplayName>
   </category>
   <category>
+    <categoryName>Visualization</categoryName>
+    <categoryDisplayName>Visualization</categoryDisplayName>
+  </category>
+  <category>
     <categoryName>SearchAndQuery</categoryName>
     <categoryDisplayName>Search and Query</categoryDisplayName>
   </category>
@@ -38,9 +42,5 @@
   <category>
     <categoryName>Accessibility</categoryName>
     <categoryDisplayName>Accessibility</categoryDisplayName>
-  </category>
-  <category>
-    <categoryName>Visualization</categoryName>
-    <categoryDisplayName>Visualization</categoryDisplayName>
   </category>
 </samplelist>
