@@ -475,7 +475,7 @@ folder_names = [
 metadata_categories = [
     'Analysis',
     'AR',
-    'Cloud and portal',
+    'Cloud and Portal',
     'Edit and Manage Data',
     'Layers',
     'Local Server',
