@@ -1,0 +1,91 @@
+// [WriteFile Name=ApplyRendererToSceneLayer, Category=Scenes]
+// [Legal]
+// Copyright 2026 Esri.
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+// http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+// [Legal]
+
+import QtQuick
+import QtQuick.Controls
+import QtQuick.Layouts
+import Esri.Samples
+
+Item {
+    id: root
+
+    // Create LocalSceneView here, and create its Scene etc. in C++ code
+    LocalSceneView {
+        id: view
+        anchors.fill: parent
+    }
+
+    // Declare the C++ instance which creates the scene etc. and supply the view
+    ApplyRendererToSceneLayerSample {
+        id: sampleModel
+        localSceneView: view
+    }
+
+    Pane {
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.margins: 12
+        width: Math.min(320, root.width - 24)
+
+        ColumnLayout {
+            width: parent.width
+            spacing: 8
+
+            Label {
+                text: qsTr("Buildings renderer")
+                font.bold: true
+            }
+
+            ComboBox {
+                Layout.fillWidth: true
+                enabled: sampleModel.ready
+                textRole: "text"
+                valueRole: "value"
+                model: [
+                    { text: qsTr("Simple renderer"), value: ApplyRendererToSceneLayerSample.Simple },
+                    { text: qsTr("Class breaks (height)"), value: ApplyRendererToSceneLayerSample.ClassBreaks },
+                    { text: qsTr("Unique values (building type)"), value: ApplyRendererToSceneLayerSample.UniqueValues }
+                ]
+                currentIndex: 0
+                onActivated: sampleModel.rendererType = currentValue
+                Accessible.name: qsTr("Buildings renderer")
+            }
+
+            Label {
+                Layout.fillWidth: true
+                visible: !sampleModel.ready
+                text: qsTr("Loading Buildings layer...")
+                wrapMode: Text.WordWrap
+            }
+
+            Label {
+                Layout.fillWidth: true
+                visible: sampleModel.ready
+                text: {
+                    switch (sampleModel.rendererType) {
+                    case ApplyRendererToSceneLayerSample.ClassBreaks:
+                        return qsTr("Blue: 0 to 100 m\nYellow: over 100 to 300 m\nRed: over 300 m\nGray: unknown height")
+                    case ApplyRendererToSceneLayerSample.UniqueValues:
+                        return qsTr("Blue: Offices\nYellow: Apartments\nRed: Hotel\nGreen: Residential\nOther: Light Gray")
+                    default:
+                        return qsTr("Uniform light gray buildings")
+                    }
+                }
+                wrapMode: Text.WordWrap
+            }
+        }
+    }
+}

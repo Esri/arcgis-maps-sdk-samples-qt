@@ -1,0 +1,37 @@
+{
+    "category": "Scenes",
+    "description": "Visualize scene layer objects using different renderers.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "3D",
+        "class breaks",
+        "mesh",
+        "renderer",
+        "scene layer",
+        "symbology",
+        "unique values",
+        "visualization"
+    ],
+    "redirect_from": "",
+    "relevant_apis": [
+        "ArcGISSceneLayer",
+        "ClassBreak",
+        "ClassBreaksRenderer",
+        "MaterialFillSymbolLayer",
+        "MultilayerMeshSymbol",
+        "SimpleRenderer",
+        "SymbolLayerEdges3d",
+        "UniqueValue",
+        "UniqueValueRenderer"
+    ],
+    "snippets": [
+        "ApplyRendererToSceneLayer.cpp",
+        "ApplyRendererToSceneLayer.h",
+        "ApplyRendererToSceneLayer.qml"
+    ],
+    "title": "Apply renderer to scene layer"
+}
