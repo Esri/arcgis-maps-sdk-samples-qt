@@ -168,29 +168,24 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.h" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/MissionData.h" \
-    "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.h" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.h" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.h" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.h" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.h" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.h" \
-    "$$SAMPLEPATHCPP/Scenes/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.h" \
     "$$SAMPLEPATHCPP/Scenes/DistanceCompositeSymbol/DistanceCompositeSymbol.h" \
     "$$SAMPLEPATHCPP/Scenes/ExtrudeGraphics/ExtrudeGraphics.h" \
-    "$$SAMPLEPATHCPP/Scenes/FeatureLayerExtrusion/FeatureLayerExtrusion.h" \
     "$$SAMPLEPATHCPP/Scenes/FilterFeaturesInScene/FilterFeaturesInScene.h" \
     "$$SAMPLEPATHCPP/Scenes/GetElevationAtPoint/GetElevationAtPoint.h" \
     "$$SAMPLEPATHCPP/Scenes/OpenMobileScenePackage/OpenMobileScenePackage.h" \
     "$$SAMPLEPATHCPP/Scenes/OrbitCameraAroundObject/OrbitCameraAroundObject.h" \
     "$$SAMPLEPATHCPP/Scenes/RealisticLightingAndShadows/RealisticLightingAndShadows.h" \
     "$$SAMPLEPATHCPP/Scenes/SceneLayerSelection/SceneLayerSelection.h" \
-    "$$SAMPLEPATHCPP/Scenes/ScenePropertiesExpressions/ScenePropertiesExpressions.h" \
     "$$SAMPLEPATHCPP/Scenes/SetSurfacePlacementMode/SetSurfacePlacementMode.h" \
-    "$$SAMPLEPATHCPP/Scenes/Symbols/Symbols.h" \
     "$$SAMPLEPATHCPP/Scenes/SyncMapViewSceneView/SyncMapViewSceneView.h" \
     "$$SAMPLEPATHCPP/Scenes/TerrainExaggeration/TerrainExaggeration.h" \
     "$$SAMPLEPATHCPP/Scenes/ViewContentBeneathTerrainSurface/ViewContentBeneathTerrainSurface.h" \
@@ -225,6 +220,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.h" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.h" \
+    "$$SAMPLEPATHCPP/Visualization/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.h" \
     "$$SAMPLEPATHCPP/Visualization/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.h" \
     "$$SAMPLEPATHCPP/Visualization/BlendRasterLayer/BlendRasterLayer.h" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.h" \
@@ -235,6 +231,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.h" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerExtrusion/FeatureLayerExtrusion.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.h" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.h" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.h" \
@@ -254,12 +251,15 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.h" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/SymbolImageProvider.h" \
     "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.h" \
+    "$$SAMPLEPATHCPP/Visualization/ScenePropertiesExpressions/ScenePropertiesExpressions.h" \
     "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.h" \
+    "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.h" \
     "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.h" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.h" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.h" \
     "$$SAMPLEPATHCPP/Visualization/StyleWmsLayer/StyleWmsLayer.h" \
     "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.h" \
+    "$$SAMPLEPATHCPP/Visualization/Symbols/Symbols.h" \
     "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.h"
 
 SOURCES += \
@@ -413,29 +413,24 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/MissionData.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.cpp" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.cpp" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DistanceCompositeSymbol/DistanceCompositeSymbol.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ExtrudeGraphics/ExtrudeGraphics.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/FeatureLayerExtrusion/FeatureLayerExtrusion.cpp" \
     "$$SAMPLEPATHCPP/Scenes/FilterFeaturesInScene/FilterFeaturesInScene.cpp" \
     "$$SAMPLEPATHCPP/Scenes/GetElevationAtPoint/GetElevationAtPoint.cpp" \
     "$$SAMPLEPATHCPP/Scenes/OpenMobileScenePackage/OpenMobileScenePackage.cpp" \
     "$$SAMPLEPATHCPP/Scenes/OrbitCameraAroundObject/OrbitCameraAroundObject.cpp" \
     "$$SAMPLEPATHCPP/Scenes/RealisticLightingAndShadows/RealisticLightingAndShadows.cpp" \
     "$$SAMPLEPATHCPP/Scenes/SceneLayerSelection/SceneLayerSelection.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/ScenePropertiesExpressions/ScenePropertiesExpressions.cpp" \
     "$$SAMPLEPATHCPP/Scenes/SetSurfacePlacementMode/SetSurfacePlacementMode.cpp" \
-    "$$SAMPLEPATHCPP/Scenes/Symbols/Symbols.cpp" \
     "$$SAMPLEPATHCPP/Scenes/SyncMapViewSceneView/SyncMapViewSceneView.cpp" \
     "$$SAMPLEPATHCPP/Scenes/TerrainExaggeration/TerrainExaggeration.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ViewContentBeneathTerrainSurface/ViewContentBeneathTerrainSurface.cpp" \
@@ -470,6 +465,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.cpp" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.cpp" \
     "$$SAMPLEPATHCPP/Visualization/BlendRasterLayer/BlendRasterLayer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.cpp" \
@@ -480,6 +476,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerExtrusion/FeatureLayerExtrusion.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.cpp" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.cpp" \
@@ -499,12 +496,15 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/SymbolImageProvider.cpp" \
     "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ScenePropertiesExpressions/ScenePropertiesExpressions.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.cpp" \
     "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/StyleWmsLayer/StyleWmsLayer.cpp" \
     "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.cpp" \
+    "$$SAMPLEPATHCPP/Visualization/Symbols/Symbols.cpp" \
     "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.cpp"
 
 RESOURCES += \
@@ -650,29 +650,24 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/RoutingAndLogistics/RouteAroundBarriers/RouteAroundBarriers.qrc" \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.qrc" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.qrc" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DistanceCompositeSymbol/DistanceCompositeSymbol.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ExtrudeGraphics/ExtrudeGraphics.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/FeatureLayerExtrusion/FeatureLayerExtrusion.qrc" \
     "$$SAMPLEPATHCPP/Scenes/FilterFeaturesInScene/FilterFeaturesInScene.qrc" \
     "$$SAMPLEPATHCPP/Scenes/GetElevationAtPoint/GetElevationAtPoint.qrc" \
     "$$SAMPLEPATHCPP/Scenes/OpenMobileScenePackage/OpenMobileScenePackage.qrc" \
     "$$SAMPLEPATHCPP/Scenes/OrbitCameraAroundObject/OrbitCameraAroundObject.qrc" \
     "$$SAMPLEPATHCPP/Scenes/RealisticLightingAndShadows/RealisticLightingAndShadows.qrc" \
     "$$SAMPLEPATHCPP/Scenes/SceneLayerSelection/SceneLayerSelection.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/ScenePropertiesExpressions/ScenePropertiesExpressions.qrc" \
     "$$SAMPLEPATHCPP/Scenes/SetSurfacePlacementMode/SetSurfacePlacementMode.qrc" \
-    "$$SAMPLEPATHCPP/Scenes/Symbols/Symbols.qrc" \
     "$$SAMPLEPATHCPP/Scenes/SyncMapViewSceneView/SyncMapViewSceneView.qrc" \
     "$$SAMPLEPATHCPP/Scenes/TerrainExaggeration/TerrainExaggeration.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ViewContentBeneathTerrainSurface/ViewContentBeneathTerrainSurface.qrc" \
@@ -702,6 +697,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/UtilityNetworks/ValidateUtilityNetworkTopology/ValidateUtilityNetworkTopology.qrc" \
     "$$SAMPLEPATHCPP/Visualization/AddGraphicsWithRenderer/AddGraphicsWithRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/AddVectorTiledLayerFromCustomStyle/AddVectorTiledLayerFromCustomStyle.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ApplyUniqueValuesWithAlternateSymbols/ApplyUniqueValuesWithAlternateSymbols.qrc" \
     "$$SAMPLEPATHCPP/Visualization/BlendRasterLayer/BlendRasterLayer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/BuildLegend/BuildLegend.qrc" \
@@ -712,6 +708,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Visualization/EditKmlGroundOverlay/EditKmlGroundOverlay.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerChangeRenderer/FeatureLayerChangeRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerDictionaryRenderer/FeatureLayerDictionaryRenderer.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/FeatureLayerExtrusion/FeatureLayerExtrusion.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeMap/FeatureLayerRenderingModeMap.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FeatureLayerRenderingModeScene/FeatureLayerRenderingModeScene.qrc" \
     "$$SAMPLEPATHCPP/Visualization/FilterMosaicDatasetRasterByTimeExtent/FilterMosaicDatasetRasterByTimeExtent.qrc" \
@@ -730,12 +727,15 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Visualization/RasterStretchRenderer/RasterStretchRenderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ReadSymbolsFromMobileStyle/ReadSymbolsFromMobileStyle.qrc" \
     "$$SAMPLEPATHCPP/Visualization/RenderMultilayerSymbols/RenderMultilayerSymbols.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ScenePropertiesExpressions/ScenePropertiesExpressions.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ShowGrid/ShowGrid.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayerIn3D/ShowLabelsOnLayerIn3D.qrc" \
     "$$SAMPLEPATHCPP/Visualization/ShowLabelsOnLayers/ShowLabelsOnLayers.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Marker_Symbol/Simple_Marker_Symbol.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Simple_Renderer/Simple_Renderer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/StyleWmsLayer/StyleWmsLayer.qrc" \
     "$$SAMPLEPATHCPP/Visualization/SymbolizeShapefile/SymbolizeShapefile.qrc" \
+    "$$SAMPLEPATHCPP/Visualization/Symbols/Symbols.qrc" \
     "$$SAMPLEPATHCPP/Visualization/Unique_Value_Renderer/Unique_Value_Renderer.qrc"
 
 # Include the accessibility sample's text scale monitor sources and platform-specific dependencies.

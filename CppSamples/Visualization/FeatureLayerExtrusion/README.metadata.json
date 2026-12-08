@@ -1,0 +1,43 @@
+{
+    "category": "Visualization",
+    "description": "Extrude features based on their attributes.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "3D",
+        "extrude",
+        "extrusion",
+        "extrusion expression",
+        "height",
+        "renderer",
+        "scene",
+        "ExtrusionExpression",
+        "ExtrusionMode",
+        "FeatureLayer",
+        "FeatureRenderingMode",
+        "SceneProperties",
+        "ServiceFeatureTable",
+        "SimpleRenderer"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-featurelayerextrusion.htm"
+    ],
+    "relevant_apis": [
+        "ExtrusionExpression",
+        "ExtrusionMode",
+        "FeatureLayer",
+        "FeatureRenderingMode",
+        "SceneProperties",
+        "ServiceFeatureTable",
+        "SimpleRenderer"
+    ],
+    "snippets": [
+        "FeatureLayerExtrusion.cpp",
+        "FeatureLayerExtrusion.h",
+        "FeatureLayerExtrusion.qml"
+    ],
+    "title": "Feature layer extrusion"
+}
