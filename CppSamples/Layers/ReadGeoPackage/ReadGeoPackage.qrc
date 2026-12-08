@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Maps/ReadGeoPackage">
+    <qresource prefix="/Samples/Layers/ReadGeoPackage">
         <file alias="sample.json">README.metadata.json</file>
         <file>ReadGeoPackage.qml</file>
         <file>ReadGeoPackage.h</file>

@@ -86,7 +86,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Maps/ReadGeoPackage/ReadGeoPackage.qml"));
+  view.setSource(QUrl("qrc:/Samples/Layers/ReadGeoPackage/ReadGeoPackage.qml"));
 
   view.show();
 

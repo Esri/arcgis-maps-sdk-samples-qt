@@ -117,6 +117,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.h" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerGeoPackage/RasterLayerGeoPackage.h" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerService/RasterLayerService.h"\
+    "$$SAMPLEPATHCPP/Layers/ReadGeoPackage/ReadGeoPackage.h" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.h" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.h" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.h" \
@@ -143,7 +144,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Maps/MinMaxScale/MinMaxScale.h" \
     "$$SAMPLEPATHCPP/Maps/MobileMap_SearchAndRoute/MobileMap_SearchAndRoute.h" \
     "$$SAMPLEPATHCPP/Maps/OpenMapUrl/OpenMapUrl.h" \
-    "$$SAMPLEPATHCPP/Maps/ReadGeoPackage/ReadGeoPackage.h" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapArea/SetInitialMapArea.h" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapLocation/SetInitialMapLocation.h" \
     "$$SAMPLEPATHCPP/Maps/SetMapSpatialReference/SetMapSpatialReference.h" \
@@ -362,6 +362,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerGeoPackage/RasterLayerGeoPackage.cpp" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerService/RasterLayerService.cpp" \
+    "$$SAMPLEPATHCPP/Layers/ReadGeoPackage/ReadGeoPackage.cpp" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.cpp" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.cpp" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.cpp" \
@@ -388,7 +389,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Maps/MinMaxScale/MinMaxScale.cpp" \
     "$$SAMPLEPATHCPP/Maps/MobileMap_SearchAndRoute/MobileMap_SearchAndRoute.cpp" \
     "$$SAMPLEPATHCPP/Maps/OpenMapUrl/OpenMapUrl.cpp" \
-    "$$SAMPLEPATHCPP/Maps/ReadGeoPackage/ReadGeoPackage.cpp" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapArea/SetInitialMapArea.cpp" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapLocation/SetInitialMapLocation.cpp" \
     "$$SAMPLEPATHCPP/Maps/SetMapSpatialReference/SetMapSpatialReference.cpp" \
@@ -603,6 +603,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/RasterLayerFile/RasterLayerFile.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerGeoPackage/RasterLayerGeoPackage.qrc" \
     "$$SAMPLEPATHCPP/Layers/RasterLayerService/RasterLayerService.qrc" \
+    "$$SAMPLEPATHCPP/Layers/ReadGeoPackage/ReadGeoPackage.qrc" \
     "$$SAMPLEPATHCPP/Layers/Web_Tiled_Layer/Web_Tiled_Layer.qrc" \
     "$$SAMPLEPATHCPP/Layers/WmsLayerUrl/WmsLayerUrl.qrc" \
     "$$SAMPLEPATHCPP/Layers/WMTS_Layer/WMTS_Layer.qrc" \
@@ -627,7 +628,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Maps/MinMaxScale/MinMaxScale.qrc" \
     "$$SAMPLEPATHCPP/Maps/MobileMap_SearchAndRoute/MobileMap_SearchAndRoute.qrc" \
     "$$SAMPLEPATHCPP/Maps/OpenMapUrl/OpenMapUrl.qrc" \
-    "$$SAMPLEPATHCPP/Maps/ReadGeoPackage/ReadGeoPackage.qrc" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapArea/SetInitialMapArea.qrc" \
     "$$SAMPLEPATHCPP/Maps/SetInitialMapLocation/SetInitialMapLocation.qrc" \
     "$$SAMPLEPATHCPP/Maps/SetMapSpatialReference/SetMapSpatialReference.qrc" \

@@ -1,4 +1,4 @@
-// [WriteFile Name=ReadGeoPackage, Category=Maps]
+// [WriteFile Name=ReadGeoPackage, Category=Layers]
 // [Legal]
 // Copyright 2018 Esri.
 //
