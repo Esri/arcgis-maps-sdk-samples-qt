@@ -1,4 +1,4 @@
-// [WriteFile Name=StatisticalQuery, Category=Analysis]
+// [WriteFile Name=StatisticalQuery, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2017 Esri.
 //

@@ -39,9 +39,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Analysis/ShowInteractiveViewshedWithAnalysisOverlay/ShowInteractiveViewshedWithAnalysisOverlay.h" \
     "$$SAMPLEPATHCPP/Analysis/ShowViewshedCalculatedFromGeoprocessingTask/ShowViewshedCalculatedFromGeoprocessingTask.h" \
     "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.h" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.h" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.h" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.h" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.h" \
@@ -208,6 +205,9 @@ HEADERS += \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/FlightInfoListModel.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/CustomDynamicEntityDataSource.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQuery/StatisticalQuery.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQueryGroupSort/StatisticalQueryGroupSort.h" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQueryGroupSort/StatisticResultListModel.h" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.h" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.h" \
@@ -284,9 +284,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Analysis/ShowInteractiveViewshedWithAnalysisOverlay/ShowInteractiveViewshedWithAnalysisOverlay.cpp" \
     "$$SAMPLEPATHCPP/Analysis/ShowViewshedCalculatedFromGeoprocessingTask/ShowViewshedCalculatedFromGeoprocessingTask.cpp" \
     "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.cpp" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.cpp" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.cpp" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticResultListModel.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.cpp" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.cpp" \
@@ -453,6 +450,9 @@ SOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/FlightInfoListModel.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/CustomDynamicEntityDataSource.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQuery/StatisticalQuery.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQueryGroupSort/StatisticalQueryGroupSort.cpp" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQueryGroupSort/StatisticResultListModel.cpp" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.cpp" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.cpp" \
@@ -529,8 +529,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Analysis/ShowInteractiveViewshedWithAnalysisOverlay/ShowInteractiveViewshedWithAnalysisOverlay.qrc" \
     "$$SAMPLEPATHCPP/Analysis/ShowViewshedCalculatedFromGeoprocessingTask/ShowViewshedCalculatedFromGeoprocessingTask.qrc" \
     "$$SAMPLEPATHCPP/Analysis/SpatialRelationships/SpatialRelationships.qrc" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQuery/StatisticalQuery.qrc" \
-    "$$SAMPLEPATHCPP/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.qrc" \
     "$$SAMPLEPATHCPP/CloudAndPortal/TokenAuthentication/TokenAuthentication.qrc" \
@@ -686,6 +684,8 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/SearchAndQuery/ReverseGeocodeOnline/ReverseGeocodeOnline.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/SearchDictionarySymbolStyle/SearchDictionarySymbolStyle.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/QueryDynamicEntities/QueryDynamicEntities.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQuery/StatisticalQuery.qrc" \
+    "$$SAMPLEPATHCPP/SearchAndQuery/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qrc" \
     "$$SAMPLEPATHCPP/SearchAndQuery/ToggleBetweenFeatureRequestModes/ToggleBetweenFeatureRequestModes.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/ConfigureSubnetworkTrace/ConfigureSubnetworkTrace.qrc" \
     "$$SAMPLEPATHCPP/UtilityNetworks/CreateLoadReport/CreateLoadReport.qrc" \

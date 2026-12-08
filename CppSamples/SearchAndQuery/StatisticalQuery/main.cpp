@@ -1,4 +1,4 @@
-// [WriteFile Name=StatisticalQuery, Category=Analysis]
+// [WriteFile Name=StatisticalQuery, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2017 Esri.
 //
@@ -87,7 +87,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Analysis/StatisticalQuery/StatisticalQuery.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/StatisticalQuery/StatisticalQuery.qml"));
 
   view.show();
 

@@ -1,5 +1,5 @@
 {
-    "category": "Analysis",
+    "category": "Search and Query",
     "description": "Query a table to get aggregated statistics back for a specific field.",
     "featured": false,
     "ignore": false,

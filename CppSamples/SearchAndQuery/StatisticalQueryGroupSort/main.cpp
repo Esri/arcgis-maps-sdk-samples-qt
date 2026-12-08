@@ -1,4 +1,4 @@
-// [WriteFile Name=StatisticalQueryGroupSort, Category=Analysis]
+// [WriteFile Name=StatisticalQueryGroupSort, Category=SearchAndQuery]
 // [Legal]
 // Copyright 2017 Esri.
 //
@@ -87,7 +87,7 @@ int main(int argc, char* argv[])
   view.engine()->addImportPath(arcGISRuntimeImportPath);
 
   // Set the source
-  view.setSource(QUrl("qrc:/Samples/Analysis/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qml"));
+  view.setSource(QUrl("qrc:/Samples/SearchAndQuery/StatisticalQueryGroupSort/StatisticalQueryGroupSort.qml"));
 
   view.show();
 

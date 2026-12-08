@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Analysis/StatisticalQuery">
+    <qresource prefix="/Samples/SearchAndQuery/StatisticalQuery">
         <file alias="sample.json">README.metadata.json</file>
         <file>StatisticalQuery.qml</file>
         <file>StatisticalQuery.h</file>

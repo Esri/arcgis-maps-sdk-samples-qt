@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/Samples/Analysis/StatisticalQueryGroupSort">
+    <qresource prefix="/Samples/SearchAndQuery/StatisticalQueryGroupSort">
         <file alias="sample.json">README.metadata.json</file>
         <file>StatisticalQueryGroupSort.qml</file>
         <file>StatisticalQueryGroupSort.h</file>
