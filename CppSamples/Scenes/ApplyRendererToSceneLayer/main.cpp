@@ -32,12 +32,7 @@
 #include <Windows.h>
 #endif
 
-#define STRINGIZE(x) #x
-#define QUOTE(x) STRINGIZE(x)
-
 //------------------------------------------------------------------------------
-
-using namespace Esri::ArcGISRuntime;
 
 int main(int argc, char* argv[])
 {
@@ -64,25 +59,18 @@ int main(int argc, char* argv[])
 
   // 2. API key authentication: Get a long-lived access token that gives your application access to
   // ArcGIS location services. Go to the tutorial at https://links.esri.com/create-an-api-key.
-  // To enable API key authentication, set your API key to the environment variable ARCGIS_API_KEY.
-  // By default the application will read the environment variable at runtime. To embed the API key
-  // at configure time and make it available to deployed applications, enable the EMBED_ARCGIS_API_KEY
-  // option in CMake or uncomment the relevant lines in your qmake project file.
+  // Copy the API Key access token.
 
-#ifdef EMBEDDED_ARCGIS_API_KEY
-  const QString apiKey = QString::fromUtf8(QUOTE(EMBEDDED_ARCGIS_API_KEY));
-#else
-  const QString apiKey = qEnvironmentVariable("ARCGIS_API_KEY");
-#endif
-  if (apiKey.isEmpty())
+  const QString accessToken = QString("");
+
+  if (accessToken.isEmpty())
   {
-    qWarning() << "No ArcGIS API key configured. Use of ArcGIS location services,"
-               << "such as the basemap styles service, requires you to authenticate"
-               << "with an ArcGIS account or set the API Key property.";
+    qWarning() << "Use of ArcGIS location services, such as the basemap styles service, requires"
+               << "you to authenticate with an ArcGIS account or set the API Key property.";
   }
   else
   {
-    ArcGISRuntimeEnvironment::setApiKey(apiKey);
+    Esri::ArcGISRuntime::ArcGISRuntimeEnvironment::setApiKey(accessToken);
   }
 
   // Initialize the sample

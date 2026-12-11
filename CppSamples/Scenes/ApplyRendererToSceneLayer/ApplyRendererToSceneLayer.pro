@@ -32,20 +32,6 @@ include($$PWD/arcgisruntime.pri)
 
 #-------------------------------------------------------------------------------
 
-# Uncomment the following to embed the ArcGIS API key in the build files when running qmake so it is available to deployed applications.
-# Note that this option will include your API key in the build files and binaries.
-
-# _embedded_arcgis_api_key = $$(ARCGIS_API_KEY)
-# isEmpty(_embedded_arcgis_api_key) {
-#     warning("Build environment variable ARCGIS_API_KEY has no value. Set it to your API key to enable API key authentication for your app.")
-# } else {
-#     message("Compiling with API key from environment variable ARCGIS_API_KEY. Build files and binaries will contain this key.")
-#     DEFINES += EMBEDDED_ARCGIS_API_KEY=$$_embedded_arcgis_api_key
-# }
-# unset(_embedded_arcgis_api_key)
-
-#-------------------------------------------------------------------------------
-
 HEADERS += \
     ApplyRendererToSceneLayer.h
 
