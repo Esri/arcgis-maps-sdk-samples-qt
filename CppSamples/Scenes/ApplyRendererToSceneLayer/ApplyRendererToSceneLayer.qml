@@ -45,7 +45,7 @@ Item {
             spacing: 8
 
             Label {
-                text: qsTr("Buildings renderer")
+                text: "Buildings renderer"
                 font.bold: true
             }
 
@@ -55,19 +55,19 @@ Item {
                 textRole: "text"
                 valueRole: "value"
                 model: [
-                    { text: qsTr("Simple renderer"), value: ApplyRendererToSceneLayerSample.Simple },
-                    { text: qsTr("Class breaks (height)"), value: ApplyRendererToSceneLayerSample.ClassBreaks },
-                    { text: qsTr("Unique values (building type)"), value: ApplyRendererToSceneLayerSample.UniqueValues }
+                    { text: "Simple renderer", value: ApplyRendererToSceneLayerSample.Simple },
+                    { text: "Class breaks (height)", value: ApplyRendererToSceneLayerSample.ClassBreaks },
+                    { text: "Unique values (building type)", value: ApplyRendererToSceneLayerSample.UniqueValues }
                 ]
                 currentIndex: 0
                 onActivated: sampleModel.rendererType = currentValue
-                Accessible.name: qsTr("Buildings renderer")
+                Accessible.name: "Buildings renderer"
             }
 
             Label {
                 Layout.fillWidth: true
                 visible: !sampleModel.ready
-                text: qsTr("Loading Buildings layer...")
+                text: "Loading Buildings layer..."
                 wrapMode: Text.WordWrap
             }
 
@@ -77,11 +77,11 @@ Item {
                 text: {
                     switch (sampleModel.rendererType) {
                     case ApplyRendererToSceneLayerSample.ClassBreaks:
-                        return qsTr("Blue: 0 to 100 m\nYellow: over 100 to 300 m\nRed: over 300 m\nGray: unknown height")
+                        return "Blue: 0 to 100 m\nYellow: over 100 to 300 m\nRed: over 300 m\nGray: unknown height";
                     case ApplyRendererToSceneLayerSample.UniqueValues:
-                        return qsTr("Blue: Offices\nYellow: Apartments\nRed: Hotel\nGreen: Residential\nOther: Light Gray")
+                        return "Blue: Offices\nYellow: Apartments\nRed: Hotel\nGreen: Residential\nOther: Light Gray";
                     default:
-                        return qsTr("Uniform light gray buildings")
+                        return "Uniform light gray buildings";
                     }
                 }
                 wrapMode: Text.WordWrap

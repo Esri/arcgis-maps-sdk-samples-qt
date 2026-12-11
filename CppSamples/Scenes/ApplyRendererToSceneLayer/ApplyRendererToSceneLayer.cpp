@@ -80,7 +80,7 @@ ApplyRendererToSceneLayer::ApplyRendererToSceneLayer(QObject* parent /* = nullpt
 
     if (!m_buildingSceneLayer)
     {
-      qWarning() << (tr("The basemap does not contain an ArcGISSceneLayer named Buildings."));
+      qWarning() << ("The basemap does not contain an ArcGISSceneLayer named Buildings.");
       return;
     }
 
@@ -148,15 +148,15 @@ void ApplyRendererToSceneLayer::initializeClassBreaksRenderer()
 {
   // ClassBreak ranges are lower-exclusive and upper-inclusive.
   const QList<ClassBreak*> classBreaks{
-    new ClassBreak(tr("0 to 100 m"), tr("Low buildings"), 0.0, 100.0, createMeshSymbol(Qt::blue), this),
-    new ClassBreak(tr("Over 100 to 300 m"), tr("Medium buildings"), 100.0, 300.0, createMeshSymbol(Qt::yellow), this),
-    new ClassBreak(tr("Over 300 m"), tr("Tall buildings"), 300.0, std::numeric_limits<double>::max(), createMeshSymbol(Qt::red), this)};
+    new ClassBreak("0 to 100 m", "Low buildings", 0.0, 100.0, createMeshSymbol(Qt::blue), this),
+    new ClassBreak("Over 100 to 300 m", "Medium buildings", 100.0, 300.0, createMeshSymbol(Qt::yellow), this),
+    new ClassBreak("Over 300 m", "Tall buildings", 300.0, std::numeric_limits<double>::max(), createMeshSymbol(Qt::red), this)};
 
   m_classBreaksRenderer = new ClassBreaksRenderer("height", classBreaks, this);
 
   // Missing or negative heights remain visible but are not assigned a height category.
   m_classBreaksRenderer->setDefaultSymbol(createMeshSymbol(Qt::lightGray));
-  m_classBreaksRenderer->setDefaultLabel(tr("Unknown height"));
+  m_classBreaksRenderer->setDefaultLabel("Unknown height");
 }
 
 void ApplyRendererToSceneLayer::initializeUniqueValueRenderer()
@@ -165,13 +165,12 @@ void ApplyRendererToSceneLayer::initializeUniqueValueRenderer()
   // other building type, including null, without listing each possible value.
   // Though not demonstrated here, one UniqueValue can be used for multiple attributes
   const QList<UniqueValue*> buildingTypes{
-    new UniqueValue(tr("Office"), tr("Office buildings"), QVariantList{QStringLiteral("office")}, createMeshSymbol(Qt::blue), this),
-    new UniqueValue(tr("Apartments"), tr("Apartment buildings"), QVariantList{QStringLiteral("apartments")}, createMeshSymbol(Qt::yellow), this),
-    new UniqueValue(tr("Hotels"), tr("Hotels"), QVariantList{QStringLiteral("hotel")}, createMeshSymbol(Qt::red), this),
-    new UniqueValue(tr("Residential"), tr("Residential buildings"), QVariantList{QStringLiteral("residential")}, createMeshSymbol(Qt::green), this)};
+    new UniqueValue("Office", "Office buildings", QVariantList{QStringLiteral("office")}, createMeshSymbol(Qt::blue), this),
+    new UniqueValue("Apartments", "Apartment buildings", QVariantList{QStringLiteral("apartments")}, createMeshSymbol(Qt::yellow), this),
+    new UniqueValue("Hotels", "Hotels", QVariantList{QStringLiteral("hotel")}, createMeshSymbol(Qt::red), this),
+    new UniqueValue("Residential", "Residential buildings", QVariantList{QStringLiteral("residential")}, createMeshSymbol(Qt::green), this)};
 
-  m_uniqueValueRenderer =
-    new UniqueValueRenderer(tr("Other buildings"), createMeshSymbol(Qt::lightGray), QStringList{"building"}, buildingTypes, this);
+  m_uniqueValueRenderer = new UniqueValueRenderer("Other buildings", createMeshSymbol(Qt::lightGray), QStringList{"building"}, buildingTypes, this);
 }
 
 void ApplyRendererToSceneLayer::setRendererType(RendererType rendererType)
