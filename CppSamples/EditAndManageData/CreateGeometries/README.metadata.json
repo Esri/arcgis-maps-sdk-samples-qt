@@ -1,0 +1,40 @@
+{
+    "category": "Edit and Manage Data",
+    "description": "Create simple geometry types.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "area",
+        "boundary",
+        "line",
+        "marker",
+        "path",
+        "shape",
+        "Envelope",
+        "Multipoint",
+        "Point",
+        "PointCollection",
+        "Polygon",
+        "Polyline"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-creategeometries.htm"
+    ],
+    "relevant_apis": [
+        "Envelope",
+        "Multipoint",
+        "Point",
+        "PointCollection",
+        "Polygon",
+        "Polyline"
+    ],
+    "snippets": [
+        "CreateGeometries.cpp",
+        "CreateGeometries.h",
+        "CreateGeometries.qml"
+    ],
+    "title": "Create geometries"
+}

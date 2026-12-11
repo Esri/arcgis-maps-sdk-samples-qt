@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/Samples/Visualization/FeatureLayerChangeRenderer">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>screenshot.png</file>
+        <file>FeatureLayerChangeRenderer.qml</file>
+		<file>FeatureLayerChangeRenderer.h</file>
+		<file>FeatureLayerChangeRenderer.cpp</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

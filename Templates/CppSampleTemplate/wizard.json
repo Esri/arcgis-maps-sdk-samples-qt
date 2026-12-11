@@ -80,6 +80,10 @@
                         "index": 0,
                         "items": [
                             {
+                                "trKey": "Accessibility",
+                                "value": "Accessibility"
+                            },
+                            {
                                 "trKey": "Analysis",
                                 "value": "Analysis"
                             },
@@ -88,20 +92,8 @@
                                 "value": "CloudAndPortal"
                             },
                             {
-                                "trKey": "DisplayInformation",
-                                "value": "DisplayInformation"
-                            },
-                            {
-                                "trKey": "EditData",
-                                "value": "EditData"
-                            },
-                            {
-                                "trKey": "Features",
-                                "value": "Features"
-                            },
-                            {
-                                "trKey": "Geometry",
-                                "value": "Geometry"
+                                "trKey": "EditAndManageData",
+                                "value": "EditAndManageData"
                             },
                             {
                                 "trKey": "Layers",
@@ -116,20 +108,24 @@
                                 "value": "Maps"
                             },
                             {
-                                "trKey": "Routing",
-                                "value": "Routing"
+                                "trKey": "RoutingAndLogistics",
+                                "value": "RoutingAndLogistics"
                             },
                             {
                                 "trKey": "Scenes",
                                 "value": "Scenes"
                             },
                             {
-                                "trKey": "Search",
-                                "value": "Search"
+                                "trKey": "SearchAndQuery",
+                                "value": "SearchAndQuery"
                             },
                             {
-                                "trKey": "UtilityNetwork",
-                                "value": "UtilityNetwork"
+                                "trKey": "UtilityNetworks",
+                                "value": "UtilityNetworks"
+                            },
+                            {
+                                "trKey": "Visualization",
+                                "value": "Visualization"
                             }
                         ]
                     }

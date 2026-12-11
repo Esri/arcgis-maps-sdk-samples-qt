@@ -1,0 +1,37 @@
+{
+    "category": "Edit and Manage Data",
+    "description": "Format coordinates in a variety of common notations.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "USNG",
+        "UTM",
+        "convert",
+        "coordinate",
+        "decimal degrees",
+        "degree minutes seconds",
+        "format",
+        "latitude",
+        "longitude",
+        "CoordinateFormatter",
+        "LatitudeLongitudeFormat",
+        "UtmConversionMode"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-formatcoordinates.htm"
+    ],
+    "relevant_apis": [
+        "CoordinateFormatter",
+        "LatitudeLongitudeFormat",
+        "UtmConversionMode"
+    ],
+    "snippets": [
+        "FormatCoordinates.cpp",
+        "FormatCoordinates.h",
+        "FormatCoordinates.qml"
+    ],
+    "title": "Format coordinates"
+}

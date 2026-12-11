@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/EditAndManageData/FormatCoordinates">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+        <file>FormatCoordinates.qml</file>
+        <file>FormatCoordinates.h</file>
+        <file>FormatCoordinates.cpp</file>
+        <file>main.qml</file>
+    </qresource>
+</RCC>

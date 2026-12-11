@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/Samples/Visualization/GeodesicOperations">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>GeodesicOperations.qml</file>
+        <file>GeodesicOperations.h</file>
+        <file>GeodesicOperations.cpp</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

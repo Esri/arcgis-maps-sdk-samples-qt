@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/Samples/Analysis/ServiceArea">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>ServiceArea.qml</file>
+        <file>ServiceArea.h</file>
+        <file>ServiceArea.cpp</file>
+        <file>README.md</file>
+        <file>screenshot.png</file>
+    </qresource>
+</RCC>

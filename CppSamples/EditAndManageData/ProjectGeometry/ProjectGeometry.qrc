@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/Samples/EditAndManageData/ProjectGeometry">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>ProjectGeometry.qml</file>
+        <file>ProjectGeometry.h</file>
+        <file>ProjectGeometry.cpp</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

@@ -110,7 +110,7 @@ ItemDelegate {
 
         Column {
             anchors.centerIn: parent
-            width: parent.width
+            width: Math.max(0, parent.width - 16)
             spacing: 2
 
             Rectangle {

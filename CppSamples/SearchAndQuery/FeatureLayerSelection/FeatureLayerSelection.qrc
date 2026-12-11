@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/SearchAndQuery/FeatureLayerSelection">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>screenshot.png</file>
+        <file>FeatureLayerSelection.qml</file>
+		<file>FeatureLayerSelection.h</file>
+		<file>FeatureLayerSelection.cpp</file>
+        <file>main.qml</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

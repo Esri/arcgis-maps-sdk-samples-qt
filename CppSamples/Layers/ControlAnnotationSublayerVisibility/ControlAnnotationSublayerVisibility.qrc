@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Layers/ControlAnnotationSublayerVisibility">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>ControlAnnotationSublayerVisibility.qml</file>
+        <file>ControlAnnotationSublayerVisibility.h</file>
+        <file>ControlAnnotationSublayerVisibility.cpp</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

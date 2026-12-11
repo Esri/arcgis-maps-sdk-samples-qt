@@ -1,0 +1,48 @@
+{
+    "category": "Edit and Manage Data",
+    "dataItems": [
+        {
+            "itemId": "e4a398afe9a945f3b0f4dca1e4faccb5",
+            "path": "~/ArcGIS/Runtime/Data/tpkx/SanFrancisco.tpkx"
+        }
+    ],
+    "description": "Synchronize offline edits with a feature service.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "feature service",
+        "geodatabase",
+        "offline",
+        "synchronize",
+        "FeatureLayer",
+        "FeatureTable",
+        "GenerateGeodatabaseJob",
+        "GenerateGeodatabaseParameters",
+        "GeodatabaseSyncTask",
+        "SyncGeodatabaseJob",
+        "SyncGeodatabaseParameters",
+        "SyncLayerOption"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-editandsyncfeatures.htm"
+    ],
+    "relevant_apis": [
+        "FeatureLayer",
+        "FeatureTable",
+        "GenerateGeodatabaseJob",
+        "GenerateGeodatabaseParameters",
+        "GeodatabaseSyncTask",
+        "SyncGeodatabaseJob",
+        "SyncGeodatabaseParameters",
+        "SyncLayerOption"
+    ],
+    "snippets": [
+        "EditAndSyncFeatures.cpp",
+        "EditAndSyncFeatures.h",
+        "EditAndSyncFeatures.qml"
+    ],
+    "title": "Edit and sync features"
+}

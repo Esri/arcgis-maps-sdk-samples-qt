@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Visualization/ScenePropertiesExpressions">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>ScenePropertiesExpressions.qml</file>
+        <file>ScenePropertiesExpressions.h</file>
+        <file>ScenePropertiesExpressions.cpp</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

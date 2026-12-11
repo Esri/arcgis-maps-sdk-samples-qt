@@ -1,0 +1,33 @@
+{
+    "category": "Search and Query",
+    "description": "Select features in a feature layer.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "features",
+        "layers",
+        "select",
+        "selection",
+        "tolerance",
+        "Feature",
+        "FeatureLayer",
+        "ServiceFeatureTable"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-featurelayerselection.htm"
+    ],
+    "relevant_apis": [
+        "Feature",
+        "FeatureLayer",
+        "ServiceFeatureTable"
+    ],
+    "snippets": [
+        "FeatureLayerSelection.cpp",
+        "FeatureLayerSelection.h",
+        "FeatureLayerSelection.qml"
+    ],
+    "title": "Feature layer selection"
+}

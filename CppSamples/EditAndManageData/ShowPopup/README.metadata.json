@@ -1,0 +1,34 @@
+{
+    "category": "Edit and Manage Data",
+    "description": "Show predefined popups from a web map.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "feature",
+        "feature layer",
+        "popup",
+        "web map",
+        "IdentifyLayerResult",
+        "Map",
+        "PopupManager",
+        "PopupStackView"
+    ],
+    "redirect_from": [
+        ""
+    ],
+    "relevant_apis": [
+        "IdentifyLayerResult",
+        "Map",
+        "PopupManager",
+        "PopupStackView"
+    ],
+    "snippets": [
+        "ShowPopup.cpp",
+        "ShowPopup.h",
+        "ShowPopup.qml"
+    ],
+    "title": "Show popup"
+}

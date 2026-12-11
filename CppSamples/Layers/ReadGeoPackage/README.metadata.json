@@ -1,0 +1,47 @@
+{
+    "category": "Layers",
+    "dataItems": [
+        {
+            "itemId": "68ec42517cdd439e81b036210483e8e7",
+            "path": "~/ArcGIS/Runtime/Data/gpkg/AuroraCO.gpkg"
+        }
+    ],
+    "description": "Add rasters and feature tables from a GeoPackage to a map.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "OGC",
+        "container",
+        "layer",
+        "map",
+        "package",
+        "raster",
+        "table",
+        "GeoPackage",
+        "GeoPackage::doneLoading",
+        "GeoPackage::geoPackageFeatureTables",
+        "GeoPackage::geoPackageRasters",
+        "GeoPackageFeatureTable",
+        "GeoPackageRaster"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-readgeopackage.htm"
+    ],
+    "relevant_apis": [
+        "GeoPackage",
+        "GeoPackage::doneLoading",
+        "GeoPackage::geoPackageFeatureTables",
+        "GeoPackage::geoPackageRasters",
+        "GeoPackageFeatureTable",
+        "GeoPackageRaster"
+    ],
+    "snippets": [
+        "ReadGeoPackage.cpp",
+        "ReadGeoPackage.h",
+        "ReadGeoPackage.qml"
+    ],
+    "title": "Read a GeoPackage"
+}

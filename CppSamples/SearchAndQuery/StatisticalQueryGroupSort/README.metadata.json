@@ -1,0 +1,52 @@
+{
+    "category": "Search and Query",
+    "description": "Query a feature table for statistics, grouping and sorting by different fields.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "correlation",
+        "data",
+        "fields",
+        "filter",
+        "group",
+        "sort",
+        "statistics",
+        "table",
+        "Field",
+        "OrderBy",
+        "QueryParameters",
+        "ServiceFeatureTable",
+        "StatisticDefinition",
+        "StatisticRecord",
+        "StatisticType",
+        "StatisticsQueryParameters",
+        "StatisticsQueryResult"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-statisticalquerygroupsort.htm"
+    ],
+    "relevant_apis": [
+        "Field",
+        "OrderBy",
+        "QueryParameters",
+        "ServiceFeatureTable",
+        "StatisticDefinition",
+        "StatisticRecord",
+        "StatisticType",
+        "StatisticsQueryParameters",
+        "StatisticsQueryResult"
+    ],
+    "snippets": [
+        "StatisticalQueryGroupSort.cpp",
+        "StatisticalQueryGroupSort.h",
+        "OptionsPage.qml",
+        "ResultsPage.qml",
+        "StatisticResultListModel.cpp",
+        "StatisticResultListModel.h",
+        "StatisticalQueryGroupSort.qml"
+    ],
+    "title": "Statistical query (group & sort)"
+}

@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Visualization/RasterFunctionService">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>RasterFunctionService.qml</file>
+        <file>RasterFunctionService.h</file>
+        <file>RasterFunctionService.cpp</file>
+        <file>README.md</file>
+        <file>screenshot.png</file>
+        <file>hillshade-effect-24.svg</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/EditAndManageData/TileCacheLayer">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>TileCacheLayer.qml</file>
+        <file>TileCacheLayer.h</file>
+        <file>TileCacheLayer.cpp</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

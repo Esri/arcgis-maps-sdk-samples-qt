@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/Samples/Visualization/GODictionaryRenderer_3D">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>screenshot.png</file>
+        <file>GODictionaryRenderer_3D.qml</file>
+        <file>README.md</file>
+        <file>GODictionaryRenderer_3D.cpp</file>
+        <file>GODictionaryRenderer_3D.h</file>
+    </qresource>
+</RCC>

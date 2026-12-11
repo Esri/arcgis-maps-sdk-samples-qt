@@ -480,11 +480,11 @@ ApplicationWindow {
                                         "qrc:/Samples/CloudAndPortal/IntegratedWindowsAuthentication/IntegratedWindowsAuthentication.qml",
                                         "qrc:/Samples/CloudAndPortal/PortalUserInfo/PortalUserInfo.qml",
                                         "qrc:/Samples/CloudAndPortal/SearchForWebmap/SearchForWebmap.qml",
-                                        "qrc:/Samples/CloudAndPortal/ShowOrgBasemaps/ShowOrgBasemaps.qml",
+                                        "qrc:/Samples/Maps/ShowOrgBasemaps/ShowOrgBasemaps.qml",
                                         "qrc:/Samples/CloudAndPortal/TokenAuthentication/TokenAuthentication.qml",
-                                        "qrc:/Samples/EditData/EditWithBranchVersioning/EditWithBranchVersioning.qml",
-                                        "qrc:/Samples/Maps/CreateAndSaveMap/CreateAndSaveMap.qml",
-                                        "qrc:/Samples/UtilityNetwork/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qml"
+                                        "qrc:/Samples/EditAndManageData/EditWithBranchVersioning/EditWithBranchVersioning.qml",
+                                        "qrc:/Samples/CloudAndPortal/CreateAndSaveMap/CreateAndSaveMap.qml",
+                                        "qrc:/Samples/UtilityNetworks/DisplayContentOfUtilityNetworkContainer/DisplayContentOfUtilityNetworkContainer.qml"
                                     ];
 
             if (noAuthSamplesList.indexOf(SampleManager.currentSample.source.toString()) === -1) {

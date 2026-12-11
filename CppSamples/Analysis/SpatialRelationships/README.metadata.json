@@ -1,0 +1,53 @@
+{
+    "category": "Analysis",
+    "description": "Determine spatial relationships between two geometries.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "geometries",
+        "relationship",
+        "spatial analysis",
+        "Geometry",
+        "GeometryEngine",
+        "GeometryEngine::contains",
+        "GeometryEngine::crosses",
+        "GeometryEngine::disjoint",
+        "GeometryEngine::intersects",
+        "GeometryEngine::overlaps",
+        "GeometryEngine::touches",
+        "GeometryEngine::within",
+        "GeometryType",
+        "Graphic",
+        "Point",
+        "Polygon",
+        "Polyline"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-spatialrelationships.htm"
+    ],
+    "relevant_apis": [
+        "Geometry",
+        "GeometryEngine",
+        "GeometryEngine::contains",
+        "GeometryEngine::crosses",
+        "GeometryEngine::disjoint",
+        "GeometryEngine::intersects",
+        "GeometryEngine::overlaps",
+        "GeometryEngine::touches",
+        "GeometryEngine::within",
+        "GeometryType",
+        "Graphic",
+        "Point",
+        "Polygon",
+        "Polyline"
+    ],
+    "snippets": [
+        "SpatialRelationships.cpp",
+        "SpatialRelationships.h",
+        "SpatialRelationships.qml"
+    ],
+    "title": "Spatial relationships"
+}

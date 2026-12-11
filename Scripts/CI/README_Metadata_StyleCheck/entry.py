@@ -458,37 +458,35 @@ class READMEFile:
 # ***** Large variable sets (from utilities.common_dicts) *****
 
 folder_names = [
+    'Accessibility',
     'Analysis',
     'AR',
     'CloudAndPortal',
-    'DisplayInformation',
-    'EditData',
-    'Features',
-    'Geometry',
+    'EditAndManageData',
     'Layers',
     'LocalServer',
     'Maps',
-    'Routing',
+    'RoutingAndLogistics',
     'Scenes',
-    'Search',
-    'UtilityNetwork'
+    'SearchAndQuery',
+    'UtilityNetworks',
+    'Visualization'
 ]
 
 metadata_categories = [
+    'Accessibility',
     'Analysis',
     'AR',
-    'Cloud and portal',
-    'Display information',
-    'Edit data',
-    'Features',
-    'Geometry',
+    'Cloud and Portal',
+    'Edit and Manage Data',
     'Layers',
     'Local Server',
     'Maps',
-    'Routing',
+    'Routing and Logistics',
     'Scenes',
-    'Search',
-    'Utility network'
+    'Search and Query',
+    'Utility Networks',
+    'Visualization'
 ]
 
 required_metadata_keys = [

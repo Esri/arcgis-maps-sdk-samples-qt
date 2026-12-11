@@ -1,0 +1,30 @@
+{
+    "category": "Visualization",
+    "description": "Display an alert message when a graphic is clicked.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "graphics",
+        "identify",
+        "Graphic",
+        "GraphicsOverlay",
+        "MapView"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-identifygraphics.htm"
+    ],
+    "relevant_apis": [
+        "Graphic",
+        "GraphicsOverlay",
+        "MapView"
+    ],
+    "snippets": [
+        "IdentifyGraphics.cpp",
+        "IdentifyGraphics.h",
+        "IdentifyGraphics.qml"
+    ],
+    "title": "Identify graphics"
+}

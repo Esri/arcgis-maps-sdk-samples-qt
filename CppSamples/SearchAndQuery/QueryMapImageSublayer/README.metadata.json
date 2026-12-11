@@ -1,0 +1,38 @@
+{
+    "category": "Search and Query",
+    "description": "Find features in a sublayer based on attributes and location.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "MapServer",
+        "Query",
+        "Sublayer",
+        "Table",
+        "ArcGISMapImageLayer",
+        "ArcGISMapImageLayer::loadTablesAndLayersAsync",
+        "ArcGISMapImageSublayer",
+        "ArcGISMapImageSublayer::table",
+        "QueryParameters",
+        "ServiceFeatureTable"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-querymapimagesublayer.htm"
+    ],
+    "relevant_apis": [
+        "ArcGISMapImageLayer",
+        "ArcGISMapImageLayer::loadTablesAndLayersAsync",
+        "ArcGISMapImageSublayer",
+        "ArcGISMapImageSublayer::table",
+        "QueryParameters",
+        "ServiceFeatureTable"
+    ],
+    "snippets": [
+        "QueryMapImageSublayer.cpp",
+        "QueryMapImageSublayer.h",
+        "QueryMapImageSublayer.qml"
+    ],
+    "title": "Query map image sublayer"
+}

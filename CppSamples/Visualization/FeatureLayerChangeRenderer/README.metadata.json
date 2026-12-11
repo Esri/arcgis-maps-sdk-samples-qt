@@ -1,0 +1,31 @@
+{
+    "category": "Visualization",
+    "description": "Change the appearance of a feature layer with a renderer.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "feature layer",
+        "renderer",
+        "visualization",
+        "FeatureLayer::setRenderer",
+        "ServiceFeatureTable",
+        "SimpleRenderer"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-featurelayer-changerenderer.htm"
+    ],
+    "relevant_apis": [
+        "FeatureLayer::setRenderer",
+        "ServiceFeatureTable",
+        "SimpleRenderer"
+    ],
+    "snippets": [
+        "FeatureLayerChangeRenderer.cpp",
+        "FeatureLayerChangeRenderer.h",
+        "FeatureLayerChangeRenderer.qml"
+    ],
+    "title": "Feature layer change renderer"
+}

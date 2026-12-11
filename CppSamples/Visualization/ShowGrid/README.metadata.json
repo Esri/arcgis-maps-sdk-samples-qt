@@ -1,0 +1,57 @@
+{
+    "category": "Visualization",
+    "description": "Display and customize coordinate system grids including Latitude/Longitude, MGRS, UTM and USNG on a map view or scene view.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "MGRS",
+        "USNG",
+        "UTM",
+        "coordinates",
+        "degrees",
+        "graticule",
+        "grid",
+        "latitude",
+        "longitude",
+        "minutes",
+        "seconds",
+        "ArcGISGrid",
+        "LatitudeLongitudeGrid",
+        "LatitudeLongitudeGridLabelFormat::DecimalDegrees",
+        "LatitudeLongitudeGridLabelFormat::DegreesMinutesSeconds",
+        "MGRSGrid",
+        "MapView",
+        "SimpleLineSymbol",
+        "SceneView",
+        "TextSymbol",
+        "USNGGrid",
+        "UTMGrid"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-displaygrid.htm",
+        "/qt/latest/cpp/sample-code/display-a-grid",
+        "/qt/cpp/sample-code/display-a-grid"
+    ],
+    "relevant_apis": [
+        "ArcGISGrid",
+        "LatitudeLongitudeGrid",
+        "LatitudeLongitudeGridLabelFormat::DecimalDegrees",
+        "LatitudeLongitudeGridLabelFormat::DegreesMinutesSeconds",
+        "MGRSGrid",
+        "MapView",
+        "SimpleLineSymbol",
+        "SceneView",
+        "TextSymbol",
+        "USNGGrid",
+        "UTMGrid"
+    ],
+    "snippets": [
+        "ShowGrid.cpp",
+        "ShowGrid.h",
+        "ShowGrid.qml"
+    ],
+    "title": "Show grid"
+}

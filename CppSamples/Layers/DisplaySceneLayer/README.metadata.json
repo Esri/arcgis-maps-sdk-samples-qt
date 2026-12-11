@@ -1,0 +1,35 @@
+{
+    "category": "Layers",
+    "description": "Add a scene layer to a scene.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "3D",
+        "layer",
+        "scene",
+        "ArcGISSceneLayer",
+        "ArcGISTiledElevationSource",
+        "Scene",
+        "SceneView",
+        "Surface"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-displayscenelayer.htm"
+    ],
+    "relevant_apis": [
+        "ArcGISSceneLayer",
+        "ArcGISTiledElevationSource",
+        "Scene",
+        "SceneView",
+        "Surface"
+    ],
+    "snippets": [
+        "DisplaySceneLayer.cpp",
+        "DisplaySceneLayer.h",
+        "DisplaySceneLayer.qml"
+    ],
+    "title": "Display a scene layer"
+}

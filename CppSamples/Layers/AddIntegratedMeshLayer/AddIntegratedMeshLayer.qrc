@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Layers/AddIntegratedMeshLayer">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>AddIntegratedMeshLayer.qml</file>
+        <file>AddIntegratedMeshLayer.h</file>
+        <file>AddIntegratedMeshLayer.cpp</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

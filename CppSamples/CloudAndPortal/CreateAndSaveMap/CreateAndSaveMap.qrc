@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/Samples/CloudAndPortal/CreateAndSaveMap">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>CreateAndSaveMap.qml</file>
+        <file>CreateAndSaveMap.h</file>
+        <file>CreateAndSaveMap.cpp</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+        <file>LayerWindow.qml</file>
+        <file>SaveOptionsWindow.qml</file>
+    </qresource>
+</RCC>

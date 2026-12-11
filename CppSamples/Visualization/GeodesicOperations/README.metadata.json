@@ -1,0 +1,30 @@
+{
+    "category": "Visualization",
+    "description": "Calculate a geodesic path between two points and measure its distance.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "densify",
+        "distance",
+        "geodesic",
+        "geodetic",
+        "GeometryEngine::densifyGeodetic",
+        "GeometryEngine::distanceGeodetic"
+    ],
+    "redirect_from": [
+        "/qt/latest/cpp/sample-code/sample-qt-geodesicoperations.htm"
+    ],
+    "relevant_apis": [
+        "GeometryEngine::densifyGeodetic",
+        "GeometryEngine::distanceGeodetic"
+    ],
+    "snippets": [
+        "GeodesicOperations.cpp",
+        "GeodesicOperations.h",
+        "GeodesicOperations.qml"
+    ],
+    "title": "Geodesic operations"
+}

@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Maps/ShowCallout">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>screenshot.png</file>
+        <file>ShowCallout.qml</file>
+        <file>ShowCallout.h</file>
+        <file>ShowCallout.cpp</file>
+        <file>README.md</file>
+        <file>RedShinyPin.png</file>
+    </qresource>
+</RCC>
