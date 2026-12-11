@@ -54,11 +54,11 @@ Item {
                 enabled: sampleModel.ready
                 textRole: "text"
                 valueRole: "value"
-                model: [
-                    { text: "Simple renderer", value: ApplyRendererToSceneLayerSample.Simple },
-                    { text: "Class breaks (height)", value: ApplyRendererToSceneLayerSample.ClassBreaks },
-                    { text: "Unique values (building type)", value: ApplyRendererToSceneLayerSample.UniqueValues }
-                ]
+                model: ListModel {
+                    ListElement { text: qsTr("Simple renderer"); value: ApplyRendererToSceneLayerSample.Simple }
+                    ListElement { text: qsTr("Class breaks (height)"); value: ApplyRendererToSceneLayerSample.ClassBreaks }
+                    ListElement { text: qsTr("Unique values (building type)"); value: ApplyRendererToSceneLayerSample.UniqueValues }
+                }
                 currentIndex: 0
                 onActivated: sampleModel.rendererType = currentValue
                 Accessible.name: "Buildings renderer"
