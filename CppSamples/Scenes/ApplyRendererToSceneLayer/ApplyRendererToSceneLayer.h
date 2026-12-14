@@ -40,6 +40,7 @@ class ApplyRendererToSceneLayer : public QObject
   Q_PROPERTY(Esri::ArcGISRuntime::LocalSceneQuickView* localSceneView READ localSceneView WRITE setLocalSceneView NOTIFY localSceneViewChanged)
   Q_PROPERTY(RendererType rendererType READ rendererType WRITE setRendererType NOTIFY rendererTypeChanged)
   Q_PROPERTY(bool ready READ ready NOTIFY readyChanged)
+  Q_PROPERTY(QString errorMessage READ errorMessage NOTIFY errorMessageChanged)
 
 public:
   enum RendererType
@@ -58,12 +59,22 @@ public:
 
   RendererType rendererType() const { return m_rendererType; }
   void setRendererType(RendererType rendererType);
-  bool ready() const { return m_ready; }
+
+  bool ready() const
+  {
+    return m_ready;
+  }
+
+  QString errorMessage() const
+  {
+    return m_errorMessage;
+  }
 
 signals:
   void localSceneViewChanged();
   void rendererTypeChanged();
   void readyChanged();
+  void errorMessageChanged();
 
 private:
   Esri::ArcGISRuntime::LocalSceneQuickView* localSceneView() const;
@@ -73,6 +84,7 @@ private:
   void initializeClassBreaksRenderer();
   void initializeUniqueValueRenderer();
   Esri::ArcGISRuntime::MultilayerMeshSymbol* createMeshSymbol(const QColor& color);
+  void reportError(const QString& message);
 
   Esri::ArcGISRuntime::Scene* m_scene = nullptr;
   Esri::ArcGISRuntime::LocalSceneQuickView* m_localSceneView = nullptr;
@@ -83,6 +95,7 @@ private:
   Esri::ArcGISRuntime::UniqueValueRenderer* m_uniqueValueRenderer = nullptr;
   RendererType m_rendererType = Simple;
   bool m_ready = false;
+  QString m_errorMessage;
 };
 
 #endif // APPLYRENDERERTOSCENELAYER_H

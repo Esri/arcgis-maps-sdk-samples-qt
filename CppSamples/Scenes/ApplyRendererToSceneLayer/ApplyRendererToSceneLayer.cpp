@@ -14,6 +14,10 @@
 // limitations under the License.
 // [Legal]
 
+#ifdef PCH_BUILD
+#include "pch.hpp"
+#endif // PCH_BUILD
+
 #include "ApplyRendererToSceneLayer.h"
 
 #include "ArcGISSceneLayer.h"
@@ -61,7 +65,7 @@ ApplyRendererToSceneLayer::ApplyRendererToSceneLayer(QObject* parent /* = nullpt
   {
     if (!loadError.isEmpty())
     {
-      qWarning() << "Unable to load the 3D basemap. Check your network connection and service access.";
+      reportError("Unable to load the 3D basemap. Check your network connection and service access.");
       return;
     }
 
@@ -80,7 +84,7 @@ ApplyRendererToSceneLayer::ApplyRendererToSceneLayer(QObject* parent /* = nullpt
 
     if (!m_buildingSceneLayer)
     {
-      qWarning() << ("The basemap does not contain an ArcGISSceneLayer named Buildings.");
+      reportError("The basemap does not contain an ArcGISSceneLayer named Buildings.");
       return;
     }
 
@@ -228,4 +232,11 @@ void ApplyRendererToSceneLayer::setLocalSceneView(LocalSceneQuickView* localScen
   m_localSceneView->setArcGISScene(m_scene);
 
   emit localSceneViewChanged();
+}
+
+void ApplyRendererToSceneLayer::reportError(const QString& message)
+{
+  qWarning().noquote() << message;
+  m_errorMessage = message;
+  emit errorMessageChanged();
 }

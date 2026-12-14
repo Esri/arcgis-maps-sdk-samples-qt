@@ -67,8 +67,15 @@ Item {
 
             Label {
                 Layout.fillWidth: true
-                visible: !sampleModel.ready
+                visible: !sampleModel.ready && sampleModel.errorMessage.length === 0
                 text: "Loading Buildings layer..."
+                wrapMode: Text.WordWrap
+            }
+
+            Label {
+                Layout.fillWidth: true
+                visible: sampleModel.errorMessage.length > 0
+                text: sampleModel.errorMessage
                 wrapMode: Text.WordWrap
             }
 
