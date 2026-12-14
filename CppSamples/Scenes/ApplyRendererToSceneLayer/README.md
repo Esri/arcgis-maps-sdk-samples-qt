@@ -2,6 +2,8 @@
 
 Change the appearance of a 3D object scene layer with different renderers.
 
+![](screenshot.png)
+
 ## Use case
 
 The appearance of scene layer features can be changed depending on their individual attributes such as height, type, name, construction date, and so on. 
