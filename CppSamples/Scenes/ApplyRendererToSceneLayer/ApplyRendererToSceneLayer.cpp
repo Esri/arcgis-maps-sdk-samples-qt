@@ -24,18 +24,18 @@
 #include "ClassBreaksRenderer.h"
 #include "ElevationSourceListModel.h"
 #include "Error.h"
+#include "Layer.h"
+#include "LayerListModel.h"
+#include "LocalSceneQuickView.h"
 #include "MapTypes.h"
 #include "MaterialFillSymbolLayer.h"
 #include "MultilayerMeshSymbol.h"
 #include "Point.h"
 #include "Scene.h"
-#include "LocalSceneQuickView.h"
 #include "SceneViewTypes.h"
-#include "Surface.h"
-#include "LayerListModel.h"
-#include "Layer.h"
 #include "SimpleRenderer.h"
 #include "SpatialReference.h"
+#include "Surface.h"
 #include "SymbolLayerEdges3d.h"
 #include "SymbolTypes.h"
 #include "UniqueValue.h"
@@ -189,6 +189,9 @@ void ApplyRendererToSceneLayer::setRendererType(RendererType rendererType)
   // Reuse renderers when switching; the scene layer redraws without being recreated.
   switch (rendererType)
   {
+    case Null:
+      m_buildingSceneLayer->setRenderer(nullptr);
+      break;
     case Simple:
       m_buildingSceneLayer->setRenderer(m_simpleRenderer);
       break;

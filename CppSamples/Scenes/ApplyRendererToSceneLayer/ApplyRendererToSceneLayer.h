@@ -21,9 +21,9 @@ namespace Esri::ArcGISRuntime
 {
   class ArcGISSceneLayer;
   class ClassBreaksRenderer;
+  class LocalSceneQuickView;
   class MultilayerMeshSymbol;
   class Scene;
-  class LocalSceneQuickView;
   class SimpleRenderer;
   class UniqueValueRenderer;
 } // namespace Esri::ArcGISRuntime
@@ -44,6 +44,7 @@ class ApplyRendererToSceneLayer : public QObject
 public:
   enum RendererType
   {
+    Null,
     Simple,
     ClassBreaks,
     UniqueValues

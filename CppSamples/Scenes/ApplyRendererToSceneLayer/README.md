@@ -1,21 +1,20 @@
 # Apply renderer to scene layer
 
-Apply renderers to a scene layer to change its style or visualize its attributes.
+Change the appearance of a 3D object scene layer with different renderers.
 
 ## Use case
 
-The appearance of scene layer features can be changed depending on their individual attributes such as height, type, name, date, and so on. 
+The appearance of scene layer features can be changed depending on their individual attributes such as height, type, name, construction date, and so on. 
 Applying renderers can reveal patterns in the data, highlight points of interest, or simply conform a scene layer to a specific stylistic theme.
 
 ## How to use the sample
 
 Apply various renderer types to the Buildings base layer of the Navigation 3D basemap and observe their differences
 
-* **Simple renderer:** all buildings are rendered with a light gray fill.
+* **Null:** the default 3D basemap building appearance
+* **Simple:** all buildings are rendered with a light gray fill and dark edges.
 * **Class breaks:** buildings are classified with different colors depending on their numeric height attribute.
 * **Unique values:** specific values of the "building" attribute are shown with distinct colors, while all others are light gray.
-
-All three renderers use dark edges with width 0.25 to better define the buildings' features.
 
 ## How it works
 
@@ -26,6 +25,7 @@ All three renderers use dark edges with width 0.25 to better define the building
    * Create a `ClassBreakRenderer` using the `height` attribute and a list of `ClassBreak` objects distributed across the height range.
    * Create a `UniqueValueRenderer` using the `building` attribute, a list of `UniqueValue` objects to classify specific values with distinct symbols, and a default symbol for all other values.
 4. Apply the selected renderer with `ArcGISSceneLayer::setRenderer()`.
+5. Set the layer renderer to `nullptr` to display its default appearance.
 
 ## Relevant API
 

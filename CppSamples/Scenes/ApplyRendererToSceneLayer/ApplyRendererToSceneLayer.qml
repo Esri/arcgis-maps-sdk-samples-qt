@@ -55,11 +55,12 @@ Item {
                 textRole: "text"
                 valueRole: "value"
                 model: ListModel {
+                    ListElement { text: qsTr("Null renderer"); value: ApplyRendererToSceneLayerSample.Null}
                     ListElement { text: qsTr("Simple renderer"); value: ApplyRendererToSceneLayerSample.Simple }
                     ListElement { text: qsTr("Class breaks (height)"); value: ApplyRendererToSceneLayerSample.ClassBreaks }
                     ListElement { text: qsTr("Unique values (building type)"); value: ApplyRendererToSceneLayerSample.UniqueValues }
                 }
-                currentIndex: 0
+                currentIndex: 1
                 onActivated: sampleModel.rendererType = currentValue
                 Accessible.name: "Buildings renderer"
             }
@@ -76,12 +77,14 @@ Item {
                 visible: sampleModel.ready
                 text: {
                     switch (sampleModel.rendererType) {
+                    case ApplyRendererToSceneLayerSample.Simple:
+                        return "Uniform light gray buildings with a dark edge";
                     case ApplyRendererToSceneLayerSample.ClassBreaks:
                         return "Blue: 0 to 100 m\nYellow: over 100 to 300 m\nRed: over 300 m\nGray: unknown height";
                     case ApplyRendererToSceneLayerSample.UniqueValues:
                         return "Blue: Offices\nYellow: Apartments\nRed: Hotel\nGreen: Residential\nOther: Light Gray";
                     default:
-                        return "Uniform light gray buildings";
+                        return "Default 3D Basemap building appearance";
                     }
                 }
                 wrapMode: Text.WordWrap
