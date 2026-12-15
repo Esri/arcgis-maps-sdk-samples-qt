@@ -171,6 +171,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.h" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.h" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.h" \
@@ -416,6 +417,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.cpp" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.cpp" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.cpp" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.cpp" \
@@ -654,6 +656,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.qrc" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.qrc" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.qrc" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.qrc" \

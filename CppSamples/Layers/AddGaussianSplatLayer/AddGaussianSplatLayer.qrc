@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Layers/AddGaussianSplatLayer">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>AddGaussianSplatLayer.qml</file>
+        <file>AddGaussianSplatLayer.h</file>
+        <file>AddGaussianSplatLayer.cpp</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>
