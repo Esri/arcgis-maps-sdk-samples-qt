@@ -209,6 +209,7 @@
 #include "../CppSamples/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h"
 #include "../CppSamples/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.h"
 #include "../CppSamples/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.h"
+#include "../CppSamples/Layers/DisplayGaussianSplatLayer/DisplayGaussianSplatLayer.h"
 #include "../CppSamples/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.h"
 #include "../CppSamples/Scenes/DisplayScene/DisplayScene.h"
 #include "../CppSamples/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.h"
@@ -467,6 +468,7 @@ void registerCppSampleClasses()
   DisplayDimensions::init();
   DisplayDrawingStatus::init();
   DisplayFeatureLayers::init();
+  DisplayGaussianSplatLayer::init();
   DisplayKmlNetworkLinks::init();
   DisplayLayerViewDrawState::init();
   DisplayLocalSceneView::init();
