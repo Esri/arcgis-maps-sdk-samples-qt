@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/Samples/Scenes/ApplyRendererToSceneLayer">
+        <file>ApplyRendererToSceneLayer.cpp</file>
+        <file>README.md</file>
+        <file alias="sample.json">README.metadata.json</file>
+        <file>ApplyRendererToSceneLayer.h</file>
+        <file>screenshot.png</file>
+        <file>main.qml</file>
+        <file>ApplyRendererToSceneLayer.qml</file>
+    </qresource>
+</RCC>
