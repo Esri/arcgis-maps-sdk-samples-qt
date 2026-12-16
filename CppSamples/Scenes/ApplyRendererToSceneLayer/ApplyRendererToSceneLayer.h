@@ -30,6 +30,7 @@ namespace Esri::ArcGISRuntime
 
 #include <QColor>
 #include <QObject>
+#include <QVariantMap>
 
 Q_MOC_INCLUDE("LocalSceneQuickView.h")
 
@@ -41,6 +42,7 @@ class ApplyRendererToSceneLayer : public QObject
   Q_PROPERTY(RendererType rendererType READ rendererType WRITE setRendererType NOTIFY rendererTypeChanged)
   Q_PROPERTY(bool ready READ ready NOTIFY readyChanged)
   Q_PROPERTY(QString errorMessage READ errorMessage NOTIFY errorMessageChanged)
+  Q_PROPERTY(QVariantMap rendererLegend READ rendererLegend NOTIFY rendererLegendChanged)
 
 public:
   enum RendererType
@@ -59,6 +61,7 @@ public:
 
   RendererType rendererType() const { return m_rendererType; }
   void setRendererType(RendererType rendererType);
+  QVariantMap rendererLegend() const;
 
   bool ready() const
   {
@@ -75,6 +78,7 @@ signals:
   void rendererTypeChanged();
   void readyChanged();
   void errorMessageChanged();
+  void rendererLegendChanged();
 
 private:
   Esri::ArcGISRuntime::LocalSceneQuickView* localSceneView() const;

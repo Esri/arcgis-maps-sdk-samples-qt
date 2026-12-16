@@ -14,20 +14,21 @@ Applying renderers can reveal patterns in the data, highlight points of interest
 Apply various renderer types to the Buildings base layer of the Navigation 3D basemap and observe their differences
 
 * **Null:** the default 3D basemap building appearance
-* **Simple:** all buildings are rendered with a light gray fill and dark edges.
+* **Simple:** building fills vary continuously with the `height` attribute. The legend shows the active color stops.
 * **Class breaks:** buildings are classified with different colors depending on their numeric height attribute.
 * **Unique values:** specific values of the "building" attribute are shown with distinct colors, while all others are light gray.
 
 ## How it works
 
 1. Load the Navigation 3D basemap and find its `ArcGISSceneLayer` named `Buildings` in `Basemap::baseLayers()`.
-2. Create `MultilayerMeshSymbol` instances for the renderers using `MaterialFillSymbolLayer`. Use `ColorMixMode::Replace` to replace the original mesh color and define the edges of the features with `SymbolLayerEdges3d`.
+2. Use mesh symbols with replace color mixing and dark edges. For the class breaks and unique values cases, create `MultilayerMeshSymbol` instances using `MaterialFillSymbolLayer` and `SymbolLayerEdges3d`.
 3. Create the following renderers:
-   * Create a `SimpleRenderer` to apply a uniform symbol to every building object in the scene layer.
+   * Create a `SimpleRenderer` with `Renderer::fromJson()` using Web Scene JSON. Its `colorInfo` visual variable maps `height` to a continuous color ramp.
    * Create a `ClassBreakRenderer` using the `height` attribute and a list of `ClassBreak` objects distributed across the height range.
    * Create a `UniqueValueRenderer` using the `building` attribute, a list of `UniqueValue` objects to classify specific values with distinct symbols, and a default symbol for all other values.
 4. Apply the selected renderer with `ArcGISSceneLayer::setRenderer()`.
-5. Set the layer renderer to `nullptr` to display its default appearance.
+5. Build the legend from the assigned renderer. Read the continuous stops from `Renderer::toJson()` and use mesh material colors and renderer labels for discrete entries.
+6. Set the layer renderer to `nullptr` to display its default appearance without a custom legend.
 
 ## Relevant API
 
@@ -36,6 +37,7 @@ Apply various renderer types to the Buildings base layer of the Navigation 3D ba
 * ClassBreaksRenderer
 * MaterialFillSymbolLayer
 * MultilayerMeshSymbol
+* Renderer
 * SimpleRenderer
 * SymbolLayerEdges3d
 * UniqueValue

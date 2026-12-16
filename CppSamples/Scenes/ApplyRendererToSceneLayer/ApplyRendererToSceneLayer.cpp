@@ -25,6 +25,7 @@
 #include "Basemap.h"
 #include "Camera.h"
 #include "ClassBreak.h"
+#include "ClassBreakListModel.h"
 #include "ClassBreaksRenderer.h"
 #include "ElevationSourceListModel.h"
 #include "Error.h"
@@ -41,16 +42,108 @@
 #include "SpatialReference.h"
 #include "Surface.h"
 #include "SymbolLayerEdges3d.h"
+#include "SymbolLayerListModel.h"
 #include "SymbolTypes.h"
 #include "UniqueValue.h"
+#include "UniqueValueListModel.h"
 #include "UniqueValueRenderer.h"
 #include "Viewpoint.h"
 
 #include <QDebug>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QUrl>
+#include <cmath>
 #include <limits>
 
 using namespace Esri::ArcGISRuntime;
+
+namespace
+{
+  // Add a label and symbol color pair to a list to display as a legend for custom renderers
+  void appendMeshLegendEntry(QVariantList& entries, const QString& label, const Symbol* symbol)
+  {
+    const auto* mesh = qobject_cast<const MultilayerMeshSymbol*>(symbol);
+    if (!mesh)
+    {
+      return;
+    }
+
+    const auto* layers = mesh->symbolLayers();
+    for (int i = 0; i < layers->size(); ++i)
+    {
+      if (const auto* material = qobject_cast<const MaterialFillSymbolLayer*>(layers->at(i)))
+      {
+        entries.append(QVariantMap{{"label", label}, {"color", material->color()}});
+        return;
+      }
+    }
+  }
+
+  // Parse the SimpleRenderer JSON to extract the VisualVariable properties to display in a legend
+  QVariantMap colorRampLegend(const SimpleRenderer& renderer)
+  {
+    const auto variables = QJsonDocument::fromJson(renderer.toJson().toUtf8()).object().value("visualVariables").toArray();
+    for (const auto& variableValue : variables)
+    {
+      const auto variable = variableValue.toObject();
+      if (variable.value("type").toString() != "colorInfo")
+      {
+        continue;
+      }
+
+      const auto options = variable.value("legendOptions").toObject();
+      if (!options.value("showLegend").toBool(true))
+      {
+        return {};
+      }
+
+      const auto stops = variable.value("stops").toArray();
+      if (stops.size() < 2)
+      {
+        return {};
+      }
+
+      const double minimum = stops.first().toObject().value("value").toDouble();
+      const double span = stops.last().toObject().value("value").toDouble() - minimum;
+      if (!std::isfinite(span) || span <= 0)
+      {
+        return {};
+      }
+
+      QVariantList entries;
+      for (const auto& stopValue : stops)
+      {
+        const auto stop = stopValue.toObject();
+        const auto value = stop.value("value");
+        const auto rgba = stop.value("color").toArray();
+        if (!value.isDouble() || rgba.size() != 4)
+        {
+          return {};
+        }
+
+        const double position = (value.toDouble() - minimum) / span;
+        if (!std::isfinite(position) || position < 0 || position > 1)
+        {
+          return {};
+        }
+
+        const QColor color(rgba.at(0).toInt(), rgba.at(1).toInt(), rgba.at(2).toInt(), rgba.at(3).toInt());
+        if (!color.isValid())
+        {
+          return {};
+        }
+
+        entries.append(
+          QVariantMap{{"label", stop.value("label").toString(QString::number(value.toDouble()))}, {"color", color}, {"position", position}});
+      }
+
+      return {{"title", options.value("title").toString(variable.value("field").toString())}, {"continuous", true}, {"entries", entries}};
+    }
+    return {};
+  }
+} // namespace
 
 ApplyRendererToSceneLayer::ApplyRendererToSceneLayer(QObject* parent /* = nullptr */) :
   QObject(parent),
@@ -134,18 +227,48 @@ MultilayerMeshSymbol* ApplyRendererToSceneLayer::createMeshSymbol(const QColor& 
 void ApplyRendererToSceneLayer::initializeRenderers()
 {
   initializeSimpleRenderer();
+  if (!m_simpleRenderer)
+  {
+    reportError("Unable to create the Simple renderer with a building height color ramp.");
+    return;
+  }
+
   initializeClassBreaksRenderer();
   initializeUniqueValueRenderer();
 
   m_buildingSceneLayer->setRenderer(m_simpleRenderer);
+  emit rendererLegendChanged();
   m_ready = true;
   emit readyChanged();
 }
 
 void ApplyRendererToSceneLayer::initializeSimpleRenderer()
 {
-  // Use a uniform color for every building.
-  m_simpleRenderer = new SimpleRenderer(createMeshSymbol(Qt::lightGray), this);
+  // Web Scene JSON lets the SDK apply a continuous color variable to the base mesh symbol.
+  m_simpleRenderer = qobject_cast<SimpleRenderer*>(Renderer::fromJson(QStringLiteral(R"json(
+    {
+      "type": "simple",
+      "symbol": {
+        "type": "MeshSymbol3D",
+        "symbolLayers": [{
+          "type": "Fill",
+          "material": { "color": [192, 192, 192, 255], "colorMixMode": "replace" },
+          "edges": { "type": "solid", "color": [0, 0, 0, 255], "size": 0.25 }
+        }]
+      },
+      "visualVariables": [{
+        "type": "colorInfo",
+        "field": "height",
+        "legendOptions": { "title": "Building height (m)" },
+        "stops": [
+          { "value": 0, "color": [255, 221, 0, 255] },
+          { "value": 250, "color": [204, 85, 0, 255] },
+          { "value": 500, "color": [255, 0, 0, 255] }
+        ]
+      }]
+    }
+  )json"),
+                                                                      this));
 }
 
 void ApplyRendererToSceneLayer::initializeClassBreaksRenderer()
@@ -213,6 +336,46 @@ void ApplyRendererToSceneLayer::setRendererType(RendererType rendererType)
   m_rendererType = rendererType;
 
   emit rendererTypeChanged();
+  emit rendererLegendChanged();
+}
+
+// When rendererLegendChanged is emitted, construct a new legend from the buildings layer's current renderer
+QVariantMap ApplyRendererToSceneLayer::rendererLegend() const
+{
+  const auto* renderer = m_buildingSceneLayer ? m_buildingSceneLayer->renderer() : nullptr;
+  if (m_rendererType == Null || !renderer)
+  {
+    return {};
+  }
+
+  if (const auto* simple = qobject_cast<const SimpleRenderer*>(renderer))
+  {
+    return colorRampLegend(*simple);
+  }
+
+  QVariantList entries;
+  if (const auto* breaks = qobject_cast<const ClassBreaksRenderer*>(renderer))
+  {
+    const auto* classBreaks = breaks->classBreaks();
+    for (int i = 0; i < classBreaks->size(); ++i)
+    {
+      const auto* item = classBreaks->at(i);
+      appendMeshLegendEntry(entries, item->label(), item->symbol());
+    }
+    appendMeshLegendEntry(entries, breaks->defaultLabel(), breaks->defaultSymbol());
+  }
+  else if (const auto* unique = qobject_cast<const UniqueValueRenderer*>(renderer))
+  {
+    const auto* values = unique->uniqueValues();
+    for (int i = 0; i < values->size(); ++i)
+    {
+      const auto* item = values->at(i);
+      appendMeshLegendEntry(entries, item->label(), item->symbol());
+    }
+    appendMeshLegendEntry(entries, unique->defaultLabel(), unique->defaultSymbol());
+  }
+
+  return {{"continuous", false}, {"entries", entries}};
 }
 
 LocalSceneQuickView* ApplyRendererToSceneLayer::localSceneView() const
@@ -236,7 +399,10 @@ void ApplyRendererToSceneLayer::setLocalSceneView(LocalSceneQuickView* localScen
 
 void ApplyRendererToSceneLayer::reportError(const QString& message)
 {
-  qWarning().noquote() << message;
+  if (!message.isEmpty())
+  {
+    qWarning().noquote() << message;
+  }
   m_errorMessage = message;
   emit errorMessageChanged();
 }

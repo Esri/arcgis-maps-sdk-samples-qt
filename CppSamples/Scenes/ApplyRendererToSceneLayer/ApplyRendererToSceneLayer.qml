@@ -68,33 +68,100 @@ Item {
             Label {
                 Layout.fillWidth: true
                 visible: !sampleModel.ready && sampleModel.errorMessage.length === 0
-                text: "Loading Buildings layer..."
+                text: sampleModel.errorMessage.length > 0 ? sampleModel.errorMessage : "Loading Buildings layer..."
                 wrapMode: Text.WordWrap
             }
 
-            Label {
-                Layout.fillWidth: true
-                visible: sampleModel.errorMessage.length > 0
-                text: sampleModel.errorMessage
-                wrapMode: Text.WordWrap
-            }
+            ColumnLayout {
+                id: legend
+                readonly property var legendData: sampleModel.rendererLegend
+                readonly property var entries: legendData.entries ?? []
 
-            Label {
                 Layout.fillWidth: true
-                visible: sampleModel.ready
-                text: {
-                    switch (sampleModel.rendererType) {
-                    case ApplyRendererToSceneLayerSample.Simple:
-                        return "Uniform light gray buildings with a dark edge";
-                    case ApplyRendererToSceneLayerSample.ClassBreaks:
-                        return "Blue: 0 to 100 m\nYellow: over 100 to 300 m\nRed: over 300 m\nGray: unknown height";
-                    case ApplyRendererToSceneLayerSample.UniqueValues:
-                        return "Blue: Offices\nYellow: Apartments\nRed: Hotel\nGreen: Residential\nOther: Light Gray";
-                    default:
-                        return "Default 3D Basemap building appearance";
+                visible: sampleModel.ready && entries.length > 0
+
+                Label {
+                    Layout.fillWidth: true
+                    visible: legend.legendData.continuous === true
+                    text: legend.legendData.title ?? ""
+                    wrapMode: Text.WordWrap
+                }
+
+                Item {
+                    id: ramp
+                    Layout.fillWidth: true
+                    Layout.preferredHeight: 16
+                    visible: legend.legendData.continuous === true
+                    Accessible.ignored: true
+
+                    Repeater {
+                        model: ramp.visible ? Math.max(0, legend.entries.length - 1) : 0
+
+                        Rectangle {
+                            id: segment
+                            required property int index
+                            readonly property var start: legend.entries[index]
+                            readonly property var end: legend.entries[index + 1]
+
+                            x: start.position * ramp.width
+                            width: (end.position - start.position) * ramp.width
+                            height: ramp.height
+                            gradient: Gradient {
+                                orientation: Gradient.Horizontal
+                                GradientStop { position: 0; color: segment.start.color }
+                                GradientStop { position: 1; color: segment.end.color }
+                            }
+                        }
                     }
                 }
-                wrapMode: Text.WordWrap
+
+                Item {
+                    id: ticks
+                    Layout.fillWidth: true
+                    Layout.preferredHeight: tickMetrics.height
+                    visible: legend.legendData.continuous === true
+
+                    Label {
+                        id: tickMetrics
+                        visible: false
+                        text: "0"
+                    }
+
+                    Repeater {
+                        model: ticks.visible ? legend.entries : []
+
+                        Label {
+                            required property var modelData
+                            x: Math.max(0, Math.min(ticks.width - width,
+                                                    modelData.position * ticks.width - width / 2))
+                            text: modelData.label
+                        }
+                    }
+                }
+
+                Repeater {
+                    model: legend.legendData.continuous === false ? legend.entries : []
+
+                    RowLayout {
+                        id: category
+                        required property var modelData
+                        Layout.fillWidth: true
+
+                        Rectangle {
+                            Layout.preferredWidth: 16
+                            Layout.preferredHeight: 16
+                            color: category.modelData.color
+                            border.color: palette.mid
+                            Accessible.ignored: true
+                        }
+
+                        Label {
+                            Layout.fillWidth: true
+                            text: category.modelData.label
+                            wrapMode: Text.WordWrap
+                        }
+                    }
+                }
             }
         }
     }
