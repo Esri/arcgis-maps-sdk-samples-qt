@@ -1,0 +1,28 @@
+{
+    "category": "Scenes",
+    "description": "Create global and local scenes from JSON and apply edits at runtime.",
+    "featured": false,
+    "ignore": false,
+    "images": [
+        "screenshot.png"
+    ],
+    "keywords": [
+        "3D",
+        "JSON",
+        "scene",
+        "web scene"
+    ],
+    "redirect_from": "",
+    "relevant_apis": [
+        "LocalSceneView",
+        "Scene",
+        "SceneView"
+    ],
+    "snippets": [
+        "CreateSceneFromJson.cpp",
+        "CreateSceneFromJson.h",
+        "CreateSceneFromJson.qml",
+        "SceneJsonEditor.qml"
+    ],
+    "title": "Create scene from JSON"
+}

@@ -1,0 +1,110 @@
+{
+    "operationalLayers": [
+        {
+            "id": "193f4eca879-layer-93",
+            "title": "Open Basemap Streets",
+            "visibility": true,
+            "itemId": "643f29ef5ab94511912dd337c9e1a13b",
+            "layerType": "VectorTileLayer",
+            "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/643f29ef5ab94511912dd337c9e1a13b/resources/styles/root.json"
+        },
+        {
+            "id": "195cf2a4eab-layer-91",
+            "title": "OpenStreetMap3D Trees Realistic v1",
+            "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/OpenStreetMap3D_Trees_Realistic_v1/SceneServer/layers/0",
+            "visibility": true,
+            "layerType": "ArcGISSceneServiceLayer"
+        },
+        {
+            "id": "193f4eb58ac-layer-91",
+            "title": "Open3D Buildings v1",
+            "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/Open3D_Buildings_v1/SceneServer/layers/0",
+            "visibility": true,
+            "layerType": "ArcGISSceneServiceLayer"
+        }
+    ],
+    "baseMap": {
+        "baseMapLayers": [],
+        "id": "193f4ea9b45-basemap-50",
+        "title": "No basemap",
+        "elevationLayers": [
+            {
+                "id": "globalElevation",
+                "listMode": "hide",
+                "title": "Terrain3D",
+                "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+                "layerType": "ArcGISTiledElevationServiceLayer"
+            }
+        ]
+    },
+    "ground": {
+        "layers": [
+            {
+                "id": "globalElevation",
+                "listMode": "hide",
+                "title": "Terrain3D",
+                "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+                "layerType": "ArcGISTiledElevationServiceLayer"
+            }
+        ],
+        "transparency": 0,
+        "navigationConstraint": {
+            "type": "none"
+        }
+    },
+    "clippingArea": {
+        "geometry": {
+            "spatialReference": {
+                "latestWkid": 3857,
+                "wkid": 102100
+            },
+            "xmin": -11793998.38362256,
+            "ymin": 4256929.1644546725,
+            "xmax": -11791703.553880922,
+            "ymax": 4258177.853501884
+        },
+        "clip": true
+    },
+    "heightModelInfo": {
+        "heightModel": "gravity_related_height",
+        "heightUnit": "meter"
+    },
+    "version": "1.37",
+    "authoringApp": "WebSceneViewer",
+    "authoringAppVersion": "2025.2.0",
+    "initialState": {
+        "environment": {
+            "lighting": {
+                "type": "sun",
+                "datetime": 1710529424000,
+                "displayUTCOffset": -7
+            },
+            "atmosphereEnabled": true,
+            "starsEnabled": true,
+            "weather": {
+                "type": "sunny",
+                "cloudCover": 0
+            }
+        },
+        "viewpoint": {
+            "camera": {
+                "position": {
+                    "spatialReference": {
+                        "latestWkid": 3857,
+                        "wkid": 102100
+                    },
+                    "x": -11792608.911984077,
+                    "y": 4257889.771729843,
+                    "z": 2306.7745248230863
+                },
+                "heading": 218.42760866797363,
+                "tilt": 65.49769275100618
+            }
+        }
+    },
+    "spatialReference": {
+        "latestWkid": 3857,
+        "wkid": 102100
+    },
+    "viewingMode": "local"
+}

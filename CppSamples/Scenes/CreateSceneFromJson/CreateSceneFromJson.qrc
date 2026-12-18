@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/Samples/Scenes/CreateSceneFromJson">
+        <file alias="sample.json">README.metadata.json</file>
+        <file>CreateSceneFromJson.qml</file>
+        <file>SceneJsonEditor.qml</file>
+        <file>GlobalTestScene.json</file>
+        <file>LocalTestScene.json</file>
+        <file>CreateSceneFromJson.h</file>
+        <file>CreateSceneFromJson.cpp</file>
+        <file>main.qml</file>
+        <file>screenshot.png</file>
+        <file>README.md</file>
+    </qresource>
+</RCC>

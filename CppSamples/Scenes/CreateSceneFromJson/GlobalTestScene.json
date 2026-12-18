@@ -1,0 +1,88 @@
+{
+    "operationalLayers": [],
+    "baseMap": {
+        "baseMapLayers": [
+            {
+                "id": "1871210c422-layer-46",
+                "title": "Topographic ",
+                "visibility": true,
+                "itemId": "d309c87e9f8c46a0af638d0533193e9b",
+                "layerType": "VectorTileLayer",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/d309c87e9f8c46a0af638d0533193e9b/resources/styles/root.json"
+            },
+            {
+                "id": "1872932aeb4-layer-48",
+                "disablePopup": true,
+                "title": "Trees",
+                "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/Open3D_Trees_v1/SceneServer/layers/0",
+                "itemId": "1bb46484c2174872a46507c60781175c",
+                "layerType": "ArcGISSceneServiceLayer"
+            },
+            {
+                "id": "187e8629977-layer-145",
+                "disablePopup": true,
+                "title": "Places and Labels",
+                "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/Open3D_DarkLabels_v1/SceneServer/layers/0",
+                "itemId": "b83b2e21338a48c6b0735466a5b7d8cb",
+                "layerType": "ArcGISSceneServiceLayer",
+                "layerDefinition": {
+                    "definitionExpression": null
+                }
+            },
+            {
+                "id": "18712124208-layer-48",
+                "disablePopup": true,
+                "title": "Buildings",
+                "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/Esri3D_Buildings_v1/SceneServer/layers/0",
+                "itemId": "b8fec5af7dfe4866b1b8ac2d2800f282",
+                "layerType": "ArcGISSceneServiceLayer",
+                "layerDefinition": {
+                    "definitionExpression": null
+                }
+            }
+        ],
+        "id": "187120f0ddf-basemap-32",
+        "title": "Topographic",
+        "elevationLayers": []
+    },
+    "ground": {
+        "layers": [],
+        "transparency": 0
+    },
+    "version": "1.31",
+    "authoringApp": "ArcGIS API for JavaScript",
+    "authoringAppVersion": "4.27",
+    "initialState": {
+        "environment": {
+            "lighting": {
+                "type": "sun"
+            },
+            "atmosphereEnabled": true,
+            "starsEnabled": true,
+            "weather": {
+                "type": "sunny",
+                "cloudCover": 0.5
+            }
+        },
+        "viewpoint": {
+            "camera": {
+                "position": {
+                    "spatialReference": {
+                        "latestWkid": 4286,
+                        "wkid": 4286
+                    },
+                    "x": -74.02,
+                    "y": 40.687,
+                    "z": 1000
+                },
+                "heading": 20,
+                "tilt": 70.0
+            }
+        }
+    },
+    "spatialReference": {
+        "latestWkid": 3857,
+        "wkid": 102100
+    },
+    "viewingMode": "global"
+}
