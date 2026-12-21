@@ -61,6 +61,8 @@ using namespace Esri::ArcGISRuntime;
 
 namespace
 {
+  // The following helper methods parse the current renderer properties to display it in the QML legend
+
   // Add a label and symbol color pair to a list to display as a legend for custom renderers
   void appendMeshLegendEntry(QVariantList& entries, const QString& label, const Symbol* symbol)
   {
@@ -149,8 +151,8 @@ ApplyRendererToSceneLayer::ApplyRendererToSceneLayer(QObject* parent /* = nullpt
   QObject(parent),
   m_scene(new Scene(SceneViewingMode::Local, this))
 {
-  // Add Navigation 3D Basemap to the Scene
-  auto* basemap = new Basemap(QUrl("https://www.arcgis.com/home/item.html?id=00a5f468dda941d7bf0b51c144aae3f0"), this);
+  // Add Dark Gray Canvas 3D Basemap to the Scene
+  auto* basemap = new Basemap(QUrl("https://www.arcgis.com/home/item.html?id=a8b7322a5fe94002bb0f5e0eeb0c5c18"), this);
 
   // Once the basemap has finished loading, we search its base layers for the Buildings layer
   // The basemap automatically loads when set on the Scene

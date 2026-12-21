@@ -11,7 +11,7 @@ Applying renderers can reveal patterns in the data, highlight points of interest
 
 ## How to use the sample
 
-Apply various renderer types to the Buildings base layer of the Navigation 3D basemap and observe their differences
+Apply various renderer types to the Buildings base layer of the Dark Gray Canvas 3D basemap and observe their differences
 
 * **Null:** the default 3D basemap building appearance
 * **Simple:** building fills vary continuously with the `height` attribute. The legend shows the active color stops.
@@ -28,7 +28,7 @@ Apply various renderer types to the Buildings base layer of the Navigation 3D ba
    * Create a `UniqueValueRenderer` using the `building` attribute, a list of `UniqueValue` objects to classify specific values with distinct symbols, and a default symbol for all other values.
 4. Apply the selected renderer with `ArcGISSceneLayer::setRenderer()`.
 5. Build the legend from the assigned renderer. Read the continuous stops from `Renderer::toJson()` and use mesh material colors and renderer labels for discrete entries.
-6. Set the layer renderer to `nullptr` to display its default appearance without a custom legend.
+6. Set the layer renderer to `nullptr` to display its default appearance.
 
 ## Relevant API
 
@@ -45,7 +45,7 @@ Apply various renderer types to the Buildings base layer of the Navigation 3D ba
 
 ## Additional information
 
-The sample uses the [Navigation](https://www.arcgis.com/home/item.html?id=00a5f468dda941d7bf0b51c144aae3f0) 3D basemap which contains a Buildings base layer that defines objects for almost all structures across the world.
+The sample uses the [Dark Gray Canvas](https://www.arcgis.com/home/item.html?id=a8b7322a5fe94002bb0f5e0eeb0c5c18) 3D basemap which contains a Buildings base layer that defines objects for almost all structures across the world.
 
 ## Tags
 
