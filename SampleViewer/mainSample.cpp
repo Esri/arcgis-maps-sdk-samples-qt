@@ -127,6 +127,7 @@
 #include "../CppSamples/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h"
 #include "../CppSamples/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h"
 #include "../CppSamples/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.h"
+#include "../CppSamples/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h"
 #include "../CppSamples/Layers/AddKmlLayer/AddKmlLayer.h"
 #include "../CppSamples/Layers/ApplyMosaicRuleToRasters/ApplyMosaicRuleToRasters.h"
 #include "../CppSamples/Layers/ArcGISMapImageLayerUrl/ArcGISMapImageLayerUrl.h"
@@ -404,6 +405,7 @@ void registerCppSampleClasses()
   AddBuildingSceneLayer::init();
   AddCustomDynamicEntityDataSource::init();
   AddDynamicEntityLayer::init();
+  AddGaussianSplatLayer::init();
   AddFeaturesWithSharedTemplates::init();
   AddGraphicsWithRenderer::init();
   AddIntegratedMeshLayer::init();

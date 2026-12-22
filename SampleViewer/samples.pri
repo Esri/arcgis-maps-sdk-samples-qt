@@ -81,6 +81,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.h" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -326,6 +327,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.cpp" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -570,6 +572,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.qrc" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.qrc" \
