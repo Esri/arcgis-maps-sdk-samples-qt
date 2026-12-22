@@ -39,6 +39,7 @@ Item {
 
     Pane {
         id: controlsPanel
+        wheelEnabled: true
         anchors.bottom: view.bottom
         anchors.left: parent.left
         anchors.margins: 12

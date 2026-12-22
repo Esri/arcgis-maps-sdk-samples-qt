@@ -127,6 +127,7 @@
 #include "../CppSamples/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h"
 #include "../CppSamples/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h"
 #include "../CppSamples/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.h"
+#include "../CppSamples/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h"
 #include "../CppSamples/Layers/AddKmlLayer/AddKmlLayer.h"
 #include "../CppSamples/Layers/ApplyMosaicRuleToRasters/ApplyMosaicRuleToRasters.h"
 #include "../CppSamples/Layers/ArcGISMapImageLayerUrl/ArcGISMapImageLayerUrl.h"
@@ -209,7 +210,6 @@
 #include "../CppSamples/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h"
 #include "../CppSamples/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.h"
 #include "../CppSamples/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.h"
-#include "../CppSamples/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h"
 #include "../CppSamples/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.h"
 #include "../CppSamples/Scenes/DisplayScene/DisplayScene.h"
 #include "../CppSamples/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.h"
@@ -405,6 +405,7 @@ void registerCppSampleClasses()
   AddBuildingSceneLayer::init();
   AddCustomDynamicEntityDataSource::init();
   AddDynamicEntityLayer::init();
+  AddGaussianSplatLayer::init();
   AddFeaturesWithSharedTemplates::init();
   AddGraphicsWithRenderer::init();
   AddIntegratedMeshLayer::init();
@@ -468,7 +469,6 @@ void registerCppSampleClasses()
   DisplayDimensions::init();
   DisplayDrawingStatus::init();
   DisplayFeatureLayers::init();
-  AddGaussianSplatLayer::init();
   DisplayKmlNetworkLinks::init();
   DisplayLayerViewDrawState::init();
   DisplayLocalSceneView::init();

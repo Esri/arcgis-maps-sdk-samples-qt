@@ -81,6 +81,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.h" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.h" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.h" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.h" \
@@ -171,7 +172,6 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.h" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.h" \
-    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.h" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.h" \
@@ -327,6 +327,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/EditAndManageData/TileCacheLayer/TileCacheLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.cpp" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.cpp" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.cpp" \
@@ -417,7 +418,6 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.cpp" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.cpp" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.cpp" \
-    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.cpp" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.cpp" \
@@ -572,6 +572,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Layers/AddAPointSceneLayer/AddAPointSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddBuildingSceneLayer/AddBuildingSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddIntegratedMeshLayer/AddIntegratedMeshLayer.qrc" \
+    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.qrc" \
     "$$SAMPLEPATHCPP/Layers/ConfigureClusters/ConfigureClusters.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddCustomDynamicEntityDataSource/AddCustomDynamicEntityDataSource.qrc" \
     "$$SAMPLEPATHCPP/Layers/AddDynamicEntityLayer/AddDynamicEntityLayer.qrc" \
@@ -656,7 +657,6 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.qrc" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalRaster/CreateTerrainSurfaceFromLocalRaster.qrc" \
     "$$SAMPLEPATHCPP/Scenes/CreateTerrainSurfaceFromLocalTilePackage/CreateTerrainSurfaceFromLocalTilePackage.qrc" \
-    "$$SAMPLEPATHCPP/Layers/AddGaussianSplatLayer/AddGaussianSplatLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayLocalSceneView/DisplayLocalSceneView.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayScene/DisplayScene.qrc" \
     "$$SAMPLEPATHCPP/Scenes/DisplayWebSceneFromPortalItem/DisplayWebSceneFromPortalItem.qrc" \

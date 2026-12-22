@@ -39,13 +39,13 @@ class AddGaussianSplatLayer : public QObject
 {
     Q_OBJECT
 
-    Q_PROPERTY(Esri::ArcGISRuntime::LocalSceneQuickView* sceneView READ sceneView WRITE setSceneView
-                   NOTIFY sceneViewChanged)
-    Q_PROPERTY(QStringList layerNames READ layerNames CONSTANT)
-    Q_PROPERTY(int selectedLayerIndex READ selectedLayerIndex WRITE setSelectedLayerIndex
-                   NOTIFY selectedLayerIndexChanged)
-    Q_PROPERTY(double splatBudgetFactor READ splatBudgetFactor WRITE setSplatBudgetFactor
-                   NOTIFY splatBudgetFactorChanged)
+    Q_PROPERTY(Esri::ArcGISRuntime::LocalSceneQuickView* sceneView MEMBER m_sceneView
+                   WRITE setSceneView NOTIFY sceneViewChanged)
+    Q_PROPERTY(QStringList layerNames MEMBER m_layerNames CONSTANT)
+    Q_PROPERTY(int selectedLayerIndex MEMBER m_selectedLayerIndex
+                   WRITE setSelectedLayerIndex NOTIFY selectedLayerIndexChanged)
+    Q_PROPERTY(double splatBudgetFactor MEMBER m_splatBudgetFactor
+                   WRITE setSplatBudgetFactor NOTIFY splatBudgetFactorChanged)
     Q_PROPERTY(QString drawStatus READ drawStatus NOTIFY drawStatusChanged)
 
 public:
@@ -61,12 +61,8 @@ signals:
     void drawStatusChanged();
 
 private:
-    Esri::ArcGISRuntime::LocalSceneQuickView* sceneView() const;
     void setSceneView(Esri::ArcGISRuntime::LocalSceneQuickView* sceneView);
-    QStringList layerNames() const;
-    int selectedLayerIndex() const;
     void setSelectedLayerIndex(int index);
-    double splatBudgetFactor() const;
     void setSplatBudgetFactor(double factor);
     QString drawStatus() const;
     void updateDrawStatus(Esri::ArcGISRuntime::DrawStatus status);
@@ -75,6 +71,8 @@ private:
     Esri::ArcGISRuntime::LocalSceneQuickView* m_sceneView = nullptr;
     QList<Esri::ArcGISRuntime::GaussianSplatLayer*> m_layers;
     QList<Esri::ArcGISRuntime::Camera> m_cameras;
+    const QStringList m_layerNames{QStringLiteral("Phoenix"), QStringLiteral("Denver Broncos"),
+                                   QStringLiteral("Milano City")};
     int m_selectedLayerIndex = 0;
     double m_splatBudgetFactor = 1.0;
     QString m_drawStatus = QStringLiteral("Unknown");

@@ -75,11 +75,6 @@ void AddGaussianSplatLayer::init()
   qmlRegisterType<AddGaussianSplatLayer>("Esri.Samples", 1, 0, "AddGaussianSplatLayerSample");
 }
 
-LocalSceneQuickView* AddGaussianSplatLayer::sceneView() const
-{
-  return m_sceneView;
-}
-
 void AddGaussianSplatLayer::setSceneView(LocalSceneQuickView* sceneView)
 {
   if (!sceneView || sceneView == m_sceneView)
@@ -94,16 +89,6 @@ void AddGaussianSplatLayer::setSceneView(LocalSceneQuickView* sceneView)
   m_sceneView->setArcGISScene(m_scene);
   m_sceneView->setViewpointCameraAndWait(m_cameras.at(m_selectedLayerIndex));
   emit sceneViewChanged();
-}
-
-QStringList AddGaussianSplatLayer::layerNames() const
-{
-  return {QStringLiteral("Phoenix"), QStringLiteral("Denver Broncos"), QStringLiteral("Milano City")};
-}
-
-int AddGaussianSplatLayer::selectedLayerIndex() const
-{
-  return m_selectedLayerIndex;
 }
 
 void AddGaussianSplatLayer::setSelectedLayerIndex(int index)
@@ -121,11 +106,6 @@ void AddGaussianSplatLayer::setSelectedLayerIndex(int index)
   }
 
   emit selectedLayerIndexChanged();
-}
-
-double AddGaussianSplatLayer::splatBudgetFactor() const
-{
-  return m_splatBudgetFactor;
 }
 
 void AddGaussianSplatLayer::setSplatBudgetFactor(double factor)
