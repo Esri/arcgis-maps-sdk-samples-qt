@@ -39,7 +39,7 @@ class AddGaussianSplatLayer : public QObject
 {
     Q_OBJECT
 
-    Q_PROPERTY(Esri::ArcGISRuntime::LocalSceneQuickView *sceneView READ sceneView WRITE setSceneView
+    Q_PROPERTY(Esri::ArcGISRuntime::LocalSceneQuickView* sceneView READ sceneView WRITE setSceneView
                    NOTIFY sceneViewChanged)
     Q_PROPERTY(QStringList layerNames READ layerNames CONSTANT)
     Q_PROPERTY(int selectedLayerIndex READ selectedLayerIndex WRITE setSelectedLayerIndex
@@ -49,7 +49,7 @@ class AddGaussianSplatLayer : public QObject
     Q_PROPERTY(QString drawStatus READ drawStatus NOTIFY drawStatusChanged)
 
 public:
-    explicit AddGaussianSplatLayer(QObject *parent = nullptr);
+    explicit AddGaussianSplatLayer(QObject* parent = nullptr);
     ~AddGaussianSplatLayer() override;
 
     static void init();
@@ -61,8 +61,8 @@ signals:
     void drawStatusChanged();
 
 private:
-    Esri::ArcGISRuntime::LocalSceneQuickView *sceneView() const;
-    void setSceneView(Esri::ArcGISRuntime::LocalSceneQuickView *sceneView);
+    Esri::ArcGISRuntime::LocalSceneQuickView* sceneView() const;
+    void setSceneView(Esri::ArcGISRuntime::LocalSceneQuickView* sceneView);
     QStringList layerNames() const;
     int selectedLayerIndex() const;
     void setSelectedLayerIndex(int index);
@@ -71,13 +71,13 @@ private:
     QString drawStatus() const;
     void updateDrawStatus(Esri::ArcGISRuntime::DrawStatus status);
 
-    Esri::ArcGISRuntime::Scene *m_scene = nullptr;
-    Esri::ArcGISRuntime::LocalSceneQuickView *m_sceneView = nullptr;
-    QList<Esri::ArcGISRuntime::GaussianSplatLayer *> m_layers;
+    Esri::ArcGISRuntime::Scene* m_scene = nullptr;
+    Esri::ArcGISRuntime::LocalSceneQuickView* m_sceneView = nullptr;
+    QList<Esri::ArcGISRuntime::GaussianSplatLayer*> m_layers;
     QList<Esri::ArcGISRuntime::Camera> m_cameras;
     int m_selectedLayerIndex = 0;
     double m_splatBudgetFactor = 1.0;
     QString m_drawStatus = QStringLiteral("Unknown");
 };
 
-#endif
+#endif // ADDGAUSSIANSPLATLAYER_H

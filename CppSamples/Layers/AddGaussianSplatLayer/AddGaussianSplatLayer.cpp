@@ -67,9 +67,7 @@ AddGaussianSplatLayer::AddGaussianSplatLayer(QObject* parent) :
   }
 }
 
-AddGaussianSplatLayer::~AddGaussianSplatLayer()
-{
-}
+AddGaussianSplatLayer::~AddGaussianSplatLayer() = default;
 
 void AddGaussianSplatLayer::init()
 {
