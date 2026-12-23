@@ -33,11 +33,13 @@ include($$PWD/arcgisruntime.pri)
 #-------------------------------------------------------------------------------
 
 HEADERS += \
-    ApplyRendererToSceneLayer.h
+    ApplyRendererToSceneLayer.h \
+    RendererLegendData.h
 
 SOURCES += \
     main.cpp \
-    ApplyRendererToSceneLayer.cpp
+    ApplyRendererToSceneLayer.cpp \
+    RendererLegendData.cpp
 
 RESOURCES += ApplyRendererToSceneLayer.qrc
 

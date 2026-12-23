@@ -7,5 +7,6 @@
         <file>screenshot.png</file>
         <file>main.qml</file>
         <file>ApplyRendererToSceneLayer.qml</file>
+        <file>RendererLegend.qml</file>
     </qresource>
 </RCC>

@@ -20,15 +20,16 @@ Apply various renderer types to the Buildings base layer of the Dark Gray Canvas
 
 ## How it works
 
-1. Load the Navigation 3D basemap and find its `ArcGISSceneLayer` named `Buildings` in `Basemap::baseLayers()`.
+1. Load the Dark Gray Canvas 3D basemap and find its `ArcGISSceneLayer` named `Buildings` in `Basemap::baseLayers()`.
 2. Use mesh symbols with replace color mixing and dark edges. For the class breaks and unique values cases, create `MultilayerMeshSymbol` instances using `MaterialFillSymbolLayer` and `SymbolLayerEdges3d`.
 3. Create the following renderers:
-   * Create a `SimpleRenderer` with `Renderer::fromJson()` using Web Scene JSON. Its `colorInfo` visual variable maps `height` to a continuous color ramp.
-   * Create a `ClassBreakRenderer` using the `height` attribute and a list of `ClassBreak` objects distributed across the height range.
+   * Create a `SimpleRenderer` with `Renderer::fromJson()` using Web Scene renderer JSON.
+   * Create a `ClassBreaksRenderer` using the `height` attribute and a list of `ClassBreak` objects distributed across the height range.
    * Create a `UniqueValueRenderer` using the `building` attribute, a list of `UniqueValue` objects to classify specific values with distinct symbols, and a default symbol for all other values.
 4. Apply the selected renderer with `ArcGISSceneLayer::setRenderer()`.
-5. Build the legend from the assigned renderer. Read the continuous stops from `Renderer::toJson()` and use mesh material colors and renderer labels for discrete entries.
-6. Set the layer renderer to `nullptr` to display its default appearance.
+5. Set the layer renderer to `nullptr` to display its default appearance.
+
+The sample's legend is separate from the renderer setup. `RendererLegendData.cpp` extracts the colors and labels from the selected renderer, and `RendererLegend.qml` displays them.
 
 ## Relevant API
 

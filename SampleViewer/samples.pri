@@ -221,6 +221,7 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.h" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.h" \
     "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/ApplyRendererToSceneLayer.h" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/RendererLegendData.h" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.h" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.h" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h" \
@@ -467,6 +468,7 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/AnimateImagesWithImageOverlay/AnimateImagesWithImageOverlay.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/ApplyRendererToSceneLayer.cpp" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/RendererLegendData.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.cpp" \
