@@ -205,6 +205,7 @@
 #include "../CppSamples/Scenes/Add3DTilesLayer/Add3DTilesLayer.h"
 #include "../CppSamples/Scenes/Animate3DSymbols/Animate3DSymbols.h"
 #include "../CppSamples/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.h"
+#include "../CppSamples/Scenes/ApplyRendererToSceneLayer/ApplyRendererToSceneLayer.h"
 #include "../CppSamples/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.h"
 #include "../CppSamples/Scenes/ChooseCameraController/ChooseCameraController.h"
 #include "../CppSamples/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h"
@@ -418,6 +419,7 @@ void registerCppSampleClasses()
   ApplyMapAlgebra::init();
   ApplyMosaicRuleToRasters::init();
   ApplyPointCloudRendererAndFilter::init();
+  ApplyRendererToSceneLayer::init();
   ApplyScheduledMapUpdates::init();
   ApplyUniqueValuesWithAlternateSymbols::init();
   ArcGISMapImageLayerUrl::init();

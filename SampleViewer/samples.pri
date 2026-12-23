@@ -167,6 +167,8 @@ HEADERS += \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.h" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/MissionData.h" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.h" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/ApplyRendererToSceneLayer.h" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/RendererLegendData.h" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.h" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.h" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.h" \
@@ -413,6 +415,8 @@ SOURCES += \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.cpp" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/MissionData.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.cpp" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/ApplyRendererToSceneLayer.cpp" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/RendererLegendData.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.cpp" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.cpp" \
@@ -652,6 +656,7 @@ RESOURCES += \
     "$$SAMPLEPATHCPP/Scenes/Add3DTilesLayer/Add3DTilesLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/Animate3DSymbols/Animate3DSymbols.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ApplyPointCloudRendererAndFilter/ApplyPointCloudRendererAndFilter.qrc" \
+    "$$SAMPLEPATHCPP/Scenes/ApplyRendererToSceneLayer/ApplyRendererToSceneLayer.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ChangeAtmosphereEffect/ChangeAtmosphereEffect.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ChooseCameraController/ChooseCameraController.qrc" \
     "$$SAMPLEPATHCPP/Scenes/ConfigureSceneEnvironment/ConfigureSceneEnvironment.qrc" \
